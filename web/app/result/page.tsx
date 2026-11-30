@@ -186,7 +186,7 @@ export default function Result() {
                 {on && (
                   <div className="mt-[10px] grid grid-cols-3 gap-[6px] text-center">
                     {[
-                      { k: "장소 간 도보 · 하루 평균", v: `${c.steps.toLocaleString("ko-KR")} 보` },
+                      { k: "도보 · 하루 평균", v: `${c.steps.toLocaleString("ko-KR")} 보` },
                       { k: "하루 소비", v: `${c.spend.toLocaleString("ko-KR")} 원`, sub: `${Math.round(c.spend / rate).toLocaleString("ko-KR")} 엔` },
                       { k: "하루 총 이동", v: `${c.move.toFixed(1)}KM` },
                     ].map((m) => (
@@ -199,6 +199,12 @@ export default function Result() {
                       </div>
                     ))}
                   </div>
+                )}
+                {on && (
+                  // 숫자가 실제 총액·총 걸음이 아님을 알린다. 모든 참가자·모든 일정에 같은 문구라 설명 조건(H4)과 무관하다
+                  <p className="mt-[6px] text-[10px] font-semibold leading-[1.4] text-white/85">
+                    소비: 입장료·대표 메뉴 기준, 교통비·숙박비·쇼핑·개인 경비 미포함 · 걸음: 장소 사이 이동과 지도에서 고른 숙소 왕복 기준, 장소 안 이동 미포함
+                  </p>
                 )}
                 <p className={`mt-2 text-[11px] leading-[1.45] ${on ? "font-semibold text-white" : "text-mute-soft"}`}>
                   {/* 고르기 전(회색)에는 방법 설명, 고른 뒤(버건디)에는 이 후보의 결과 설명만. 실험 모드에서 설명이 없는 일정은 비운다 */}

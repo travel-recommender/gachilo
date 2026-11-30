@@ -1,0 +1,68 @@
+// 11/30 실험 피드백: 걸음 수에 숙소 왕복이 빠져 실제보다 훨씬 적게 나왔다 (docs/lodging_walk.md).
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {calculateRealCandidates, groupLodging, lodgingLegs} from './real_candidates.mjs';
+import {loadRuntimeInputs, availability, validateDay} from '../../scripts/validate_real_schedule.mjs';
+import {mockLiveCheck} from './live_check.mjs';
+import {travel} from './routing.ts';
+import {kmToSteps} from './consensus.ts';
+
+const {dataset, profiles} = loadRuntimeInputs();
+const DATE = '2026-11-17';
+const byId = new Map(dataset.places.map(r => [r.place.place_id, r.place]));
+const sights = dataset.places.filter(r => r.place.category !== '식사'
+  && availability(r, DATE, profiles, {allowShopping: true}).eligible_for_model).map(r => r.place.place_id);
+// 신오사카역 근처와 난바역 근처 (둘 다 일본 안, 서로 약 6km)
+const SHIN_OSAKA = {lat: 34.73348, lng: 135.50024};
+const NAMBA = {lat: 34.66627, lng: 135.50070};
+const offline = {liveCheck: mockLiveCheck('pass'), choose: null};
+
+test('그날 밤 그룹 숙소: 좌표를 고른 구성원만 쓰고, 여러 곳이면 가운데', () => {
+  assert.equal(groupLodging([{}, {lodgings: [null]}], 0), null);
+  assert.deepEqual(groupLodging([{lodgings: [NAMBA]}, {}], 0), NAMBA);
+  const mid = groupLodging([{lodgings: [NAMBA]}, {lodgings: [SHIN_OSAKA]}], 0);
+  assert.ok(Math.abs(mid.lat - (NAMBA.lat + SHIN_OSAKA.lat) / 2) < 1e-9);
+});
+
+test('하루의 숙소 구간: 아침은 전날 밤 숙소(첫날은 그날 밤), 저녁은 그날 밤 숙소(마지막 날은 전날 밤)', () => {
+  // 2박 3일: 1박 난바, 2박 신오사카
+  const subs = [{lodgings: [NAMBA, SHIN_OSAKA]}];
+  assert.deepEqual(lodgingLegs(subs, 0), {stay_start: NAMBA, stay_end: NAMBA});
+  assert.deepEqual(lodgingLegs(subs, 1), {stay_start: NAMBA, stay_end: SHIN_OSAKA});
+  assert.deepEqual(lodgingLegs(subs, 2), {stay_start: SHIN_OSAKA, stay_end: SHIN_OSAKA});
+  assert.deepEqual(lodgingLegs([{}], 0), {});
+});
+
+test('validateDay: 숙소가 있으면 숙소→첫 장소, 마지막 장소→숙소 걷는 거리를 더한다', () => {
+  const ids = sights.slice(0, 2);
+  const base = {date: DATE, place_ids: ids, budget_krw: 300000, step_limit: 100000, active_min: 720, krw_per_jpy: '9.5'};
+  const plain = validateDay(base, dataset, profiles, {allowShopping: true});
+  const withStay = validateDay({...base, stay_start: NAMBA, stay_end: SHIN_OSAKA}, dataset, profiles, {allowShopping: true});
+  assert.equal(plain.totals.lodging_walking_km, undefined);
+  const first = byId.get(withStay.items[0].place_id), last = byId.get(withStay.items.at(-1).place_id);
+  const out = travel({id: 'a', lat: NAMBA.lat, lng: NAMBA.lng}, {id: first.place_id, lat: first.latitude, lng: first.longitude}).walkKm;
+  const back = travel({id: last.place_id, lat: last.latitude, lng: last.longitude}, {id: 'b', lat: SHIN_OSAKA.lat, lng: SHIN_OSAKA.lng}).walkKm;
+  assert.ok(Math.abs(withStay.totals.lodging_walking_km - (out + back)) < 1e-6);
+  assert.ok(withStay.totals.lodging_walking_km > 0);
+  assert.equal(withStay.totals.estimated_steps, kmToSteps(withStay.totals.estimated_walking_km));
+  assert.ok(withStay.totals.estimated_steps > plain.totals.estimated_steps);
+  // 첫 장소는 숙소에서 이동한 뒤 시작한다
+  assert.ok(withStay.items[0].move_min > 0);
+  assert.throws(() => validateDay({...base, stay_start: {lat: 'x', lng: 135}}, dataset, profiles), /stay_start/);
+});
+
+test('숙소를 고른 그룹은 하루 걸음 수가 늘고 요약에 숙소 왕복이 들어간다. 고르지 않으면 예전과 같다', async () => {
+  const trip = lodgings => ({startDate: DATE, endDate: DATE, exchange_rate: {krw_per_jpy: '9.5', as_of: '2026-11-15'},
+    submissions: [0, 1, 2].map(k => {
+      const picks = sights.filter((_, i) => i % 5 === k).slice(0, 3);
+      return {memberId: 'm' + k, picks, longlist: picks, musts: [], vetoes: [], budgetPerDay: 150000, stepLimit: 40000,
+        activeMin: 540, tradeoffs: {pace: 0.5, distance: 0.5, spend: 0.5}, ...(lodgings ? {lodgings} : {})};
+    })});
+  const before = await calculateRealCandidates(trip(null), dataset, profiles, {baseUrl: ''}, offline);
+  const after = await calculateRealCandidates(trip([SHIN_OSAKA]), dataset, profiles, {baseUrl: ''}, offline);
+  for (const [i, c] of after.candidates.entries()) {
+    assert.ok(c.metrics.walkStepsPerDay > before.candidates[i].metrics.walkStepsPerDay, c.strategy);
+    assert.match(c.summary, /숙소 왕복\(지도에서 고른 숙소, 1일\)/);
+    assert.match(before.candidates[i].summary, /숙소 왕복과 장소 안 이동은 포함하지 않습니다/);
+  }
+});

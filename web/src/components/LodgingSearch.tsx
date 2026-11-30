@@ -92,6 +92,10 @@ export function LodgingSearch({ value, onChange, label }: {
         <LodgingMap lat={value.lat} lng={value.lng} name={query || label} />
       )}
       {note && <p className="mt-1 text-[11px] text-mute">{note}</p>}
+      {/* 좌표가 있어야 엔진이 숙소 왕복 걸음을 센다 (docs/lodging_walk.md) */}
+      {!note && value?.address && value.lat === undefined && (
+        <p className="mt-1 text-[11px] text-mute">검색 목록에서 고른 숙소만 걸음 수(숙소 왕복)에 들어가요.</p>
+      )}
     </div>
   );
 }

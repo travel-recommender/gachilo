@@ -211,6 +211,25 @@ test("제출에는 P6 시작 시각을 분으로 넣고, 잘못된 값이나 자
   assert.deepEqual(dayStartField("20:00", 300), {});
 });
 
+// 11/30: 걸음 수에 숙소 왕복을 넣기 위해 지도로 고른 숙소 좌표만 보낸다 (docs/lodging_walk.md)
+test("제출에는 지도로 고른 숙소 좌표만 박마다 넣고, 하나도 없으면 보내지 않는다", async () => {
+  const { lodgingField } = await import("../src/lib/room-state.ts");
+  assert.deepEqual(lodgingField([], 2), {});
+  assert.deepEqual(lodgingField([{ address: "직접 쓴 주소" }], 2), {});
+  assert.deepEqual(lodgingField([{ address: "호텔", lat: 34.7334812, lng: 135.5002449 }, { address: "" }], 2),
+    { lodgings: [{ lat: 34.73348, lng: 135.50024 }, null] });
+  // 박 수보다 많은 옛 값은 자른다
+  assert.deepEqual(lodgingField([undefined, { address: "b", lat: 34.6, lng: 135.5 }, { address: "c", lat: 34.7, lng: 135.5 }], 2),
+    { lodgings: [null, { lat: 34.6, lng: 135.5 }] });
+});
+
+test("서버에 저장된 숙소 좌표는 다른 기기에서도 위치로 되살아난다", async () => {
+  const { extrasFrom } = await import("../src/lib/room-state.ts");
+  const restored = extrasFrom({ ...SAVED, lodgings: [{ lat: 34.6, lng: 135.5 }, null] });
+  assert.deepEqual(restored.lodgings, [{ address: "저장된 숙소 위치", lat: 34.6, lng: 135.5 }, { address: "" }]);
+  assert.deepEqual(extrasFrom(SAVED).lodgings, EXTRAS_DEFAULT.lodgings);
+});
+
 test("저장된 시작 시각이 있으면 시작·종료를 되살리고, 없으면 기본 09:00을 쓴다", async () => {
   const { extrasFrom } = await import("../src/lib/room-state.ts");
   const withStart = extrasFrom({ ...SAVED, dayStartMin: 480, activeMin: 780 });

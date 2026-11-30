@@ -51,6 +51,23 @@ const limitsFor = request => {
     krw_per_jpy: request.exchange_rate.krw_per_jpy,
   };
 };
+/**
+ * 그날 밤 그룹의 숙소 좌표 (docs/lodging_walk.md). 구성원이 P6에서 지도 검색으로 고른 숙소(lodgings[night])만 쓴다.
+ * 여러 명이 다른 곳을 골랐으면 그 좌표들의 가운데로 본다. 아무도 고르지 않았으면 null.
+ */
+export function groupLodging(submissions, night) {
+  const points = submissions.map(s => s.lodgings?.[night])
+    .filter(p => p && Number.isFinite(p.lat) && Number.isFinite(p.lng));
+  if (!points.length) return null;
+  const mean = key => points.reduce((sum, p) => sum + p[key], 0) / points.length;
+  return {lat: mean('lat'), lng: mean('lng')};
+}
+/** dates[d]의 숙소 구간: 아침에는 전날 밤 숙소(첫날은 그날 밤 숙소)에서 나서고, 저녁에는 그날 밤 숙소(마지막 날은 전날 밤 숙소)로 돌아간다 */
+export function lodgingLegs(submissions, dayIndex) {
+  const tonight = groupLodging(submissions, dayIndex), lastNight = dayIndex > 0 ? groupLodging(submissions, dayIndex - 1) : null;
+  const start = lastNight ?? tonight, end = tonight ?? lastNight;
+  return {...(start ? {stay_start: start} : {}), ...(end ? {stay_end: end} : {})};
+}
 const passed = (live, id, date) => live.verdicts.get(`${id}|${date}`)?.length === 0;
 
 /** P3 목록에만 있는 그날 후보(listed)를 전략 순위로 줄 세운다.
@@ -183,10 +200,14 @@ function calculatePrepared(request, dataset, profiles, dates, picked, listed = [
   // calculation, so other requests, AI previews and shelter/plain passes cannot
   // reuse results under different limits, catalogues or routing conditions.
   const dayChecks = new Map();
+  const stayLegs = new Map(dates.map((date, d) => [date, lodgingLegs(request.submissions, d)]));
+  const stayOf = date => stayLegs.get(date) ?? {};
+  const lodgingDays = [...stayLegs.values()].filter(legs => legs.stay_start || legs.stay_end).length;
   // over: 끼니 몫을 남겨 두고 검사할 때 줄인 active_min·budget_krw. 키에 넣어 줄이지 않은 검사와 섞이지 않게 한다
   const checkDay = (date, ids, over = {}) => {
     const key = JSON.stringify([date, ids, over.active_min ?? null, over.budget_krw ?? null]);
-    if (!dayChecks.has(key)) dayChecks.set(key, validateDay({...limits, ...over, date, place_ids: ids}, dataset, profiles, validationOptions));
+    // 숙소 구간은 날짜로 정해지므로 키의 date에 함께 묶인다
+    if (!dayChecks.has(key)) dayChecks.set(key, validateDay({...limits, ...over, ...stayOf(date), date, place_ids: ids}, dataset, profiles, validationOptions));
     return dayChecks.get(key);
   };
   const eligibleOn = (ids, date) => ids.filter(id => !vetoes.has(id)).flatMap(id => {
@@ -543,7 +564,9 @@ function calculatePrepared(request, dataset, profiles, dates, picked, listed = [
       + (emptyDays ? ` 일정이 비어 있는 날짜가 ${emptyDays}일입니다.` : '')
       + (estimatedCost ? ' 비용에는 공식 자료 기준 추정이 포함됩니다. 쇼핑·교통·숙박은 제외합니다.'
         : ' 비용은 확인된 입장권·대표 메뉴만 포함하며 쇼핑·교통·숙박은 제외합니다.')
-      + ' 걸음 수는 장소 사이 이동만 계산한 추정입니다.'
+      + (lodgingDays
+        ? ` 걸음 수는 장소 사이 이동과 숙소 왕복(지도에서 고른 숙소, ${lodgingDays}일)을 계산한 추정이며 장소 안 이동은 포함하지 않습니다.`
+        : ' 걸음 수는 장소 사이 이동만 계산한 추정이며 숙소 왕복과 장소 안 이동은 포함하지 않습니다.')
       + ` 환율: 1엔=${request.exchange_rate.krw_per_jpy}원 (${request.exchange_rate.as_of ?? '기준일 미지정'}).`
       + ` 모든 장소는 ${live.source === 'google_places' ? `Google 지도 영업 정보(${live.checked_on} 조회)` : '실시간 영업 확인'}로 폐업·휴무·영업시간 변경이 없는지 확인한 뒤 넣었습니다.`
       + (live.failedPlaces ? ` 실시간 확인을 통과하지 못한 ${live.failedPlaces}곳은 넣지 않았습니다.` : '')

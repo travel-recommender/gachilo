@@ -46,6 +46,29 @@ class RealRoomTests(unittest.TestCase):
         own=self.req('GET',f"/rooms/{room['roomId']}/submissions/{m['id']}",token=m['submissionToken'])[1]['submission']
         self.assertNotIn('dayStartMin',own)
 
+    def test_lodgings_are_optional_validated_rounded_and_reach_the_engine(self):
+        # 11/30: 숙소 좌표(박마다)를 받아 걸음 수에 숙소 왕복을 넣는다. 주소 글자는 받지 않는다
+        room=self.room();m=room['members'][0];picked=['osaka_009']
+        for bad in ([{'lat':1.3,'lng':103.8}],[{'lat':34.7,'lng':135.5,'address':'x'}],[{'lat':'34.7','lng':135.5}],
+                    [{'lat':float('nan'),'lng':135.5}],[{'lat':True,'lng':135.5}],{'lat':34.7,'lng':135.5},[None]*61):
+            code,data,_=self.save(room,m,picked,lodgings=bad)
+            self.assertEqual(code,400,bad);self.assertIn('lodgings',data['error'])
+        self.assertEqual(self.save(room,m,picked,lodgings=[{'lat':34.7334812,'lng':135.5002449},None])[0],200)
+        own=self.req('GET',f"/rooms/{room['roomId']}/submissions/{m['id']}",token=m['submissionToken'])[1]['submission']
+        self.assertEqual(own['lodgings'],[{'lat':34.73348,'lng':135.50024},None])
+        # 좌표가 하나도 없으면 저장하지 않는다
+        self.assertEqual(self.save(room,m,picked,lodgings=[None])[0],200)
+        own=self.req('GET',f"/rooms/{room['roomId']}/submissions/{m['id']}",token=m['submissionToken'])[1]['submission']
+        self.assertNotIn('lodgings',own)
+        # 계산 결과 요약에 숙소 왕복이 들어간다
+        self.assertEqual(self.save(room,m,picked,lodgings=[{'lat':34.73348,'lng':135.50024}])[0],200)
+        for other in room['members'][1:]:self.assertEqual(self.save(room,other,picked)[0],200)
+        code,data,_=self.calculate(room)
+        self.assertEqual(code,200,data)
+        result=self.req('GET',f"/rooms/{room['roomId']}/results",token=room['ownerToken'])[1]
+        self.assertTrue(all('숙소 왕복(지도에서 고른 숙소' in c['summary'] for c in result['candidates']),result)
+        self.assertNotIn('lodgings',json.dumps(result))
+
     def test_legacy_nonexcluded_inputs_remain_readable_but_dated_blockers_are_not_scheduled(self):
         room=self.room(count=6)
         places=self.req('GET','/api/places?limit=150')[1]['places']
