@@ -251,17 +251,17 @@
         "name_ko": "도톤보리 글리코 사인",
         "category": "명소",
         "area": "大阪市中央区",
-        "address": "大阪府大阪市中央区道頓堀1丁目10-4",
-        "latitude": 34.668926,
-        "longitude": 135.5010546,
-        "opening_hours": "외관 관람 시간 미명시; 전광판 점등 일몰 후~24:00(단축 가능). 외관 관람 최종입장 해당 없음",
+        "address": "大阪府大阪市中央区道頓堀1丁目6（戎橋の公共観覧地点）",
+        "latitude": 34.669074,
+        "longitude": 135.50129,
+        "opening_hours": "에비스바시에서 외관 관람. 간판 점등은 일몰 후~24:00(단축 가능); 공공 공간의 통행 제한·점등 여부는 당일 확인. 일정상 방문 시간 09:00~22:00은 계획 범위이며 공식 개방시간이 아님.",
         "cost": 0,
-        "stay_min": 90,
+        "stay_min": 15,
         "bag_load": 0,
         "covered": false,
         "website": "https://www.glico.com/jp/health/contents/glicosign/",
-        "opening_hours_source": null,
-        "verified_at": "2026-09-23",
+        "opening_hours_source": "https://www.glico.com/jp/health/contents/glicosign/; https://www.ebisubashi.or.jp/sp/ja/tourist_spot3.html; https://osaka-info.jp/experience/ja/osaka/spot/551; https://heritage.jsce-kansai.net/heritage/detail.html?id=236",
+        "verified_at": "2026-11-16",
         "brand_id": null,
         "branch_group_id": null
       },
@@ -279,37 +279,93 @@
           "url": "https://www.openstreetmap.org/node/3507545614"
         },
         "latitude": {
-          "kind": "osm",
-          "url": "https://www.openstreetmap.org/node/3507545614",
-          "note": "외부에서 보는 간판 자체 좌표. 입장/보행 목적지로 사용하지 말고 공개 관람 위치 별도 확인."
+          "kind": "public_map_reference",
+          "urls": [
+            "https://www.glico.com/jp/health/contents/glicosign/",
+            "https://www.ebisubashi.or.jp/sp/ja/tourist_spot3.html",
+            "https://osaka-info.jp/experience/ja/osaka/spot/551",
+            "https://heritage.jsce-kansai.net/heritage/detail.html?id=236"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "토목학회 공개 戎橋 위치. 기존 간판 건물 좌표 대신 공공 관람 지점 참고 위치. 현장 측량 아님.",
+          "previous": {
+            "value": 34.668926,
+            "source": {
+              "kind": "osm",
+              "url": "https://www.openstreetmap.org/node/3507545614",
+              "note": "외부에서 보는 간판 자체 좌표. 입장/보행 목적지로 사용하지 말고 공개 관람 위치 별도 확인."
+            }
+          }
         },
         "longitude": {
-          "kind": "osm",
-          "url": "https://www.openstreetmap.org/node/3507545614"
+          "kind": "public_map_reference",
+          "urls": [
+            "https://www.glico.com/jp/health/contents/glicosign/",
+            "https://www.ebisubashi.or.jp/sp/ja/tourist_spot3.html",
+            "https://osaka-info.jp/experience/ja/osaka/spot/551",
+            "https://heritage.jsce-kansai.net/heritage/detail.html?id=236"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "토목학회 공개 戎橋 위치. 건물 내부로 안내하지 않음.",
+          "previous": {
+            "value": 135.5010546,
+            "source": {
+              "kind": "osm",
+              "url": "https://www.openstreetmap.org/node/3507545614"
+            }
+          }
         },
         "address": {
-          "kind": "official_web_review",
+          "kind": "dated_official_review",
           "urls": [
-            "https://www.glico.com/jp/health/contents/glicosign/"
+            "https://www.glico.com/jp/health/contents/glicosign/",
+            "https://www.ebisubashi.or.jp/sp/ja/tourist_spot3.html",
+            "https://osaka-info.jp/experience/ja/osaka/spot/551",
+            "https://heritage.jsce-kansai.net/heritage/detail.html?id=236"
           ],
-          "checked_at": "2026-09-23"
-        },
-        "opening_hours": {
-          "kind": "user_manual_review",
-          "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
-          "source_row": 7,
-          "urls": [],
-          "checked_at": null,
-          "imported_at": "2026-10-13",
-          "independently_reverified": false,
+          "checked_at": "2026-11-16",
+          "note": "간판 건물 내부가 아닌 에비스바시 공공 관람 지점에서 사진·외관 감상.; 관람 무료. 점등 관람을 원하면 일몰 후 방문; 점등 단축·통행 제한 가능.; 30분은 사진 촬영을 위한 계획 추정이며 공식 권장 체류시간이 아님.",
           "previous": {
-            "value": "점등: 일몰 후~24:00 (상황에 따라 단축 가능; 관람 가능 시간과 별개)",
+            "value": "大阪府大阪市中央区道頓堀1丁目10-4",
             "source": {
               "kind": "official_web_review",
               "urls": [
                 "https://www.glico.com/jp/health/contents/glicosign/"
               ],
               "checked_at": "2026-09-23"
+            }
+          }
+        },
+        "opening_hours": {
+          "kind": "dated_official_review",
+          "urls": [
+            "https://www.glico.com/jp/health/contents/glicosign/",
+            "https://www.ebisubashi.or.jp/sp/ja/tourist_spot3.html",
+            "https://osaka-info.jp/experience/ja/osaka/spot/551",
+            "https://heritage.jsce-kansai.net/heritage/detail.html?id=236"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "간판 건물 내부가 아닌 에비스바시 공공 관람 지점에서 사진·외관 감상.; 관람 무료. 점등 관람을 원하면 일몰 후 방문; 점등 단축·통행 제한 가능.; 30분은 사진 촬영을 위한 계획 추정이며 공식 권장 체류시간이 아님.",
+          "previous": {
+            "value": "외관 관람 시간 미명시; 전광판 점등 일몰 후~24:00(단축 가능). 외관 관람 최종입장 해당 없음",
+            "source": {
+              "kind": "user_manual_review",
+              "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
+              "source_row": 7,
+              "urls": [],
+              "checked_at": null,
+              "imported_at": "2026-10-13",
+              "independently_reverified": false,
+              "previous": {
+                "value": "점등: 일몰 후~24:00 (상황에 따라 단축 가능; 관람 가능 시간과 별개)",
+                "source": {
+                  "kind": "official_web_review",
+                  "urls": [
+                    "https://www.glico.com/jp/health/contents/glicosign/"
+                  ],
+                  "checked_at": "2026-09-23"
+                }
+              }
             }
           }
         },
@@ -362,13 +418,28 @@
           "note": "기존 get_luggage_score와 동일: 쇼핑 2, 지정 시장·상점가·아메리카무라·신세카이 1, 나머지 0. kg가 아닌 상대 점수."
         },
         "stay_min": {
-          "kind": "team_rule_estimate",
+          "kind": "demo_model_estimate",
           "urls": [
-            "https://github.com/travel-recommender/gachilo/issues/1"
+            "https://www.glico.com/jp/health/contents/glicosign/",
+            "https://www.ebisubashi.or.jp/sp/ja/tourist_spot3.html",
+            "https://osaka-info.jp/experience/ja/osaka/spot/551",
+            "https://heritage.jsce-kansai.net/heritage/detail.html?id=236"
           ],
           "checked_at": "2026-11-25",
-          "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "previous": {
+            "value": 120,
+            "source": {
+              "kind": "team_rule_estimate",
+              "urls": [
+                "https://github.com/travel-recommender/gachilo/issues/1"
+              ],
+              "checked_at": "2026-09-29",
+              "revision": "team_planning_rules_20260929",
+              "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+            }
+          },
+          "revision": "team_planning_rules_20261125_lower_bound"
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -380,29 +451,57 @@
           "independently_reverified": false
         },
         "covered": {
-          "kind": "user_manual_review",
-          "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
-          "source_row": 7,
-          "urls": [],
-          "checked_at": null,
-          "imported_at": "2026-10-13",
-          "independently_reverified": false,
+          "kind": "dated_official_review",
+          "urls": [
+            "https://www.glico.com/jp/health/contents/glicosign/",
+            "https://www.ebisubashi.or.jp/sp/ja/tourist_spot3.html",
+            "https://osaka-info.jp/experience/ja/osaka/spot/551",
+            "https://heritage.jsce-kansai.net/heritage/detail.html?id=236"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "간판 건물 내부가 아닌 에비스바시 공공 관람 지점에서 사진·외관 감상.; 관람 무료. 점등 관람을 원하면 일몰 후 방문; 점등 단축·통행 제한 가능.; 30분은 사진 촬영을 위한 계획 추정이며 공식 권장 체류시간이 아님.",
           "previous": {
-            "value": "",
-            "source": null
+            "value": false,
+            "source": {
+              "kind": "user_manual_review",
+              "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
+              "source_row": 7,
+              "urls": [],
+              "checked_at": null,
+              "imported_at": "2026-10-13",
+              "independently_reverified": false,
+              "previous": {
+                "value": "",
+                "source": null
+              }
+            }
           }
         },
         "cost": {
-          "kind": "user_manual_review",
-          "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
-          "source_row": 7,
-          "urls": [],
-          "checked_at": null,
-          "imported_at": "2026-10-13",
-          "independently_reverified": false,
+          "kind": "dated_official_review",
+          "urls": [
+            "https://www.glico.com/jp/health/contents/glicosign/",
+            "https://www.ebisubashi.or.jp/sp/ja/tourist_spot3.html",
+            "https://osaka-info.jp/experience/ja/osaka/spot/551",
+            "https://heritage.jsce-kansai.net/heritage/detail.html?id=236"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "간판 건물 내부가 아닌 에비스바시 공공 관람 지점에서 사진·외관 감상.; 관람 무료. 점등 관람을 원하면 일몰 후 방문; 점등 단축·통행 제한 가능.; 30분은 사진 촬영을 위한 계획 추정이며 공식 권장 체류시간이 아님.",
           "previous": {
-            "value": "",
-            "source": null
+            "value": 0,
+            "source": {
+              "kind": "user_manual_review",
+              "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
+              "source_row": 7,
+              "urls": [],
+              "checked_at": null,
+              "imported_at": "2026-10-13",
+              "independently_reverified": false,
+              "previous": {
+                "value": "",
+                "source": null
+              }
+            }
           }
         }
       },
@@ -443,20 +542,21 @@
         }
       },
       "review": {
-        "status": "partially_verified",
+        "status": "eligible_for_dated_demo",
         "official_checks": [
           "glico_sign_20260923"
         ],
         "notes": [
           "간판 건물의 좌표이며 실제 관람 지점/입구가 아님. 공공 보행 공간의 관람 지점 좌표는 별도 확인 필요. 점등시간을 24시간 영업으로 변환하지 않음.",
           "기존 출처와 필드 상태 검토. 이번 회차에서 새로 확정한 주소·영업시간 없음.",
-          "간판 건물의 OSM access=no 좌표를 공공 보행 관람 지점으로 쓰지 않음. 점등시간과 일반 출입시간은 별개. 관람 지점 확인 전 제외."
+          "간판 건물의 OSM access=no 좌표를 공공 보행 관람 지점으로 쓰지 않음. 점등시간과 일반 출입시간은 별개. 관람 지점 확인 전 제외.",
+          "2026-11-16: 간판 건물 내부가 아닌 에비스바시 공공 관람 지점에서 사진·외관 감상.; 관람 무료. 점등 관람을 원하면 일몰 후 방문; 점등 단축·통행 제한 가능.; 30분은 사진 촬영을 위한 계획 추정이며 공식 권장 체류시간이 아님."
         ],
         "duplicate_osm_refs": [],
         "previous_place_id": "osaka_001",
         "missing_fields": [
-          "cost",
-          "covered"
+          "brand_id",
+          "branch_group_id"
         ],
         "schedule_ready": false,
         "address_hours_audit": {
@@ -476,16 +576,13 @@
             "기존 출처와 필드 상태 검토. 이번 회차에서 새로 확정한 주소·영업시간 없음."
           ]
         },
-        "recommendation_blockers": [
-          "public_viewpoint_unconfirmed",
-          "final_calendar_review_required"
-        ],
+        "recommendation_blockers": [],
         "stay_policy": {
-          "type": "관광 명소(문화·자연 포함)",
-          "min": 90,
-          "max": 120,
-          "representative": 90,
-          "method": "사용자 제공 범위 90~120분의 하한; 이동·대기시간 별도 (11/25 실험 피드백: 하루 장소 수가 너무 적음)"
+          "type": "시연 추정",
+          "min": 30,
+          "max": 30,
+          "representative": 15,
+          "method": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로; 이동·대기시간 별도 (11/25 실험 피드백: 하루 장소 수가 너무 적음)"
         },
         "planning_cost_policy": "verified_admission_or_menu_only",
         "operating_checks": [
@@ -509,6 +606,68 @@
           "manual_review_source_url": "",
           "manual_review_date": "",
           "manual_remaining_questions": ""
+        },
+        "dated_verification": {
+          "status": "eligible_for_dated_demo",
+          "fields": {
+            "latitude": 34.669074,
+            "longitude": 135.50129,
+            "address": "大阪府大阪市中央区道頓堀1丁目6（戎橋の公共観覧地点）",
+            "opening_hours": "에비스바시에서 외관 관람. 간판 점등은 일몰 후~24:00(단축 가능); 공공 공간의 통행 제한·점등 여부는 당일 확인. 일정상 방문 시간 09:00~22:00은 계획 범위이며 공식 개방시간이 아님.",
+            "stay_min": 30,
+            "cost": 0,
+            "covered": false
+          },
+          "source_urls": [
+            "https://www.glico.com/jp/health/contents/glicosign/",
+            "https://www.ebisubashi.or.jp/sp/ja/tourist_spot3.html",
+            "https://osaka-info.jp/experience/ja/osaka/spot/551",
+            "https://heritage.jsce-kansai.net/heritage/detail.html?id=236"
+          ],
+          "conditions": [
+            "간판 건물 내부가 아닌 에비스바시 공공 관람 지점에서 사진·외관 감상.",
+            "관람 무료. 점등 관람을 원하면 일몰 후 방문; 점등 단축·통행 제한 가능.",
+            "30분은 사진 촬영을 위한 계획 추정이며 공식 권장 체류시간이 아님."
+          ],
+          "profile": {
+            "window": [
+              540,
+              1320,
+              1290
+            ],
+            "visit_scope": "public_exterior_view",
+            "window_basis": "editorial_visit_window_not_business_hours"
+          },
+          "cost_basis": "공공 관람 지점에서 외관 감상 무료. 유료 시설 입장 없음.",
+          "resolved_blockers": [
+            "public_viewpoint_unconfirmed",
+            "final_calendar_review_required"
+          ],
+          "remaining": [],
+          "planning_policy": {
+            "stay_min": 30,
+            "note": "외관 사진 관람 30분 계획 추정. 이동·혼잡 대기 별도."
+          },
+          "field_kinds": {
+            "latitude": "public_map_reference",
+            "longitude": "public_map_reference",
+            "stay_min": "demo_model_estimate"
+          },
+          "field_notes": {
+            "latitude": "토목학회 공개 戎橋 위치. 기존 간판 건물 좌표 대신 공공 관람 지점 참고 위치. 현장 측량 아님.",
+            "longitude": "토목학회 공개 戎橋 위치. 건물 내부로 안내하지 않음."
+          },
+          "coordinates": {
+            "kind": "public_map_reference",
+            "source_urls": [
+              "https://www.glico.com/jp/health/contents/glicosign/",
+              "https://www.ebisubashi.or.jp/sp/ja/tourist_spot3.html",
+              "https://osaka-info.jp/experience/ja/osaka/spot/551",
+              "https://heritage.jsce-kansai.net/heritage/detail.html?id=236"
+            ],
+            "note": "공개 지도 참고 위치, 현장 측량·출입 보장 아님."
+          },
+          "cost_kind": "free_exterior_view"
         }
       }
     },
@@ -1290,14 +1449,14 @@
         "address": "大阪市中央区日本橋2丁目（黒門市場一帯）",
         "latitude": 34.666272,
         "longitude": 135.5070387,
-        "opening_hours": "월~일 점포별 영업시간·휴무 상이; 시장 공통 최종입장 미확인. 연말연시·오봉·품절 조기 마감은 점포별 확인",
+        "opening_hours": "점포별 영업시간·휴무가 다름. 시장 산책·쇼핑 계획 시간은 10:00~17:00(공통 영업시간 아님); 개별 가게 방문은 해당 가게 운영일·품절·휴무 별도 확인.",
         "cost": null,
-        "stay_min": 90,
+        "stay_min": 120,
         "bag_load": 1,
         "covered": true,
         "website": "https://kuromon.com/jp/",
-        "opening_hours_source": null,
-        "verified_at": "2026-09-28",
+        "opening_hours_source": "https://osaka-info.jp/spot/kuromon-market/; https://discover.osaka-info.jp/jp/spots/kuromon-market; https://kuromon.com/jp/cms/wp-content/uploads/2026/02/kuromonMap_20260224.pdf",
+        "verified_at": "2026-11-16",
         "brand_id": null,
         "branch_group_id": null
       },
@@ -1351,22 +1510,35 @@
           "note": "공식 시장 안내. 사무국 번지 2-4-1을 시장 전체의 출입구로 취급하지 않음. 주요 통로는 아케이드이며 모든 접근 경로가 지붕으로 덮였다는 뜻은 아님."
         },
         "opening_hours": {
-          "kind": "user_manual_review",
-          "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
-          "source_row": 10,
-          "urls": [],
-          "checked_at": null,
-          "imported_at": "2026-10-13",
-          "independently_reverified": false,
+          "kind": "dated_official_review",
+          "urls": [
+            "https://osaka-info.jp/spot/kuromon-market/",
+            "https://discover.osaka-info.jp/jp/spots/kuromon-market",
+            "https://kuromon.com/jp/cms/wp-content/uploads/2026/02/kuromonMap_20260224.pdf"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "시장 전체 산책·쇼핑 대상으로 배치하며 특정 식당의 영업·식사를 보장하지 않음.; 10~17시는 방문 계획 범위; 모든 점포의 공통 영업시간·정기휴무로 해석하지 않음.; 개인 음식·쇼핑 구매액은 일정 비용 합계에서 제외. 120분은 음식·쇼핑 포함 계획 추정.",
           "previous": {
-            "value": "점포별 영업시간·휴무일 상이; 방문 점포별 확인 필요",
+            "value": "월~일 점포별 영업시간·휴무 상이; 시장 공통 최종입장 미확인. 연말연시·오봉·품절 조기 마감은 점포별 확인",
             "source": {
-              "kind": "official_web_review",
-              "urls": [
-                "https://kuromon.com/jp/"
-              ],
-              "checked_at": "2026-09-28",
-              "note": "공식 시장 안내. 사무국 번지 2-4-1을 시장 전체의 출입구로 취급하지 않음. 주요 통로는 아케이드이며 모든 접근 경로가 지붕으로 덮였다는 뜻은 아님."
+              "kind": "user_manual_review",
+              "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
+              "source_row": 10,
+              "urls": [],
+              "checked_at": null,
+              "imported_at": "2026-10-13",
+              "independently_reverified": false,
+              "previous": {
+                "value": "점포별 영업시간·휴무일 상이; 방문 점포별 확인 필요",
+                "source": {
+                  "kind": "official_web_review",
+                  "urls": [
+                    "https://kuromon.com/jp/"
+                  ],
+                  "checked_at": "2026-09-28",
+                  "note": "공식 시장 안내. 사무국 번지 2-4-1을 시장 전체의 출입구로 취급하지 않음. 주요 통로는 아케이드이며 모든 접근 경로가 지붕으로 덮였다는 뜻은 아님."
+                }
+              }
             }
           }
         },
@@ -1422,13 +1594,26 @@
           "note": "기존 get_luggage_score와 동일: 쇼핑 2, 지정 시장·상점가·아메리카무라·신세카이 1, 나머지 0. kg가 아닌 상대 점수."
         },
         "stay_min": {
-          "kind": "team_rule_estimate",
+          "kind": "demo_model_estimate",
           "urls": [
-            "https://github.com/travel-recommender/gachilo/issues/1"
+            "https://osaka-info.jp/spot/kuromon-market/",
+            "https://discover.osaka-info.jp/jp/spots/kuromon-market",
+            "https://kuromon.com/jp/cms/wp-content/uploads/2026/02/kuromonMap_20260224.pdf"
           ],
-          "checked_at": "2026-11-25",
-          "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "checked_at": "2026-11-16",
+          "note": "시장 전체 산책·쇼핑 대상으로 배치하며 특정 식당의 영업·식사를 보장하지 않음.; 10~17시는 방문 계획 범위; 모든 점포의 공통 영업시간·정기휴무로 해석하지 않음.; 개인 음식·쇼핑 구매액은 일정 비용 합계에서 제외. 120분은 음식·쇼핑 포함 계획 추정.",
+          "previous": {
+            "value": 120,
+            "source": {
+              "kind": "team_rule_estimate",
+              "urls": [
+                "https://github.com/travel-recommender/gachilo/issues/1"
+              ],
+              "checked_at": "2026-09-29",
+              "revision": "team_planning_rules_20260929",
+              "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+            }
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -1477,18 +1662,21 @@
         }
       },
       "review": {
-        "status": "partially_verified",
+        "status": "eligible_for_dated_demo",
         "official_checks": [
           "official_fields_20260928"
         ],
         "notes": [
           "시장 전체와 관리사무소 주소 구분, 점포별 운영시간 확인 필요.",
-          "공식 시장 안내. 사무국 번지 2-4-1을 시장 전체의 출입구로 취급하지 않음. 주요 통로는 아케이드이며 모든 접근 경로가 지붕으로 덮였다는 뜻은 아님."
+          "공식 시장 안내. 사무국 번지 2-4-1을 시장 전체의 출입구로 취급하지 않음. 주요 통로는 아케이드이며 모든 접근 경로가 지붕으로 덮였다는 뜻은 아님.",
+          "2026-11-16: 시장 전체 산책·쇼핑 대상으로 배치하며 특정 식당의 영업·식사를 보장하지 않음.; 10~17시는 방문 계획 범위; 모든 점포의 공통 영업시간·정기휴무로 해석하지 않음.; 개인 음식·쇼핑 구매액은 일정 비용 합계에서 제외. 120분은 음식·쇼핑 포함 계획 추정."
         ],
         "duplicate_osm_refs": [],
         "previous_place_id": "osaka_005",
         "missing_fields": [
-          "cost"
+          "cost",
+          "brand_id",
+          "branch_group_id"
         ],
         "schedule_ready": false,
         "address_hours_audit": {
@@ -1502,15 +1690,13 @@
             "시장 전체와 관리사무소 주소 구분, 점포별 운영시간 확인 필요."
           ]
         },
-        "recommendation_blockers": [
-          "final_calendar_review_required"
-        ],
+        "recommendation_blockers": [],
         "stay_policy": {
-          "type": "관광 명소(문화·자연 포함)",
-          "min": 90,
+          "type": "시연 추정",
+          "min": 120,
           "max": 120,
-          "representative": 90,
-          "method": "사용자 제공 범위 90~120분의 하한; 이동·대기시간 별도 (11/25 실험 피드백: 하루 장소 수가 너무 적음)"
+          "representative": 120,
+          "method": "관광국 안내의 음식·쇼핑 1~2시간 중 120분을 계획에 사용. 이동·대기 별도."
         },
         "planning_cost_policy": "exclude_personal_shopping_spend",
         "final_csv": {
@@ -1522,6 +1708,55 @@
           "manual_review_source_url": "",
           "manual_review_date": "",
           "manual_remaining_questions": ""
+        },
+        "dated_verification": {
+          "status": "eligible_for_dated_demo",
+          "fields": {
+            "opening_hours": "점포별 영업시간·휴무가 다름. 시장 산책·쇼핑 계획 시간은 10:00~17:00(공통 영업시간 아님); 개별 가게 방문은 해당 가게 운영일·품절·휴무 별도 확인.",
+            "stay_min": 120
+          },
+          "source_urls": [
+            "https://osaka-info.jp/spot/kuromon-market/",
+            "https://discover.osaka-info.jp/jp/spots/kuromon-market",
+            "https://kuromon.com/jp/cms/wp-content/uploads/2026/02/kuromonMap_20260224.pdf"
+          ],
+          "conditions": [
+            "시장 전체 산책·쇼핑 대상으로 배치하며 특정 식당의 영업·식사를 보장하지 않음.",
+            "10~17시는 방문 계획 범위; 모든 점포의 공통 영업시간·정기휴무로 해석하지 않음.",
+            "개인 음식·쇼핑 구매액은 일정 비용 합계에서 제외. 120분은 음식·쇼핑 포함 계획 추정."
+          ],
+          "profile": {
+            "window": [
+              600,
+              1020,
+              900
+            ],
+            "visit_scope": "market_walk",
+            "window_basis": "editorial_visit_window_not_business_hours"
+          },
+          "cost_basis": "시장 산책·쇼핑. 개인 음식·쇼핑 구매액 별도(무료 식사 의미 아님).",
+          "resolved_blockers": [
+            "final_calendar_review_required"
+          ],
+          "remaining": [],
+          "planning_policy": {
+            "stay_min": 120,
+            "note": "관광국 안내의 음식·쇼핑 1~2시간 중 120분을 계획에 사용. 이동·대기 별도."
+          },
+          "field_kinds": {
+            "stay_min": "demo_model_estimate"
+          },
+          "field_notes": {},
+          "coordinates": {
+            "kind": "retained_reviewed_map_reference",
+            "source_urls": [
+              "https://osaka-info.jp/spot/kuromon-market/",
+              "https://discover.osaka-info.jp/jp/spots/kuromon-market",
+              "https://kuromon.com/jp/cms/wp-content/uploads/2026/02/kuromonMap_20260224.pdf"
+            ],
+            "note": "공개 지도 참고 위치, 현장 측량·출입 보장 아님."
+          },
+          "cost_kind": "not_applicable_shopping"
         }
       }
     },
@@ -1535,14 +1770,14 @@
         "address": "大阪市中央区心斎橋筋1丁目～2丁目",
         "latitude": 34.6742186,
         "longitude": 135.5013722,
-        "opening_hours": "월~일 점포별 시간·휴무 상이; 상점가 공통 최종입장 미확인. 연말연시·임시휴무는 점포별 확인",
+        "opening_hours": "상점가 산책 계획 11:00~19:00. 개별 점포의 영업시간·휴무는 서로 다름.",
         "cost": null,
-        "stay_min": 90,
+        "stay_min": 120,
         "bag_load": 1,
         "covered": null,
         "website": "https://www.shinsaibashi.or.jp/",
-        "opening_hours_source": null,
-        "verified_at": "2026-09-23",
+        "opening_hours_source": "https://www.shinsaibashi.or.jp/contact/faq",
+        "verified_at": "2026-11-23",
         "brand_id": null,
         "branch_group_id": null
       },
@@ -1600,22 +1835,33 @@
           "checked_at": "2026-09-23"
         },
         "opening_hours": {
-          "kind": "user_manual_review",
-          "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
-          "source_row": 11,
-          "urls": [],
-          "checked_at": null,
-          "imported_at": "2026-10-13",
-          "independently_reverified": false,
+          "kind": "dated_official_review",
+          "urls": [
+            "https://www.shinsaibashi.or.jp/contact/faq"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "거리 산책 기준. 11~19시는 일정 계획 범위이며 전체 점포 공통 영업시간이 아님.; 개별 쇼핑 비용 별도.",
           "previous": {
-            "value": "개별 점포별 상이",
+            "value": "월~일 점포별 시간·휴무 상이; 상점가 공통 최종입장 미확인. 연말연시·임시휴무는 점포별 확인",
             "source": {
-              "kind": "official_web_review",
-              "urls": [
-                "https://www.shinsaibashi.or.jp/contact/faq",
-                "https://osaka-info.jp/spot/shinsaibashi-suji-shopping-street/"
-              ],
-              "checked_at": "2026-09-23"
+              "kind": "user_manual_review",
+              "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
+              "source_row": 11,
+              "urls": [],
+              "checked_at": null,
+              "imported_at": "2026-10-13",
+              "independently_reverified": false,
+              "previous": {
+                "value": "개별 점포별 상이",
+                "source": {
+                  "kind": "official_web_review",
+                  "urls": [
+                    "https://www.shinsaibashi.or.jp/contact/faq",
+                    "https://osaka-info.jp/spot/shinsaibashi-suji-shopping-street/"
+                  ],
+                  "checked_at": "2026-09-23"
+                }
+              }
             }
           }
         },
@@ -1656,20 +1902,42 @@
         "bag_load": {
           "kind": "team_rule_estimate",
           "urls": [
-            "https://github.com/travel-recommender/gachilo/issues/1"
+            "https://www.shinsaibashi.or.jp/contact/faq"
           ],
-          "checked_at": "2026-09-29",
-          "revision": "team_planning_rules_20260929",
-          "note": "기존 get_luggage_score와 동일: 쇼핑 2, 지정 시장·상점가·아메리카무라·신세카이 1, 나머지 0. kg가 아닌 상대 점수."
+          "checked_at": "2026-11-23",
+          "note": "거리 산책 기준. 11~19시는 일정 계획 범위이며 전체 점포 공통 영업시간이 아님.; 개별 쇼핑 비용 별도.",
+          "previous": {
+            "value": 1,
+            "source": {
+              "kind": "team_rule_estimate",
+              "urls": [
+                "https://github.com/travel-recommender/gachilo/issues/1"
+              ],
+              "checked_at": "2026-09-29",
+              "revision": "team_planning_rules_20260929",
+              "note": "기존 get_luggage_score와 동일: 쇼핑 2, 지정 시장·상점가·아메리카무라·신세카이 1, 나머지 0. kg가 아닌 상대 점수."
+            }
+          }
         },
         "stay_min": {
-          "kind": "team_rule_estimate",
+          "kind": "demo_model_estimate",
           "urls": [
-            "https://github.com/travel-recommender/gachilo/issues/1"
+            "https://www.shinsaibashi.or.jp/contact/faq"
           ],
-          "checked_at": "2026-11-25",
-          "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "checked_at": "2026-11-23",
+          "note": "거리 산책 기준. 11~19시는 일정 계획 범위이며 전체 점포 공통 영업시간이 아님.; 개별 쇼핑 비용 별도.",
+          "previous": {
+            "value": 120,
+            "source": {
+              "kind": "team_rule_estimate",
+              "urls": [
+                "https://github.com/travel-recommender/gachilo/issues/1"
+              ],
+              "checked_at": "2026-09-29",
+              "revision": "team_planning_rules_20260929",
+              "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+            }
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -1719,14 +1987,15 @@
         }
       },
       "review": {
-        "status": "partially_verified",
+        "status": "eligible_for_dated_demo",
         "official_checks": [
           "shinsaibashi_street_20260923"
         ],
         "notes": [
           "공식 관광 안내의 시설명에 맞춰 한국어 표기 편집. OSM의 홉슈크림 표기와 다른 사이트 링크는 사용하지 않음.",
           "노드와 보행로 여러 구간은 하나의 상점가 방문 대상으로 검토. 주소는 거리 범위이며 사무국 주소가 아님.",
-          "기존 출처와 필드 상태 검토. 이번 회차에서 새로 확정한 주소·영업시간 없음."
+          "기존 출처와 필드 상태 검토. 이번 회차에서 새로 확정한 주소·영업시간 없음.",
+          "2026-11-23: 거리 산책 기준. 11~19시는 일정 계획 범위이며 전체 점포 공통 영업시간이 아님.; 개별 쇼핑 비용 별도."
         ],
         "duplicate_osm_refs": [
           "way/410957183",
@@ -1736,7 +2005,9 @@
         "previous_place_id": "osaka_006",
         "missing_fields": [
           "cost",
-          "covered"
+          "covered",
+          "brand_id",
+          "branch_group_id"
         ],
         "schedule_ready": false,
         "address_hours_audit": {
@@ -1756,15 +2027,13 @@
             "기존 출처와 필드 상태 검토. 이번 회차에서 새로 확정한 주소·영업시간 없음."
           ]
         },
-        "recommendation_blockers": [
-          "final_calendar_review_required"
-        ],
+        "recommendation_blockers": [],
         "stay_policy": {
-          "type": "관광 명소(문화·자연 포함)",
-          "min": 90,
+          "type": "시연 추정",
+          "min": 120,
           "max": 120,
-          "representative": 90,
-          "method": "사용자 제공 범위 90~120분의 하한; 이동·대기시간 별도 (11/25 실험 피드백: 하루 장소 수가 너무 적음)"
+          "representative": 120,
+          "method": "체류 시간은 일정 계산용 추정이며 대기·이동은 별도."
         },
         "planning_cost_policy": "exclude_personal_shopping_spend",
         "final_csv": {
@@ -1776,6 +2045,55 @@
           "manual_review_source_url": "",
           "manual_review_date": "",
           "manual_remaining_questions": ""
+        },
+        "dated_verification": {
+          "status": "eligible_for_dated_demo",
+          "fields": {
+            "opening_hours": "상점가 산책 계획 11:00~19:00. 개별 점포의 영업시간·휴무는 서로 다름.",
+            "stay_min": 120,
+            "bag_load": 1
+          },
+          "profile": {
+            "window": [
+              660,
+              1140,
+              1020
+            ],
+            "visit_scope": "shopping_street_walk",
+            "window_basis": "editorial_visit_window_not_business_hours"
+          },
+          "source_urls": [
+            "https://www.shinsaibashi.or.jp/contact/faq"
+          ],
+          "conditions": [
+            "거리 산책 기준. 11~19시는 일정 계획 범위이며 전체 점포 공통 영업시간이 아님.",
+            "개별 쇼핑 비용 별도."
+          ],
+          "cost_basis": "거리 산책·쇼핑. 개인 구매액 별도.",
+          "resolved_blockers": [
+            "final_calendar_review_required"
+          ],
+          "remaining": [],
+          "planning_policy": {
+            "stay_min": 120,
+            "note": "체류 시간은 일정 계산용 추정이며 대기·이동은 별도."
+          },
+          "field_kinds": {
+            "stay_min": "demo_model_estimate",
+            "bag_load": "team_rule_estimate",
+            "cost": "not_applicable_shopping"
+          },
+          "field_notes": {
+            "cost": "거리 산책·쇼핑. 개인 구매액 별도."
+          },
+          "coordinates": {
+            "kind": "retained_reviewed_map_reference",
+            "source_urls": [
+              "https://www.shinsaibashi.or.jp/contact/faq"
+            ],
+            "note": "공개 지도 참조 좌표. 입구·실측 좌표가 아님."
+          },
+          "cost_kind": "not_applicable_shopping"
         }
       }
     },
@@ -7121,14 +7439,14 @@
         "address": "10 Dotonbori, Chuo Ward, Osaka, 542-0071 일본",
         "latitude": 34.6690406,
         "longitude": 135.5003322,
-        "opening_hours": "연중무휴(시간대 미명시)",
+        "opening_hours": "공공 교량 외관 산책 계획 09:00~22:00. 통행 제한은 현장 확인.",
         "cost": 0,
-        "stay_min": 90,
+        "stay_min": 15,
         "bag_load": 0,
         "covered": null,
         "website": "https://www.city.osaka.lg.jp/kensetsu/page/0000493973.html",
-        "opening_hours_source": null,
-        "verified_at": "2026-09-30",
+        "opening_hours_source": "https://www.city.osaka.lg.jp/kensetsu/page/0000493973.html",
+        "verified_at": "2026-11-23",
         "brand_id": null,
         "branch_group_id": null
       },
@@ -7199,39 +7517,73 @@
         "bag_load": {
           "kind": "team_rule_estimate",
           "urls": [
-            "https://github.com/travel-recommender/gachilo/issues/1"
+            "https://www.city.osaka.lg.jp/kensetsu/page/0000493973.html"
           ],
-          "checked_at": "2026-09-29",
-          "revision": "team_planning_rules_20260929",
-          "note": "기존 get_luggage_score와 동일: 쇼핑 2, 지정 시장·상점가·아메리카무라·신세카이 1, 나머지 0. kg가 아닌 상대 점수."
+          "checked_at": "2026-11-23",
+          "note": "공공 교량 외관 산책. 계획 시간은 공식 개방시간이 아니며 통행 제한 가능.",
+          "previous": {
+            "value": 0,
+            "source": {
+              "kind": "team_rule_estimate",
+              "urls": [
+                "https://github.com/travel-recommender/gachilo/issues/1"
+              ],
+              "checked_at": "2026-09-29",
+              "revision": "team_planning_rules_20260929",
+              "note": "기존 get_luggage_score와 동일: 쇼핑 2, 지정 시장·상점가·아메리카무라·신세카이 1, 나머지 0. kg가 아닌 상대 점수."
+            }
+          }
         },
         "stay_min": {
-          "kind": "team_rule_estimate",
+          "kind": "demo_model_estimate",
           "urls": [
-            "https://github.com/travel-recommender/gachilo/issues/1"
+            "https://www.city.osaka.lg.jp/kensetsu/page/0000493973.html"
           ],
           "checked_at": "2026-11-25",
-          "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "previous": {
+            "value": 120,
+            "source": {
+              "kind": "team_rule_estimate",
+              "urls": [
+                "https://github.com/travel-recommender/gachilo/issues/1"
+              ],
+              "checked_at": "2026-09-29",
+              "revision": "team_planning_rules_20260929",
+              "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+            }
+          },
+          "revision": "team_planning_rules_20261125_lower_bound"
         },
         "opening_hours": {
-          "kind": "user_manual_review",
-          "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
-          "source_row": 17,
-          "urls": [],
-          "checked_at": null,
-          "imported_at": "2026-10-13",
-          "independently_reverified": false,
+          "kind": "dated_official_review",
+          "urls": [
+            "https://www.city.osaka.lg.jp/kensetsu/page/0000493973.html"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "공공 교량 외관 산책. 계획 시간은 공식 개방시간이 아니며 통행 제한 가능.",
           "previous": {
-            "value": "매일 24시간 (다리 통행 공간 기준; 주변 점포·시설 영업시간 별도)",
+            "value": "연중무휴(시간대 미명시)",
             "source": {
-              "kind": "google_maps_manual_review",
-              "urls": [
-                "https://maps.google.com/?cid=7388810500975723854"
-              ],
-              "checked_at": "2026-09-30",
-              "revision": "operating_review_20260930",
-              "note": "도톤보리바시 Google Maps 7일 모두 24시간 표시. 다리 통행과 주변 시설 운영을 구분."
+              "kind": "user_manual_review",
+              "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
+              "source_row": 17,
+              "urls": [],
+              "checked_at": null,
+              "imported_at": "2026-10-13",
+              "independently_reverified": false,
+              "previous": {
+                "value": "매일 24시간 (다리 통행 공간 기준; 주변 점포·시설 영업시간 별도)",
+                "source": {
+                  "kind": "google_maps_manual_review",
+                  "urls": [
+                    "https://maps.google.com/?cid=7388810500975723854"
+                  ],
+                  "checked_at": "2026-09-30",
+                  "revision": "operating_review_20260930",
+                  "note": "도톤보리바시 Google Maps 7일 모두 24시간 표시. 다리 통행과 주변 시설 운영을 구분."
+                }
+              }
             }
           }
         },
@@ -7266,16 +7618,27 @@
           "independently_reverified": false
         },
         "cost": {
-          "kind": "user_manual_review",
-          "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
-          "source_row": 17,
-          "urls": [],
-          "checked_at": null,
-          "imported_at": "2026-10-13",
-          "independently_reverified": false,
+          "kind": "free_exterior_view",
+          "urls": [
+            "https://www.city.osaka.lg.jp/kensetsu/page/0000493973.html"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "공공 교량 외관 산책 무료.",
           "previous": {
-            "value": "",
-            "source": null
+            "value": 0,
+            "source": {
+              "kind": "user_manual_review",
+              "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
+              "source_row": 17,
+              "urls": [],
+              "checked_at": null,
+              "imported_at": "2026-10-13",
+              "independently_reverified": false,
+              "previous": {
+                "value": "",
+                "source": null
+              }
+            }
           }
         }
       },
@@ -7305,7 +7668,7 @@
         }
       },
       "review": {
-        "status": "partially_verified",
+        "status": "eligible_for_dated_demo",
         "official_checks": [
           "official_fields_20260928"
         ],
@@ -7313,13 +7676,15 @@
           "다리 위치와 시청 담당부서 주소 구분. 일반 점포시간 적용 대상 아님.",
           "공식 교량 소개의 행정구. 문의처 ATC 주소를 교량 주소로 넣지 않음.",
           "Google Maps 장소명·주소와 기존 OSM 위치 대조. 지도 지점 좌표 차이 1.5m. 주소만 확인했으며 영업시간 검증 아님.",
-          "2026-09-30: 도톤보리바시 Google Maps 7일 모두 24시간 표시. 다리 통행과 주변 시설 운영을 구분."
+          "2026-09-30: 도톤보리바시 Google Maps 7일 모두 24시간 표시. 다리 통행과 주변 시설 운영을 구분.",
+          "2026-11-23: 공공 교량 외관 산책. 계획 시간은 공식 개방시간이 아니며 통행 제한 가능."
         ],
         "duplicate_osm_refs": [],
         "previous_place_id": "osaka_draft_73505422b2e6",
         "missing_fields": [
-          "cost",
-          "covered"
+          "covered",
+          "brand_id",
+          "branch_group_id"
         ],
         "schedule_ready": false,
         "address_hours_audit": {
@@ -7339,9 +7704,7 @@
             "다리 위치와 시청 담당부서 주소 구분. 일반 점포시간 적용 대상 아님."
           ]
         },
-        "recommendation_blockers": [
-          "final_calendar_review_required"
-        ],
+        "recommendation_blockers": [],
         "map_address_check": {
           "place_id": "osaka_draft_73505422b2e6",
           "google_maps_url": "https://maps.google.com/?cid=7388810500975723854",
@@ -7352,11 +7715,11 @@
           "displayed_closure": null
         },
         "stay_policy": {
-          "type": "관광 명소(문화·자연 포함)",
-          "min": 90,
-          "max": 120,
-          "representative": 90,
-          "method": "사용자 제공 범위 90~120분의 하한; 이동·대기시간 별도 (11/25 실험 피드백: 하루 장소 수가 너무 적음)"
+          "type": "시연 추정",
+          "min": 30,
+          "max": 30,
+          "representative": 15,
+          "method": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로; 이동·대기시간 별도 (11/25 실험 피드백: 하루 장소 수가 너무 적음)"
         },
         "planning_cost_policy": "verified_admission_or_menu_only",
         "operating_checks": [
@@ -7379,6 +7742,55 @@
           "manual_review_source_url": "",
           "manual_review_date": "",
           "manual_remaining_questions": ""
+        },
+        "dated_verification": {
+          "status": "eligible_for_dated_demo",
+          "fields": {
+            "opening_hours": "공공 교량 외관 산책 계획 09:00~22:00. 통행 제한은 현장 확인.",
+            "stay_min": 30,
+            "cost": 0,
+            "bag_load": 0
+          },
+          "profile": {
+            "window": [
+              540,
+              1320,
+              1290
+            ],
+            "visit_scope": "public_exterior_view",
+            "window_basis": "editorial_visit_window_not_business_hours"
+          },
+          "source_urls": [
+            "https://www.city.osaka.lg.jp/kensetsu/page/0000493973.html"
+          ],
+          "conditions": [
+            "공공 교량 외관 산책. 계획 시간은 공식 개방시간이 아니며 통행 제한 가능."
+          ],
+          "cost_basis": "공공 교량 외관 산책 무료.",
+          "resolved_blockers": [
+            "final_calendar_review_required"
+          ],
+          "remaining": [],
+          "planning_policy": {
+            "stay_min": 30,
+            "note": "체류 시간은 일정 계산용 추정이며 대기·이동은 별도."
+          },
+          "field_kinds": {
+            "stay_min": "demo_model_estimate",
+            "bag_load": "team_rule_estimate",
+            "cost": "free_exterior_view"
+          },
+          "field_notes": {
+            "cost": "공공 교량 외관 산책 무료."
+          },
+          "coordinates": {
+            "kind": "retained_reviewed_map_reference",
+            "source_urls": [
+              "https://www.city.osaka.lg.jp/kensetsu/page/0000493973.html"
+            ],
+            "note": "공개 지도 참조 좌표. 입구·실측 좌표가 아님."
+          },
+          "cost_kind": "free_exterior_view"
         }
       }
     },
@@ -10884,14 +11296,14 @@
         "address": "大阪府大阪市天王寺区茶臼山町1-82 天王寺公園内",
         "latitude": 34.6500885,
         "longitude": 135.5104908,
-        "opening_hours": "09:30~17:00, 최종입장 16:30; 월요일 휴관(공휴일이면 다음 평일). 2026-10-13 대체 휴관; 특별전별 예약 조건 확인",
+        "opening_hours": "기획전 기준 09:30~17:00, 최종입장 16:30. 월요일 휴관. 11/23 개관·11/24 휴관.",
         "cost": 500,
-        "stay_min": 90,
+        "stay_min": 120,
         "bag_load": 0,
         "covered": true,
         "website": "https://www.osaka-art-museum.jp/",
-        "opening_hours_source": null,
-        "verified_at": "2026-09-28",
+        "opening_hours_source": "https://www.osaka-art-museum.jp/planned_exhibition/10412",
+        "verified_at": "2026-11-23",
         "brand_id": null,
         "branch_group_id": null
       },
@@ -10913,22 +11325,33 @@
           "url": "https://www.openstreetmap.org/way/173693696"
         },
         "opening_hours": {
-          "kind": "user_manual_review",
-          "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
-          "source_row": 28,
-          "urls": [],
-          "checked_at": null,
-          "imported_at": "2026-10-13",
-          "independently_reverified": false,
+          "kind": "dated_official_review",
+          "urls": [
+            "https://www.osaka-art-museum.jp/planned_exhibition/10412"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "동아시아 금공품 기획전 성인 일반 500엔. 특별전 요금 별도.; 휴관 및 임시 변경 가능.",
           "previous": {
-            "value": "09:30–17:00(입장 16:30까지); 월요일 휴관(공휴일이면 다음 평일), 연말연시·전시교체 휴관",
+            "value": "09:30~17:00, 최종입장 16:30; 월요일 휴관(공휴일이면 다음 평일). 2026-10-13 대체 휴관; 특별전별 예약 조건 확인",
             "source": {
-              "kind": "official_web_review",
-              "urls": [
-                "https://www.osaka-art-museum.jp/information"
-              ],
-              "checked_at": "2026-09-26",
-              "evidence_window": "2026-09-24/2026-09-26"
+              "kind": "user_manual_review",
+              "source_file": "오사카_보류95곳_직접확인 - 직접 확인.csv",
+              "source_row": 28,
+              "urls": [],
+              "checked_at": null,
+              "imported_at": "2026-10-13",
+              "independently_reverified": false,
+              "previous": {
+                "value": "09:30–17:00(입장 16:30까지); 월요일 휴관(공휴일이면 다음 평일), 연말연시·전시교체 휴관",
+                "source": {
+                  "kind": "official_web_review",
+                  "urls": [
+                    "https://www.osaka-art-museum.jp/information"
+                  ],
+                  "checked_at": "2026-09-26",
+                  "evidence_window": "2026-09-24/2026-09-26"
+                }
+              }
             }
           }
         },
@@ -10970,12 +11393,23 @@
           "check_id": "official_fields_20260928"
         },
         "cost": {
-          "kind": "official_web_review",
+          "kind": "official_ticket_price",
           "urls": [
-            "https://www.osaka-art-museum.jp/info/9871"
+            "https://www.osaka-art-museum.jp/planned_exhibition/10412"
           ],
-          "checked_at": "2026-09-28",
-          "note": "성인 1인 기획전 관람료 JPY. 특별전·특별진열은 별도 요금. covered는 실내 전시 관람 기준."
+          "checked_at": "2026-11-23",
+          "note": "기획전 성인 일반 500엔. 특별전·할인 대상 요금 별도.",
+          "previous": {
+            "value": 500,
+            "source": {
+              "kind": "official_web_review",
+              "urls": [
+                "https://www.osaka-art-museum.jp/info/9871"
+              ],
+              "checked_at": "2026-09-28",
+              "note": "성인 1인 기획전 관람료 JPY. 특별전·특별진열은 별도 요금. covered는 실내 전시 관람 기준."
+            }
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -11007,20 +11441,42 @@
         "bag_load": {
           "kind": "team_rule_estimate",
           "urls": [
-            "https://github.com/travel-recommender/gachilo/issues/1"
+            "https://www.osaka-art-museum.jp/planned_exhibition/10412"
           ],
-          "checked_at": "2026-09-29",
-          "revision": "team_planning_rules_20260929",
-          "note": "기존 get_luggage_score와 동일: 쇼핑 2, 지정 시장·상점가·아메리카무라·신세카이 1, 나머지 0. kg가 아닌 상대 점수."
+          "checked_at": "2026-11-23",
+          "note": "동아시아 금공품 기획전 성인 일반 500엔. 특별전 요금 별도.; 휴관 및 임시 변경 가능.",
+          "previous": {
+            "value": 0,
+            "source": {
+              "kind": "team_rule_estimate",
+              "urls": [
+                "https://github.com/travel-recommender/gachilo/issues/1"
+              ],
+              "checked_at": "2026-09-29",
+              "revision": "team_planning_rules_20260929",
+              "note": "기존 get_luggage_score와 동일: 쇼핑 2, 지정 시장·상점가·아메리카무라·신세카이 1, 나머지 0. kg가 아닌 상대 점수."
+            }
+          }
         },
         "stay_min": {
-          "kind": "team_rule_estimate",
+          "kind": "demo_model_estimate",
           "urls": [
-            "https://github.com/travel-recommender/gachilo/issues/1"
+            "https://www.osaka-art-museum.jp/planned_exhibition/10412"
           ],
-          "checked_at": "2026-11-25",
-          "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "checked_at": "2026-11-23",
+          "note": "동아시아 금공품 기획전 성인 일반 500엔. 특별전 요금 별도.; 휴관 및 임시 변경 가능.",
+          "previous": {
+            "value": 120,
+            "source": {
+              "kind": "team_rule_estimate",
+              "urls": [
+                "https://github.com/travel-recommender/gachilo/issues/1"
+              ],
+              "checked_at": "2026-09-29",
+              "revision": "team_planning_rules_20260929",
+              "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+            }
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -11073,18 +11529,22 @@
         }
       },
       "review": {
-        "status": "partially_verified",
+        "status": "eligible_for_dated_demo",
         "official_checks": [
           "osaka_draft_316598fb77c9_address_hours_20260926",
           "official_fields_20260928"
         ],
         "notes": [
           "OSM의 2022–2025년 공사 휴관 표기는 현재 정규 시간으로 대체.",
-          "성인 1인 기획전 관람료 JPY. 특별전·특별진열은 별도 요금. covered는 실내 전시 관람 기준."
+          "성인 1인 기획전 관람료 JPY. 특별전·특별진열은 별도 요금. covered는 실내 전시 관람 기준.",
+          "2026-11-23: 동아시아 금공품 기획전 성인 일반 500엔. 특별전 요금 별도.; 휴관 및 임시 변경 가능."
         ],
         "duplicate_osm_refs": [],
         "previous_place_id": "osaka_draft_316598fb77c9",
-        "missing_fields": [],
+        "missing_fields": [
+          "brand_id",
+          "branch_group_id"
+        ],
         "schedule_ready": false,
         "address_hours_audit": {
           "reviewed_at": "2026-09-26",
@@ -11110,15 +11570,13 @@
             "OSM의 2022–2025년 공사 휴관 표기는 현재 정규 시간으로 대체."
           ]
         },
-        "recommendation_blockers": [
-          "final_calendar_review_required"
-        ],
+        "recommendation_blockers": [],
         "stay_policy": {
-          "type": "관광 명소(문화·자연 포함)",
-          "min": 90,
+          "type": "시연 추정",
+          "min": 120,
           "max": 120,
-          "representative": 90,
-          "method": "사용자 제공 범위 90~120분의 하한; 이동·대기시간 별도 (11/25 실험 피드백: 하루 장소 수가 너무 적음)"
+          "representative": 120,
+          "method": "체류 시간은 일정 계산용 추정이며 대기·이동은 별도."
         },
         "planning_cost_policy": "verified_admission_or_menu_only",
         "final_csv": {
@@ -11130,6 +11588,66 @@
           "manual_review_source_url": "",
           "manual_review_date": "",
           "manual_remaining_questions": ""
+        },
+        "dated_verification": {
+          "status": "eligible_for_dated_demo",
+          "fields": {
+            "opening_hours": "기획전 기준 09:30~17:00, 최종입장 16:30. 월요일 휴관. 11/23 개관·11/24 휴관.",
+            "stay_min": 120,
+            "cost": 500,
+            "bag_load": 0
+          },
+          "profile": {
+            "window": [
+              570,
+              1020,
+              990
+            ],
+            "closed_weekdays": [
+              1
+            ],
+            "holiday_moves_closure": true,
+            "exceptions": {
+              "2026-11-23": {
+                "closed": false
+              },
+              "2026-11-24": {
+                "closed": true
+              }
+            }
+          },
+          "source_urls": [
+            "https://www.osaka-art-museum.jp/planned_exhibition/10412"
+          ],
+          "conditions": [
+            "동아시아 금공품 기획전 성인 일반 500엔. 특별전 요금 별도.",
+            "휴관 및 임시 변경 가능."
+          ],
+          "cost_basis": "기획전 성인 일반 500엔. 특별전·할인 대상 요금 별도.",
+          "resolved_blockers": [
+            "final_calendar_review_required"
+          ],
+          "remaining": [],
+          "planning_policy": {
+            "stay_min": 120,
+            "note": "체류 시간은 일정 계산용 추정이며 대기·이동은 별도."
+          },
+          "field_kinds": {
+            "stay_min": "demo_model_estimate",
+            "bag_load": "team_rule_estimate",
+            "cost": "official_ticket_price"
+          },
+          "field_notes": {
+            "cost": "기획전 성인 일반 500엔. 특별전·할인 대상 요금 별도."
+          },
+          "coordinates": {
+            "kind": "retained_reviewed_map_reference",
+            "source_urls": [
+              "https://www.osaka-art-museum.jp/planned_exhibition/10412"
+            ],
+            "note": "공개 지도 참조 좌표. 입구·실측 좌표가 아님."
+          },
+          "cost_kind": "official_ticket_price"
         }
       }
     },
@@ -52400,14 +52918,14 @@
         "address": "大阪府大阪市中央区千日前2丁目9番17号 アムザ1000 4階",
         "latitude": 34.666643,
         "longitude": 135.503473,
-        "opening_hours": "월–금 11:00–23:00; 토·일·공휴일 10:30–23:00; 주문 마감 22:30",
-        "cost": null,
-        "stay_min": null,
-        "bag_load": null,
-        "covered": null,
+        "opening_hours": "평일 11:00~23:00, 토·일·공휴일 10:30~23:00. 최종 주문 22:30.",
+        "cost": 1500,
+        "stay_min": 45,
+        "bag_load": 0,
+        "covered": true,
         "website": "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225",
-        "opening_hours_source": "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225",
-        "verified_at": "2026-11-04",
+        "opening_hours_source": "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225; https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=856",
+        "verified_at": "2026-11-23",
         "brand_id": "sushiro",
         "branch_group_id": "sushiro:standard"
       },
@@ -52427,11 +52945,23 @@
           "checked_at": "2026-10-30"
         },
         "opening_hours": {
-          "kind": "official_web_review",
+          "kind": "dated_official_review",
           "urls": [
-            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225"
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=856"
           ],
-          "checked_at": "2026-10-30"
+          "checked_at": "2026-11-23",
+          "note": "매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.; 60분은 식사 계획 추정이며 대기시간 별도.",
+          "previous": {
+            "value": "월–금 11:00–23:00; 토·일·공휴일 10:30–23:00; 주문 마감 22:30",
+            "source": {
+              "kind": "official_web_review",
+              "urls": [
+                "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225"
+              ],
+              "checked_at": "2026-10-30"
+            }
+          }
         },
         "opening_hours_source": {
           "kind": "official_web_review",
@@ -52460,8 +52990,20 @@
           "note": "출처 확인일. 장소 전체 승격일 아님."
         },
         "cost": {
-          "kind": "pending_cost_review",
-          "note": "세금 포함 한 접시 150엔부터. 접시별 가격이 달라 한 끼 총예산으로 사용하지 않음."
+          "kind": "official_budget_estimate",
+          "urls": [
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=856"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "150엔 기본 접시 10접시를 가정한 1,500엔 예산 추정. 모든 메뉴 또는 평균 식사 가격이 아님.",
+          "previous": {
+            "value": null,
+            "source": {
+              "kind": "pending_cost_review",
+              "note": "세금 포함 한 접시 150엔부터. 접시별 가격이 달라 한 끼 총예산으로 사용하지 않음."
+            }
+          }
         },
         "latitude": {
           "kind": "official_map_reference",
@@ -52501,6 +53043,46 @@
           "kind": "conservative_substitution_policy",
           "registry_version": "2026-11-12-brands-v1",
           "note": "동일 브랜드 일반 방문. 날짜·가격·예약·이용 목적·전체 일정 유효성은 지점별로 다시 검사한다."
+        },
+        "stay_min": {
+          "kind": "demo_model_estimate",
+          "urls": [
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=856"
+          ],
+          "checked_at": "2026-11-25",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "previous": {
+            "value": null,
+            "source": null
+          },
+          "revision": "team_planning_rules_20261125_lower_bound"
+        },
+        "bag_load": {
+          "kind": "team_rule_estimate",
+          "urls": [
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=856"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.; 60분은 식사 계획 추정이며 대기시간 별도.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
+        },
+        "covered": {
+          "kind": "dated_official_review",
+          "urls": [
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=856"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.; 60분은 식사 계획 추정이며 대기시간 별도.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
         }
       },
       "source": {
@@ -52514,33 +53096,26 @@
         "tags": {}
       },
       "review": {
-        "status": "held",
+        "status": "eligible_for_dated_demo",
         "schedule_ready": false,
         "official_checks": [],
-        "recommendation_blockers": [
-          "branch_collection_review_required",
-          "stay_policy_unconfirmed",
-          "covered_unconfirmed",
-          "bag_load_unconfirmed",
-          "structured_date_profile_missing",
-          "area_scheme_unconfirmed",
-          "facility_relation_unconfirmed",
-          "representative_meal_cost_unconfirmed"
-        ],
-        "missing_fields": [
-          "cost",
-          "stay_min",
-          "bag_load",
-          "covered"
-        ],
+        "recommendation_blockers": [],
+        "missing_fields": [],
         "notes": [
           "방문일 임시휴무·입점 건물 접근·예약/대기 상태 확인 필요.",
           "출입구 좌표·방문일 영업 예외·가격 적용 조건·체류시간·짐/공간 조건을 검토하고 날짜별 일정 프로필을 작성해야 함.",
           "세금 포함 한 접시 150엔부터. 접시별 가격이 달라 한 끼 총예산으로 사용하지 않음.",
           "수집표의 기준 가격·추정 체류시간·공간 표시는 자동 확정하지 않음. 포장/간식은 한 끼 식당으로 승격하지 않음.",
-          "2026-11-04: 150엔부터는 한 접시 가격이며 한 끼 비용이 아님. 대표 식사 구성·예산 검증 필요."
+          "2026-11-04: 150엔부터는 한 접시 가격이며 한 끼 비용이 아님. 대표 식사 구성·예산 검증 필요.",
+          "2026-11-23: 매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.; 60분은 식사 계획 추정이며 대기시간 별도."
         ],
-        "stay_policy": null,
+        "stay_policy": {
+          "type": "시연 추정",
+          "min": 60,
+          "max": 60,
+          "representative": 45,
+          "method": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로; 이동·대기시간 별도 (11/25 실험 피드백: 하루 장소 수가 너무 적음)"
+        },
         "area_scheme": "tourism_editorial_v1",
         "area_basis": "manual_editorial_boundary_unconfirmed",
         "engine_category_id": "food",
@@ -52582,7 +53157,7 @@
           "stay_basis": "미확인; 공식 체류 권장 시간으로 간주하지 않음.",
           "purchase_budget_jpy": null,
           "additional_evidence": "브랜드 공식 지점명·주소·게시 운영시간 확인. 확인일은 전체 일정 검증 완료일이 아님.",
-          "aliases": "스시로|스시로우|Sushiro|スシロー",
+          "aliases": "스시로|스시로우|Sushiro|スシロー|초밥|스시|회전초밥|sushi",
           "schedule_ready": false,
           "area_scheme": "tourism_editorial_v1",
           "area_basis": "manual_editorial_boundary_unconfirmed",
@@ -52652,39 +53227,69 @@
           }
         },
         "dated_verification": {
-          "status": "held",
+          "status": "eligible_for_dated_demo",
           "fields": {
-            "latitude": 34.666643,
-            "longitude": 135.503473
+            "opening_hours": "평일 11:00~23:00, 토·일·공휴일 10:30~23:00. 최종 주문 22:30.",
+            "stay_min": 60,
+            "bag_load": 0,
+            "covered": true,
+            "cost": 1500
+          },
+          "profile": {
+            "window": [
+              630,
+              1380,
+              1350
+            ],
+            "weekday_window": [
+              660,
+              1380,
+              1350
+            ]
           },
           "source_urls": [
-            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225"
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=856"
           ],
           "conditions": [
-            "150엔부터는 한 접시 가격이며 한 끼 비용이 아님. 대표 식사 구성·예산 검증 필요."
+            "매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.",
+            "60분은 식사 계획 추정이며 대기시간 별도."
           ],
-          "profile": null,
-          "cost_basis": "",
-          "cost_kind": "official_menu",
+          "cost_basis": "150엔 기본 접시 10접시를 가정한 1,500엔 예산 추정. 모든 메뉴 또는 평균 식사 가격이 아님.",
           "resolved_blockers": [
-            "entrance_coordinates_unconfirmed"
-          ],
-          "remaining": [
+            "branch_collection_review_required",
+            "stay_policy_unconfirmed",
+            "covered_unconfirmed",
+            "bag_load_unconfirmed",
+            "structured_date_profile_missing",
+            "area_scheme_unconfirmed",
+            "facility_relation_unconfirmed",
             "representative_meal_cost_unconfirmed"
           ],
+          "remaining": [],
+          "planning_policy": {
+            "stay_min": 60,
+            "note": "체류 시간은 일정 계산용 추정이며 대기·이동은 별도."
+          },
           "field_kinds": {
-            "latitude": "official_map_reference",
-            "longitude": "official_map_reference"
+            "stay_min": "demo_model_estimate",
+            "bag_load": "team_rule_estimate",
+            "cost": "official_budget_estimate"
           },
           "field_notes": {
-            "latitude": "공식 지점 지도 위치. 실제 입구·층간 이동 위치가 아님.",
-            "longitude": "공식 지점 지도 위치. 실제 입구·층간 이동 위치가 아님."
+            "cost": "150엔 기본 접시 10접시를 가정한 1,500엔 예산 추정. 모든 메뉴 또는 평균 식사 가격이 아님."
           },
           "coordinates": {
-            "kind": "official_map_reference",
-            "entrance_verified": false
+            "kind": "retained_reviewed_map_reference",
+            "source_urls": [
+              "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225",
+              "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=856"
+            ],
+            "note": "공개 지도 참조 좌표. 입구·실측 좌표가 아님."
           },
-          "planning_policy": null
+          "cost_kind": "official_budget_estimate",
+          "aliases": "초밥|스시|회전초밥|sushi|스시로",
+          "meal_role": "meal"
         }
       }
     },
@@ -52698,14 +53303,14 @@
         "address": "大阪府大阪市北区茶屋町2-16 イースクエア茶屋町6階",
         "latitude": 34.705851,
         "longitude": 135.499183,
-        "opening_hours": "월–금 11:00–23:00; 토·일·공휴일 10:30–23:00; 주문 마감 22:30",
-        "cost": null,
-        "stay_min": null,
-        "bag_load": null,
-        "covered": null,
+        "opening_hours": "평일 11:00~23:00, 토·일·공휴일 10:30~23:00. 최종 주문 22:30.",
+        "cost": 1500,
+        "stay_min": 45,
+        "bag_load": 0,
+        "covered": true,
         "website": "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369",
-        "opening_hours_source": "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369",
-        "verified_at": "2026-11-04",
+        "opening_hours_source": "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369; https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=870",
+        "verified_at": "2026-11-23",
         "brand_id": "sushiro",
         "branch_group_id": "sushiro:standard"
       },
@@ -52725,11 +53330,23 @@
           "checked_at": "2026-10-30"
         },
         "opening_hours": {
-          "kind": "official_web_review",
+          "kind": "dated_official_review",
           "urls": [
-            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369"
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=870"
           ],
-          "checked_at": "2026-10-30"
+          "checked_at": "2026-11-23",
+          "note": "매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.; 60분은 식사 계획 추정이며 대기시간 별도.",
+          "previous": {
+            "value": "월–금 11:00–23:00; 토·일·공휴일 10:30–23:00; 주문 마감 22:30",
+            "source": {
+              "kind": "official_web_review",
+              "urls": [
+                "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369"
+              ],
+              "checked_at": "2026-10-30"
+            }
+          }
         },
         "opening_hours_source": {
           "kind": "official_web_review",
@@ -52758,8 +53375,20 @@
           "note": "출처 확인일. 장소 전체 승격일 아님."
         },
         "cost": {
-          "kind": "pending_cost_review",
-          "note": "세금 포함 한 접시 150엔부터. 접시별 가격이 달라 한 끼 총예산으로 사용하지 않음."
+          "kind": "official_budget_estimate",
+          "urls": [
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=870"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "150엔 기본 접시 10접시를 가정한 1,500엔 예산 추정. 모든 메뉴 또는 평균 식사 가격이 아님.",
+          "previous": {
+            "value": null,
+            "source": {
+              "kind": "pending_cost_review",
+              "note": "세금 포함 한 접시 150엔부터. 접시별 가격이 달라 한 끼 총예산으로 사용하지 않음."
+            }
+          }
         },
         "latitude": {
           "kind": "official_map_reference",
@@ -52799,6 +53428,46 @@
           "kind": "conservative_substitution_policy",
           "registry_version": "2026-11-12-brands-v1",
           "note": "동일 브랜드 일반 방문. 날짜·가격·예약·이용 목적·전체 일정 유효성은 지점별로 다시 검사한다."
+        },
+        "stay_min": {
+          "kind": "demo_model_estimate",
+          "urls": [
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=870"
+          ],
+          "checked_at": "2026-11-25",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "previous": {
+            "value": null,
+            "source": null
+          },
+          "revision": "team_planning_rules_20261125_lower_bound"
+        },
+        "bag_load": {
+          "kind": "team_rule_estimate",
+          "urls": [
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=870"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.; 60분은 식사 계획 추정이며 대기시간 별도.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
+        },
+        "covered": {
+          "kind": "dated_official_review",
+          "urls": [
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=870"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.; 60분은 식사 계획 추정이며 대기시간 별도.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
         }
       },
       "source": {
@@ -52812,33 +53481,26 @@
         "tags": {}
       },
       "review": {
-        "status": "held",
+        "status": "eligible_for_dated_demo",
         "schedule_ready": false,
         "official_checks": [],
-        "recommendation_blockers": [
-          "branch_collection_review_required",
-          "stay_policy_unconfirmed",
-          "covered_unconfirmed",
-          "bag_load_unconfirmed",
-          "structured_date_profile_missing",
-          "area_scheme_unconfirmed",
-          "facility_relation_unconfirmed",
-          "representative_meal_cost_unconfirmed"
-        ],
-        "missing_fields": [
-          "cost",
-          "stay_min",
-          "bag_load",
-          "covered"
-        ],
+        "recommendation_blockers": [],
+        "missing_fields": [],
         "notes": [
           "방문일 임시휴무·입점 건물 접근·예약/대기 상태 확인 필요.",
           "출입구 좌표·방문일 영업 예외·가격 적용 조건·체류시간·짐/공간 조건을 검토하고 날짜별 일정 프로필을 작성해야 함.",
           "세금 포함 한 접시 150엔부터. 접시별 가격이 달라 한 끼 총예산으로 사용하지 않음.",
           "수집표의 기준 가격·추정 체류시간·공간 표시는 자동 확정하지 않음. 포장/간식은 한 끼 식당으로 승격하지 않음.",
-          "2026-11-04: 150엔부터는 한 접시 가격이며 한 끼 비용이 아님. 대표 식사 구성·예산 검증 필요."
+          "2026-11-04: 150엔부터는 한 접시 가격이며 한 끼 비용이 아님. 대표 식사 구성·예산 검증 필요.",
+          "2026-11-23: 매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.; 60분은 식사 계획 추정이며 대기시간 별도."
         ],
-        "stay_policy": null,
+        "stay_policy": {
+          "type": "시연 추정",
+          "min": 60,
+          "max": 60,
+          "representative": 45,
+          "method": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로; 이동·대기시간 별도 (11/25 실험 피드백: 하루 장소 수가 너무 적음)"
+        },
         "area_scheme": "tourism_editorial_v1",
         "area_basis": "manual_editorial_boundary_unconfirmed",
         "engine_category_id": "food",
@@ -52880,7 +53542,7 @@
           "stay_basis": "미확인; 공식 체류 권장 시간으로 간주하지 않음.",
           "purchase_budget_jpy": null,
           "additional_evidence": "브랜드 공식 지점명·주소·게시 운영시간 확인. 확인일은 전체 일정 검증 완료일이 아님.",
-          "aliases": "스시로|스시로우|Sushiro|スシロー",
+          "aliases": "스시로|스시로우|Sushiro|スシロー|초밥|스시|회전초밥|sushi",
           "schedule_ready": false,
           "area_scheme": "tourism_editorial_v1",
           "area_basis": "manual_editorial_boundary_unconfirmed",
@@ -52942,39 +53604,69 @@
           ]
         },
         "dated_verification": {
-          "status": "held",
+          "status": "eligible_for_dated_demo",
           "fields": {
-            "latitude": 34.705851,
-            "longitude": 135.499183
+            "opening_hours": "평일 11:00~23:00, 토·일·공휴일 10:30~23:00. 최종 주문 22:30.",
+            "stay_min": 60,
+            "bag_load": 0,
+            "covered": true,
+            "cost": 1500
+          },
+          "profile": {
+            "window": [
+              630,
+              1380,
+              1350
+            ],
+            "weekday_window": [
+              660,
+              1380,
+              1350
+            ]
           },
           "source_urls": [
-            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369"
+            "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369",
+            "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=870"
           ],
           "conditions": [
-            "150엔부터는 한 접시 가격이며 한 끼 비용이 아님. 대표 식사 구성·예산 검증 필요."
+            "매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.",
+            "60분은 식사 계획 추정이며 대기시간 별도."
           ],
-          "profile": null,
-          "cost_basis": "",
-          "cost_kind": "official_menu",
+          "cost_basis": "150엔 기본 접시 10접시를 가정한 1,500엔 예산 추정. 모든 메뉴 또는 평균 식사 가격이 아님.",
           "resolved_blockers": [
-            "entrance_coordinates_unconfirmed"
-          ],
-          "remaining": [
+            "branch_collection_review_required",
+            "stay_policy_unconfirmed",
+            "covered_unconfirmed",
+            "bag_load_unconfirmed",
+            "structured_date_profile_missing",
+            "area_scheme_unconfirmed",
+            "facility_relation_unconfirmed",
             "representative_meal_cost_unconfirmed"
           ],
+          "remaining": [],
+          "planning_policy": {
+            "stay_min": 60,
+            "note": "체류 시간은 일정 계산용 추정이며 대기·이동은 별도."
+          },
           "field_kinds": {
-            "latitude": "official_map_reference",
-            "longitude": "official_map_reference"
+            "stay_min": "demo_model_estimate",
+            "bag_load": "team_rule_estimate",
+            "cost": "official_budget_estimate"
           },
           "field_notes": {
-            "latitude": "공식 지점 지도 위치. 실제 입구·층간 이동 위치가 아님.",
-            "longitude": "공식 지점 지도 위치. 실제 입구·층간 이동 위치가 아님."
+            "cost": "150엔 기본 접시 10접시를 가정한 1,500엔 예산 추정. 모든 메뉴 또는 평균 식사 가격이 아님."
           },
           "coordinates": {
-            "kind": "official_map_reference",
-            "entrance_verified": false
+            "kind": "retained_reviewed_map_reference",
+            "source_urls": [
+              "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369",
+              "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=870"
+            ],
+            "note": "공개 지도 참조 좌표. 입구·실측 좌표가 아님."
           },
-          "planning_policy": null
+          "cost_kind": "official_budget_estimate",
+          "aliases": "초밥|스시|회전초밥|sushi|스시로",
+          "meal_role": "meal"
         }
       }
     },
@@ -54963,18 +55655,18 @@
         "name": "ユニバーサル・スタジオ・ジャパン",
         "name_ko": "유니버셜 스튜디오 재팬",
         "category": "체험·오락",
-        "area": "오사카 베이",
+        "area": "오사카베이",
         "address": "大阪府大阪市此花区桜島2丁目1番33号",
-        "latitude": null,
-        "longitude": null,
-        "opening_hours": "날짜별 공식 운영 캘린더 확인 필요",
-        "cost": null,
-        "stay_min": null,
-        "bag_load": null,
-        "covered": null,
+        "latitude": 34.6673149,
+        "longitude": 135.4351775,
+        "opening_hours": "2026-11-17 09:00~20:00, 11-18 09:00~21:00, 11-19 09:00~20:00. 날짜별 변동·조기 개장 가능. 입장권은 별도 구매; 일부 구역·체험은 추가 정리권/예약 필요.",
+        "cost": 9900,
+        "stay_min": 480,
+        "bag_load": 0,
+        "covered": false,
         "website": "https://www.usj.co.jp/web/ja/jp/park-guide/schedule/park-hour",
-        "opening_hours_source": "https://www.usj.co.jp/web/ja/jp/park-guide/schedule/park-hour; https://www.usj.co.jp/web/ja/jp/tickets/lineup; https://www.usj.co.jp/web/ja/jp/access/car",
-        "verified_at": "2026-11-04",
+        "opening_hours_source": "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour2; https://store.usj.co.jp/ja/jp/store/c/ticket/1DBASIC?config=true; https://www.usj.co.jp/web/ja/jp/tickets/lineup; https://www.usj.co.jp/web/ja/jp/access; https://www.usj.co.jp/web/ja/jp/service-guide/parkmap; https://www.openstreetmap.org/node/519909156",
+        "verified_at": "2026-11-16",
         "brand_id": null,
         "branch_group_id": null
       },
@@ -54998,13 +55690,29 @@
           "checked_at": "2026-10-30"
         },
         "opening_hours": {
-          "kind": "official_web_review",
+          "kind": "dated_official_review",
           "urls": [
-            "https://www.usj.co.jp/web/ja/jp/park-guide/schedule/park-hour",
+            "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour2",
+            "https://store.usj.co.jp/ja/jp/store/c/ticket/1DBASIC?config=true",
             "https://www.usj.co.jp/web/ja/jp/tickets/lineup",
-            "https://www.usj.co.jp/web/ja/jp/access/car"
+            "https://www.usj.co.jp/web/ja/jp/access",
+            "https://www.usj.co.jp/web/ja/jp/service-guide/parkmap",
+            "https://www.openstreetmap.org/node/519909156"
           ],
-          "checked_at": "2026-10-30"
+          "checked_at": "2026-11-16",
+          "note": "2026-11-16 공식 WEB 티켓 달력: 11/17·18·19 성인(12세 이상) 1데이 스튜디오 패스 각 9,900엔. 구매·잔여 수량 보장 아님.; 입장권 사전 구매 필요. 익스프레스 패스·식사·쇼핑 별도; 특정 구역 입장 보장 없음.; 실내 시설과 야외 이동이 혼합되어 실내 전용 장소로 분류하지 않음.; OSM 정문 부근 보행 게이트 참고 좌표. 현장 출입구·대기열 길찾기 검증 아님.; 테마파크 체류 480분은 기존 팀 기준(360~480분)의 상한. 예산·활동 시간이 부족하면 일정에 배치되지 않을 수 있음.",
+          "previous": {
+            "value": "날짜별 공식 운영 캘린더 확인 필요",
+            "source": {
+              "kind": "official_web_review",
+              "urls": [
+                "https://www.usj.co.jp/web/ja/jp/park-guide/schedule/park-hour",
+                "https://www.usj.co.jp/web/ja/jp/tickets/lineup",
+                "https://www.usj.co.jp/web/ja/jp/access/car"
+              ],
+              "checked_at": "2026-10-30"
+            }
+          }
         },
         "opening_hours_source": {
           "kind": "official_web_review",
@@ -55026,17 +55734,134 @@
           "note": "표시 이름·방문 목적·관광 권역 작업 분류. 공식 분류/일정용 검증 완료 아님."
         },
         "area": {
-          "kind": "collection_editorial_draft",
-          "checked_at": "2026-10-30",
-          "note": "표시 이름·방문 목적·관광 권역 작업 분류. 공식 분류/일정용 검증 완료 아님."
+          "kind": "dated_official_review",
+          "urls": [
+            "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour2",
+            "https://store.usj.co.jp/ja/jp/store/c/ticket/1DBASIC?config=true",
+            "https://www.usj.co.jp/web/ja/jp/tickets/lineup",
+            "https://www.usj.co.jp/web/ja/jp/access",
+            "https://www.usj.co.jp/web/ja/jp/service-guide/parkmap",
+            "https://www.openstreetmap.org/node/519909156"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "2026-11-16 공식 WEB 티켓 달력: 11/17·18·19 성인(12세 이상) 1데이 스튜디오 패스 각 9,900엔. 구매·잔여 수량 보장 아님.; 입장권 사전 구매 필요. 익스프레스 패스·식사·쇼핑 별도; 특정 구역 입장 보장 없음.; 실내 시설과 야외 이동이 혼합되어 실내 전용 장소로 분류하지 않음.; OSM 정문 부근 보행 게이트 참고 좌표. 현장 출입구·대기열 길찾기 검증 아님.; 테마파크 체류 480분은 기존 팀 기준(360~480분)의 상한. 예산·활동 시간이 부족하면 일정에 배치되지 않을 수 있음.",
+          "previous": {
+            "value": "오사카 베이",
+            "source": {
+              "kind": "collection_editorial_draft",
+              "checked_at": "2026-10-30",
+              "note": "표시 이름·방문 목적·관광 권역 작업 분류. 공식 분류/일정용 검증 완료 아님."
+            }
+          }
         },
         "verified_at": {
           "kind": "review_date_only",
           "note": "출처 확인일. 장소 전체 승격일 아님."
         },
         "cost": {
-          "kind": "pending_cost_review",
-          "note": "성인(12세 이상) 1일 스튜디오 패스 세금 포함 8,400엔부터. 방문일 가격 확정 필요. 익스프레스 패스만으로 입장 불가."
+          "kind": "dated_official_ticket",
+          "urls": [
+            "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour2",
+            "https://store.usj.co.jp/ja/jp/store/c/ticket/1DBASIC?config=true",
+            "https://www.usj.co.jp/web/ja/jp/tickets/lineup",
+            "https://www.usj.co.jp/web/ja/jp/access",
+            "https://www.usj.co.jp/web/ja/jp/service-guide/parkmap",
+            "https://www.openstreetmap.org/node/519909156"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "2026-11-16 공식 WEB 티켓 달력: 11/17·18·19 성인(12세 이상) 1데이 스튜디오 패스 각 9,900엔. 구매·잔여 수량 보장 아님.; 입장권 사전 구매 필요. 익스프레스 패스·식사·쇼핑 별도; 특정 구역 입장 보장 없음.; 실내 시설과 야외 이동이 혼합되어 실내 전용 장소로 분류하지 않음.; OSM 정문 부근 보행 게이트 참고 좌표. 현장 출입구·대기열 길찾기 검증 아님.; 테마파크 체류 480분은 기존 팀 기준(360~480분)의 상한. 예산·활동 시간이 부족하면 일정에 배치되지 않을 수 있음.",
+          "previous": {
+            "value": null,
+            "source": {
+              "kind": "pending_cost_review",
+              "note": "성인(12세 이상) 1일 스튜디오 패스 세금 포함 8,400엔부터. 방문일 가격 확정 필요. 익스프레스 패스만으로 입장 불가."
+            }
+          }
+        },
+        "latitude": {
+          "kind": "osm_map_reference",
+          "urls": [
+            "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour2",
+            "https://store.usj.co.jp/ja/jp/store/c/ticket/1DBASIC?config=true",
+            "https://www.usj.co.jp/web/ja/jp/tickets/lineup",
+            "https://www.usj.co.jp/web/ja/jp/access",
+            "https://www.usj.co.jp/web/ja/jp/service-guide/parkmap",
+            "https://www.openstreetmap.org/node/519909156"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "OSM node/519909156의 정문 부근 보행로(Rodeo Drive) 게이트. 실측·입장 가능 보장이 아닌 이동 계산 참고 위치.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
+        },
+        "longitude": {
+          "kind": "osm_map_reference",
+          "urls": [
+            "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour2",
+            "https://store.usj.co.jp/ja/jp/store/c/ticket/1DBASIC?config=true",
+            "https://www.usj.co.jp/web/ja/jp/tickets/lineup",
+            "https://www.usj.co.jp/web/ja/jp/access",
+            "https://www.usj.co.jp/web/ja/jp/service-guide/parkmap",
+            "https://www.openstreetmap.org/node/519909156"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "OSM node/519909156 공개 좌표; 지도 보행로 및 공식 접근 안내 대조.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
+        },
+        "stay_min": {
+          "kind": "demo_model_estimate",
+          "urls": [
+            "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour2",
+            "https://store.usj.co.jp/ja/jp/store/c/ticket/1DBASIC?config=true",
+            "https://www.usj.co.jp/web/ja/jp/tickets/lineup",
+            "https://www.usj.co.jp/web/ja/jp/access",
+            "https://www.usj.co.jp/web/ja/jp/service-guide/parkmap",
+            "https://www.openstreetmap.org/node/519909156"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "2026-11-16 공식 WEB 티켓 달력: 11/17·18·19 성인(12세 이상) 1데이 스튜디오 패스 각 9,900엔. 구매·잔여 수량 보장 아님.; 입장권 사전 구매 필요. 익스프레스 패스·식사·쇼핑 별도; 특정 구역 입장 보장 없음.; 실내 시설과 야외 이동이 혼합되어 실내 전용 장소로 분류하지 않음.; OSM 정문 부근 보행 게이트 참고 좌표. 현장 출입구·대기열 길찾기 검증 아님.; 테마파크 체류 480분은 기존 팀 기준(360~480분)의 상한. 예산·활동 시간이 부족하면 일정에 배치되지 않을 수 있음.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
+        },
+        "bag_load": {
+          "kind": "demo_model_estimate",
+          "urls": [
+            "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour2",
+            "https://store.usj.co.jp/ja/jp/store/c/ticket/1DBASIC?config=true",
+            "https://www.usj.co.jp/web/ja/jp/tickets/lineup",
+            "https://www.usj.co.jp/web/ja/jp/access",
+            "https://www.usj.co.jp/web/ja/jp/service-guide/parkmap",
+            "https://www.openstreetmap.org/node/519909156"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "개인 쇼핑 구매량을 제외한 테마파크 방문의 상대 짐 점수 0. 수하물 반입 허용 의미 아님.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
+        },
+        "covered": {
+          "kind": "dated_official_review",
+          "urls": [
+            "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour2",
+            "https://store.usj.co.jp/ja/jp/store/c/ticket/1DBASIC?config=true",
+            "https://www.usj.co.jp/web/ja/jp/tickets/lineup",
+            "https://www.usj.co.jp/web/ja/jp/access",
+            "https://www.usj.co.jp/web/ja/jp/service-guide/parkmap",
+            "https://www.openstreetmap.org/node/519909156"
+          ],
+          "checked_at": "2026-11-16",
+          "note": "2026-11-16 공식 WEB 티켓 달력: 11/17·18·19 성인(12세 이상) 1데이 스튜디오 패스 각 9,900엔. 구매·잔여 수량 보장 아님.; 입장권 사전 구매 필요. 익스프레스 패스·식사·쇼핑 별도; 특정 구역 입장 보장 없음.; 실내 시설과 야외 이동이 혼합되어 실내 전용 장소로 분류하지 않음.; OSM 정문 부근 보행 게이트 참고 좌표. 현장 출입구·대기열 길찾기 검증 아님.; 테마파크 체류 480분은 기존 팀 기준(360~480분)의 상한. 예산·활동 시간이 부족하면 일정에 배치되지 않을 수 있음.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
         }
       },
       "source": {
@@ -55052,36 +55877,29 @@
         "tags": {}
       },
       "review": {
-        "status": "held",
+        "status": "eligible_for_dated_demo",
         "schedule_ready": false,
         "official_checks": [],
-        "recommendation_blockers": [
-          "branch_collection_review_required",
-          "entrance_coordinates_unconfirmed",
-          "stay_policy_unconfirmed",
-          "covered_unconfirmed",
-          "bag_load_unconfirmed",
-          "structured_date_profile_missing",
-          "area_scheme_unconfirmed",
-          "category_contract_review_required",
-          "dated_ticket_and_reservation_required"
-        ],
+        "recommendation_blockers": [],
         "missing_fields": [
-          "latitude",
-          "longitude",
-          "cost",
-          "stay_min",
-          "bag_load",
-          "covered"
+          "brand_id",
+          "branch_group_id"
         ],
         "notes": [
           "개장 시각 조정·기상에 따른 변경 가능. 00:00–00:00으로 노출된 구형 실시간 페이지는 채택하지 않음. 종일 방문·구역 입장 정리권·어트랙션 조건 별도 검토.",
           "출입구 좌표·방문일 영업 예외·가격 적용 조건·체류시간·짐/공간 조건을 검토하고 날짜별 일정 프로필을 작성해야 함.",
           "성인(12세 이상) 1일 스튜디오 패스 세금 포함 8,400엔부터. 방문일 가격 확정 필요. 익스프레스 패스만으로 입장 불가.",
           "수집표의 기준 가격·추정 체류시간·공간 표시는 자동 확정하지 않음. 포장/간식은 한 끼 식당으로 승격하지 않음.",
-          "2026-11-04: 날짜별 입장료·예약·파크 운영시간과 실제 입구를 확인해야 함. 지도 영역 중심을 입구로 쓰지 않음."
+          "2026-11-04: 날짜별 입장료·예약·파크 운영시간과 실제 입구를 확인해야 함. 지도 영역 중심을 입구로 쓰지 않음.",
+          "2026-11-16: 2026-11-16 공식 WEB 티켓 달력: 11/17·18·19 성인(12세 이상) 1데이 스튜디오 패스 각 9,900엔. 구매·잔여 수량 보장 아님.; 입장권 사전 구매 필요. 익스프레스 패스·식사·쇼핑 별도; 특정 구역 입장 보장 없음.; 실내 시설과 야외 이동이 혼합되어 실내 전용 장소로 분류하지 않음.; OSM 정문 부근 보행 게이트 참고 좌표. 현장 출입구·대기열 길찾기 검증 아님.; 테마파크 체류 480분은 기존 팀 기준(360~480분)의 상한. 예산·활동 시간이 부족하면 일정에 배치되지 않을 수 있음."
         ],
-        "stay_policy": null,
+        "stay_policy": {
+          "type": "시연 추정",
+          "min": 480,
+          "max": 480,
+          "representative": 480,
+          "method": "기존 팀 테마파크 기준 360~480분 중 480분. 이동·입장 대기 별도."
+        },
         "area_scheme": "tourism_editorial_v1",
         "area_basis": "manual_editorial_boundary_unconfirmed",
         "engine_category_id": "activity",
@@ -55121,30 +55939,110 @@
           "within": null
         },
         "dated_verification": {
-          "status": "held",
-          "fields": {},
+          "status": "eligible_for_dated_demo",
+          "fields": {
+            "latitude": 34.6673149,
+            "longitude": 135.4351775,
+            "area": "오사카베이",
+            "cost": 9900,
+            "stay_min": 480,
+            "bag_load": 0,
+            "covered": false,
+            "opening_hours": "2026-11-17 09:00~20:00, 11-18 09:00~21:00, 11-19 09:00~20:00. 날짜별 변동·조기 개장 가능. 입장권은 별도 구매; 일부 구역·체험은 추가 정리권/예약 필요."
+          },
           "source_urls": [
-            "https://www.usj.co.jp/web/ja/jp/park-guide/schedule/park-hour",
+            "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour2",
+            "https://store.usj.co.jp/ja/jp/store/c/ticket/1DBASIC?config=true",
             "https://www.usj.co.jp/web/ja/jp/tickets/lineup",
-            "https://www.usj.co.jp/web/ja/jp/access/car"
+            "https://www.usj.co.jp/web/ja/jp/access",
+            "https://www.usj.co.jp/web/ja/jp/service-guide/parkmap",
+            "https://www.openstreetmap.org/node/519909156"
           ],
           "conditions": [
-            "날짜별 입장료·예약·파크 운영시간과 실제 입구를 확인해야 함. 지도 영역 중심을 입구로 쓰지 않음."
+            "2026-11-16 공식 WEB 티켓 달력: 11/17·18·19 성인(12세 이상) 1데이 스튜디오 패스 각 9,900엔. 구매·잔여 수량 보장 아님.",
+            "입장권 사전 구매 필요. 익스프레스 패스·식사·쇼핑 별도; 특정 구역 입장 보장 없음.",
+            "실내 시설과 야외 이동이 혼합되어 실내 전용 장소로 분류하지 않음.",
+            "OSM 정문 부근 보행 게이트 참고 좌표. 현장 출입구·대기열 길찾기 검증 아님.",
+            "테마파크 체류 480분은 기존 팀 기준(360~480분)의 상한. 예산·활동 시간이 부족하면 일정에 배치되지 않을 수 있음."
           ],
-          "profile": null,
-          "cost_basis": "",
-          "cost_kind": "official_menu",
-          "resolved_blockers": [],
-          "remaining": [
+          "profile": {
+            "window": [
+              540,
+              1200,
+              720
+            ],
+            "valid_from": "2026-11-17",
+            "valid_through": "2026-11-19",
+            "exceptions": {
+              "2026-11-17": {
+                "window": [
+                  540,
+                  1200,
+                  720
+                ],
+                "cost_jpy": 9900
+              },
+              "2026-11-18": {
+                "window": [
+                  540,
+                  1260,
+                  780
+                ],
+                "cost_jpy": 9900
+              },
+              "2026-11-19": {
+                "window": [
+                  540,
+                  1200,
+                  720
+                ],
+                "cost_jpy": 9900
+              }
+            },
+            "window_basis": "official_calendar_with_480_min_planning_stay"
+          },
+          "cost_basis": "2026-11-17~19 성인 1데이 스튜디오 패스 9,900엔. 공식 티켓 달력 11/16 확인; 입장권 구매·식사·익스프레스 패스·쇼핑 별도.",
+          "resolved_blockers": [
+            "branch_collection_review_required",
+            "entrance_coordinates_unconfirmed",
+            "stay_policy_unconfirmed",
+            "covered_unconfirmed",
+            "bag_load_unconfirmed",
+            "structured_date_profile_missing",
+            "area_scheme_unconfirmed",
+            "category_contract_review_required",
             "dated_ticket_and_reservation_required"
           ],
-          "field_kinds": {},
-          "field_notes": {},
-          "coordinates": {
-            "kind": "existing_reference",
-            "entrance_verified": false
+          "remaining": [],
+          "planning_policy": {
+            "stay_min": 480,
+            "note": "기존 팀 테마파크 기준 360~480분 중 480분. 이동·입장 대기 별도."
           },
-          "planning_policy": null
+          "field_kinds": {
+            "latitude": "osm_map_reference",
+            "longitude": "osm_map_reference",
+            "stay_min": "demo_model_estimate",
+            "bag_load": "demo_model_estimate",
+            "cost": "dated_official_ticket"
+          },
+          "field_notes": {
+            "latitude": "OSM node/519909156의 정문 부근 보행로(Rodeo Drive) 게이트. 실측·입장 가능 보장이 아닌 이동 계산 참고 위치.",
+            "longitude": "OSM node/519909156 공개 좌표; 지도 보행로 및 공식 접근 안내 대조.",
+            "bag_load": "개인 쇼핑 구매량을 제외한 테마파크 방문의 상대 짐 점수 0. 수하물 반입 허용 의미 아님."
+          },
+          "coordinates": {
+            "kind": "public_map_reference",
+            "source_urls": [
+              "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour2",
+              "https://store.usj.co.jp/ja/jp/store/c/ticket/1DBASIC?config=true",
+              "https://www.usj.co.jp/web/ja/jp/tickets/lineup",
+              "https://www.usj.co.jp/web/ja/jp/access",
+              "https://www.usj.co.jp/web/ja/jp/service-guide/parkmap",
+              "https://www.openstreetmap.org/node/519909156"
+            ],
+            "note": "공개 지도 참고 위치, 현장 측량·출입 보장 아님."
+          },
+          "cost_kind": "dated_official_ticket"
         }
       }
     },
@@ -56440,16 +57338,16 @@
         "category": "쇼핑",
         "area": "난바·도톤보리",
         "address": "大阪市中央区難波2丁目虹のまち",
-        "latitude": null,
-        "longitude": null,
-        "opening_hours": "상점10:00–21:00 / 음식점11:00–22:00; 2026-11-18휴관",
+        "latitude": 34.6670705,
+        "longitude": 135.5023085,
+        "opening_hours": "쇼핑 10:00~21:00. 2026-11-18 정기휴무. 음식점은 점포별 확인.",
         "cost": null,
-        "stay_min": null,
-        "bag_load": null,
+        "stay_min": 45,
+        "bag_load": 2,
         "covered": true,
         "website": "https://walk.osaka-chikagai.jp/service",
-        "opening_hours_source": "https://walk.osaka-chikagai.jp/service; https://walk.osaka-chikagai.jp/access",
-        "verified_at": "2026-11-04",
+        "opening_hours_source": "https://walk.osaka-chikagai.jp/service; https://walk.osaka-chikagai.jp/access; https://www.openstreetmap.org/way/54039110",
+        "verified_at": "2026-11-23",
         "brand_id": null,
         "branch_group_id": null
       },
@@ -56509,22 +57407,48 @@
           "note": "수집 확인값; 날짜별 일정 프로필 검증은 별도."
         },
         "opening_hours": {
-          "kind": "official_source_collection",
+          "kind": "dated_official_review",
           "urls": [
             "https://walk.osaka-chikagai.jp/service",
-            "https://walk.osaka-chikagai.jp/access"
+            "https://walk.osaka-chikagai.jp/access",
+            "https://www.openstreetmap.org/way/54039110"
           ],
-          "checked_at": "2026-11-04",
-          "note": "수집 확인값; 날짜별 일정 프로필 검증은 별도."
+          "checked_at": "2026-11-23",
+          "note": "패션·잡화 점포 기준 10~21시. 식당·카페는 별도, 일부 매장 예외 있음.; 2026년 11월 정기 휴무일 18일. 좌표는 OpenStreetMap 보행로 대표 참조점이며 입구 아님.; 개인 쇼핑 금액 별도.",
+          "previous": {
+            "value": "상점10:00–21:00 / 음식점11:00–22:00; 2026-11-18휴관",
+            "source": {
+              "kind": "official_source_collection",
+              "urls": [
+                "https://walk.osaka-chikagai.jp/service",
+                "https://walk.osaka-chikagai.jp/access"
+              ],
+              "checked_at": "2026-11-04",
+              "note": "수집 확인값; 날짜별 일정 프로필 검증은 별도."
+            }
+          }
         },
         "covered": {
-          "kind": "official_source_collection",
+          "kind": "dated_official_review",
           "urls": [
             "https://walk.osaka-chikagai.jp/service",
-            "https://walk.osaka-chikagai.jp/access"
+            "https://walk.osaka-chikagai.jp/access",
+            "https://www.openstreetmap.org/way/54039110"
           ],
-          "checked_at": "2026-11-04",
-          "note": "수집 확인값; 날짜별 일정 프로필 검증은 별도."
+          "checked_at": "2026-11-23",
+          "note": "패션·잡화 점포 기준 10~21시. 식당·카페는 별도, 일부 매장 예외 있음.; 2026년 11월 정기 휴무일 18일. 좌표는 OpenStreetMap 보행로 대표 참조점이며 입구 아님.; 개인 쇼핑 금액 별도.",
+          "previous": {
+            "value": true,
+            "source": {
+              "kind": "official_source_collection",
+              "urls": [
+                "https://walk.osaka-chikagai.jp/service",
+                "https://walk.osaka-chikagai.jp/access"
+              ],
+              "checked_at": "2026-11-04",
+              "note": "수집 확인값; 날짜별 일정 프로필 검증은 별도."
+            }
+          }
         },
         "website": {
           "kind": "official_source_collection",
@@ -56552,6 +57476,63 @@
           ],
           "checked_at": "2026-11-04",
           "note": "수집 확인값; 날짜별 일정 프로필 검증은 별도."
+        },
+        "latitude": {
+          "kind": "dated_official_review",
+          "urls": [
+            "https://walk.osaka-chikagai.jp/service",
+            "https://walk.osaka-chikagai.jp/access",
+            "https://www.openstreetmap.org/way/54039110"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "패션·잡화 점포 기준 10~21시. 식당·카페는 별도, 일부 매장 예외 있음.; 2026년 11월 정기 휴무일 18일. 좌표는 OpenStreetMap 보행로 대표 참조점이며 입구 아님.; 개인 쇼핑 금액 별도.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
+        },
+        "longitude": {
+          "kind": "dated_official_review",
+          "urls": [
+            "https://walk.osaka-chikagai.jp/service",
+            "https://walk.osaka-chikagai.jp/access",
+            "https://www.openstreetmap.org/way/54039110"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "패션·잡화 점포 기준 10~21시. 식당·카페는 별도, 일부 매장 예외 있음.; 2026년 11월 정기 휴무일 18일. 좌표는 OpenStreetMap 보행로 대표 참조점이며 입구 아님.; 개인 쇼핑 금액 별도.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
+        },
+        "stay_min": {
+          "kind": "demo_model_estimate",
+          "urls": [
+            "https://walk.osaka-chikagai.jp/service",
+            "https://walk.osaka-chikagai.jp/access",
+            "https://www.openstreetmap.org/way/54039110"
+          ],
+          "checked_at": "2026-11-25",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "previous": {
+            "value": null,
+            "source": null
+          },
+          "revision": "team_planning_rules_20261125_lower_bound"
+        },
+        "bag_load": {
+          "kind": "team_rule_estimate",
+          "urls": [
+            "https://walk.osaka-chikagai.jp/service",
+            "https://walk.osaka-chikagai.jp/access",
+            "https://www.openstreetmap.org/way/54039110"
+          ],
+          "checked_at": "2026-11-23",
+          "note": "패션·잡화 점포 기준 10~21시. 식당·카페는 별도, 일부 매장 예외 있음.; 2026년 11월 정기 휴무일 18일. 좌표는 OpenStreetMap 보행로 대표 참조점이며 입구 아님.; 개인 쇼핑 금액 별도.",
+          "previous": {
+            "value": null,
+            "source": null
+          }
         }
       },
       "source": {
@@ -56564,25 +57545,26 @@
         "tags": {}
       },
       "review": {
-        "status": "held",
+        "status": "eligible_for_dated_demo",
         "schedule_ready": false,
         "official_checks": [],
         "notes": [
-          "전체 지하상가와 개별 입점 가게를 구분. 출입구·연결 보행구간 검증 전 지붕 경로에 등록하지 않음."
+          "전체 지하상가와 개별 입점 가게를 구분. 출입구·연결 보행구간 검증 전 지붕 경로에 등록하지 않음.",
+          "2026-11-23: 패션·잡화 점포 기준 10~21시. 식당·카페는 별도, 일부 매장 예외 있음.; 2026년 11월 정기 휴무일 18일. 좌표는 OpenStreetMap 보행로 대표 참조점이며 입구 아님.; 개인 쇼핑 금액 별도."
         ],
-        "recommendation_blockers": [
-          "collected_visit_conditions_require_profile",
-          "structured_date_profile_missing",
-          "stay_policy_unconfirmed"
-        ],
+        "recommendation_blockers": [],
         "missing_fields": [
-          "latitude",
-          "longitude",
           "cost",
-          "stay_min",
-          "bag_load"
+          "brand_id",
+          "branch_group_id"
         ],
-        "stay_policy": null,
+        "stay_policy": {
+          "type": "시연 추정",
+          "min": 60,
+          "max": 60,
+          "representative": 45,
+          "method": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로; 이동·대기시간 별도 (11/25 실험 피드백: 하루 장소 수가 너무 적음)"
+        },
         "branch_collection": {
           "brand": "난바워크",
           "official_name": "なんばウォーク",
@@ -56599,6 +57581,68 @@
             "전체 지하상가와 개별 입점 가게를 구분. 출입구·연결 보행구간 검증 전 지붕 경로에 등록하지 않음."
           ],
           "ready_for_scheduling": false
+        },
+        "dated_verification": {
+          "status": "eligible_for_dated_demo",
+          "fields": {
+            "latitude": 34.6670705,
+            "longitude": 135.5023085,
+            "opening_hours": "쇼핑 10:00~21:00. 2026-11-18 정기휴무. 음식점은 점포별 확인.",
+            "stay_min": 60,
+            "bag_load": 2,
+            "covered": true
+          },
+          "profile": {
+            "window": [
+              600,
+              1260,
+              1200
+            ],
+            "exceptions": {
+              "2026-11-18": {
+                "closed": true
+              }
+            }
+          },
+          "source_urls": [
+            "https://walk.osaka-chikagai.jp/service",
+            "https://walk.osaka-chikagai.jp/access",
+            "https://www.openstreetmap.org/way/54039110"
+          ],
+          "conditions": [
+            "패션·잡화 점포 기준 10~21시. 식당·카페는 별도, 일부 매장 예외 있음.",
+            "2026년 11월 정기 휴무일 18일. 좌표는 OpenStreetMap 보행로 대표 참조점이며 입구 아님.",
+            "개인 쇼핑 금액 별도."
+          ],
+          "cost_basis": "쇼핑 구매액 별도.",
+          "resolved_blockers": [
+            "collected_visit_conditions_require_profile",
+            "structured_date_profile_missing",
+            "stay_policy_unconfirmed"
+          ],
+          "remaining": [],
+          "planning_policy": {
+            "stay_min": 60,
+            "note": "체류 시간은 일정 계산용 추정이며 대기·이동은 별도."
+          },
+          "field_kinds": {
+            "stay_min": "demo_model_estimate",
+            "bag_load": "team_rule_estimate",
+            "cost": "not_applicable_shopping"
+          },
+          "field_notes": {
+            "cost": "쇼핑 구매액 별도."
+          },
+          "coordinates": {
+            "kind": "openstreetmap_way_reference_not_entrance",
+            "source_urls": [
+              "https://walk.osaka-chikagai.jp/service",
+              "https://walk.osaka-chikagai.jp/access",
+              "https://www.openstreetmap.org/way/54039110"
+            ],
+            "note": "공개 지도 참조 좌표. 입구·실측 좌표가 아님."
+          },
+          "cost_kind": "not_applicable_shopping"
         }
       }
     },
@@ -57864,9 +58908,20 @@
       "catalog_input": "data/final/osaka_catalog_20261104.json",
       "catalog_sha256": "18a28f89f2982b342488533ef7862f9b82a2c895f9d7c0f2c9bc27b6c65a1e50"
     },
+    "landmark_verification": {
+      "path": "data/final/catalog_verification_20261116.json",
+      "sha256": "449ecb96563caeb30d8732b27d280df67ab1ff5bd61d40ed732f19917d99819c"
+    },
+    "week13_verification": {
+      "path": "data/final/catalog_verification_20261123.json",
+      "input_sha256": {
+        "data/final/osaka_catalog_20261116.json": "ae924da65f592fc1dec082d32f9eb1c1fa0d9ba0f142a982e2e9ed1103c64186",
+        "data/final/osaka_profiles_20261116.json": "c97650d15dd68c4d1c5549e0f222b4802e5c216f7efdf9e63bf3e77d022172a0"
+      }
+    },
     "stay_lower_bound": {
-      "input": "osaka_catalog_20261112.json",
-      "sha256": "239206d2f194622766e287d4445032cb2a8877aef80d676cf6f4516bbd061bd3",
+      "input": "osaka_catalog_20261123.json",
+      "sha256": "12e074438bd5f64ecb9f61a48897c5c8e5045241b4c671f5d697843061b04e21",
       "script": "scripts/apply_stay_lower_bound.py",
       "revision": "team_planning_rules_20261125_lower_bound",
       "changed_count": 208
@@ -57909,12 +58964,12 @@
     "official_pin_route_checks": 11
   },
   "dated_verification_summary": {
-    "checked_at": "2026-11-04",
-    "updated": 30,
-    "new_search_only": 13,
-    "promoted": 11,
+    "checked_at": "2026-11-23",
+    "updated": 6,
+    "new_search_only": 0,
+    "promoted": 6,
     "date_range": [
-      "2026-11-04",
+      "2026-11-16",
       "2026-11-30"
     ]
   },

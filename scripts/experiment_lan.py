@@ -141,10 +141,11 @@ def build(node):
     save_private(ROOT/'.local/experiment-build.json',{'commit':commit,'mode':'h4','api':'/backend'})
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('command',choices=['build','start']);p.add_argument('--node',default=os.getenv('NODE_BINARY','node'));p.add_argument('--host');p.add_argument('--group',choices=['all']+[x[0] for x in GROUPS],default='all');p.add_argument('--mode',choices=['rehearsal','live'],default='rehearsal');p.add_argument('--bundle',type=Path);p.add_argument('--start',default='2026-11-16');p.add_argument('--end',default='2026-11-19');p.add_argument('--port',type=int,default=3140);p.add_argument('--api-port',type=int,default=8140);p.add_argument('--open',action='store_true')
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('command',choices=['build','start']);p.add_argument('--node',default=os.getenv('NODE_BINARY','node'));p.add_argument('--host');p.add_argument('--group',choices=['all','friends']+[x[0] for x in GROUPS],default='all');p.add_argument('--loopback',action='store_true',help='Shared HTTPS gateway only: bind all LAN gateways to loopback');p.add_argument('--mode',choices=['rehearsal','live'],default='rehearsal');p.add_argument('--bundle',type=Path);p.add_argument('--start',default='2026-11-16');p.add_argument('--end',default='2026-11-19');p.add_argument('--port',type=int,default=3140);p.add_argument('--api-port',type=int,default=8140);p.add_argument('--open',action='store_true')
     a=p.parse_args();node=support.node_binary(a.node)
     if a.command=='build':build(node);return
-    ip=network.choose_host(a.host);network.ensure_local(ip)
+    ip='127.0.0.1' if a.loopback else network.choose_host(a.host)
+    if not a.loopback:network.ensure_local(ip)
     if (support.date.fromisoformat(a.end)-support.date.fromisoformat(a.start)).days!=3:raise ValueError('가상 여행은 4일로 고정합니다.')
     for port in (a.port,a.api_port):
         if not 1024<=port<=65532:raise ValueError('포트 범위는 1024~65532입니다.')
@@ -156,16 +157,16 @@ def main():
     if not (web/'result/index.html').is_file():raise ValueError('실험 화면 빌드가 없습니다.')
     bundle=(a.bundle or ROOT/'.local'/('experiment-'+a.mode)).resolve()
     fresh_bundle=not bundle.exists()
-    expected={'purpose':'h4_user_experiment' if a.mode=='live' else 'local_h4_rehearsal','travel_dates':[a.start,a.end],'recommendation_card_policy':'disabled_in_experiment'}
+    expected={'purpose':'h4_user_experiment' if a.mode=='live' else 'local_h4_rehearsal','travel_dates':[a.start,a.end],'recommendation_card_policy':'enabled_all_participants_v1'}
     if fresh_bundle:support.prepare(bundle,**expected)
     manifest=support.verify(bundle,code=True)
-    config={'commit':commit,'mode':a.mode,'travelDates':[a.start,a.end],'rate':'8.6253','rateDate':'2026-09-30','recommendationCards':'disabled_in_experiment','survey':'google_form','surveyUrl':SURVEY_URL,'groupSize':3,
+    config={'explanationPolicy':support.explanation_policy(),'commit':commit,'mode':a.mode,'travelDates':[a.start,a.end],'rate':'8.6253','rateDate':'2026-09-30','recommendationCards':'enabled_all_participants_v1','inputPolicy':'optional-must-v1','placePhotos':'on-demand-google-v1','survey':'google_form','surveyUrl':SURVEY_URL,'groupSize':3,
             'osrm':bool(os.getenv('OSRM_FOOT_URL')) if a.mode=='live' else False,'ai':bool(os.getenv('SOMSOM_API_KEY')) if a.mode=='live' else False}
     if any(manifest.get(k)!=v for k,v in expected.items()):raise ValueError('기존 묶음의 날짜·실험 정책이 다릅니다. 새 --bundle 경로를 사용하세요.')
     config_file=bundle/'experiment-config.json'
     if config_file.exists() and support.read_json(config_file)!=config:raise ValueError('기존 실험과 설정이 다릅니다. 새 --bundle 경로로 준비하세요.')
     if not config_file.exists():save_private(config_file,config)
-    selected=[(i,g) for i,g in enumerate(GROUPS) if a.group in ('all',g[0])]
+    selected=[(i,g) for i,g in enumerate(GROUPS) if a.group in ('all',g[0]) or (a.group=='friends' and g[0]!='team')]
     # Claim ports before spawning, never stop unrelated servers.
     for i,_ in selected:
         for host,port in [(str(ip),a.port+i),('127.0.0.1',a.api_port+i)]:
@@ -205,7 +206,7 @@ def main():
             room=state['room'];invite='/join/?'+urlencode({'room':room['roomId'],'k':room['inviteToken']})
             label='모의 점검 · 응답은 본 실험에 사용하지 않음' if a.mode=='rehearsal' else 'H4 실험 · 진행자 안내 후 시작'
             notice='운영정보 조회는 모의 응답입니다. 실제 Google 확인이 아닙니다.' if a.mode=='rehearsal' else '여행 입력·일정은 로컬 서버에, 설문 응답은 혜인님의 Google 설문에 저장됩니다. 진행자의 안내 후 시작해 주세요.'
-            entry=page(title+' 실험','<div class="eyebrow">GACHILO · EXPERIMENT</div><h1>'+title+'</h1><span class="pill">'+label+'</span><p>가상 오사카 여행: '+a.start+' ~ '+a.end+' (4일)<br>같은 그룹의 서버 노트북과 같은 Wi-Fi · 각자 휴대폰 · 그룹 3명</p><div class="notice">'+notice+'<br><br>① 진행자가 준 본인 번호로 입장하고 PIN을 기억하세요.<br>② 장소 6곳 이상 → 꼭 가기 5곳 → 예산·체력 입력<br>③ 일정 A·B·C를 모두 살펴보고 혜인님의 Google 설문 작성<br><br>다른 사람과 상의하지 말고 평가해 주세요. 방장이 확정하지 않습니다. 01번은 진행자가 전달한 PIN으로 다시 들어갑니다. 번호를 추가하지 마세요. 아이폰 Safari / 안드로이드 Chrome 공통입니다.</div><a class="button" href="'+html.escape(invite,quote=True)+'">실험방 입장</a><p>설문 링크는 일정 A·B·C가 준비된 뒤 결과 화면에서 열 수 있습니다.</p>')
+            entry=page(title+' 실험','<div class="eyebrow">GACHILO · EXPERIMENT</div><h1>'+title+'</h1><span class="pill">'+label+'</span><p>가상 오사카 여행: '+a.start+' ~ '+a.end+' (4일)<br>같은 그룹의 서버 노트북과 같은 Wi-Fi · 각자 휴대폰 · 그룹 3명</p><div class="notice">'+notice+'<br><br>① 진행자가 준 본인 번호로 입장하고 PIN을 기억하세요.<br>② 장소 6곳 이상 → 꼭 가기 자유 선택(0곳 가능·5곳 권장) → 예산·체력 입력<br>③ 일정 A·B·C를 모두 살펴보고 혜인님의 Google 설문 작성<br><br>다른 사람과 상의하지 말고 평가해 주세요. 방장이 확정하지 않습니다. 01번은 진행자가 전달한 PIN으로 다시 들어갑니다. 번호를 추가하지 마세요. 아이폰 Safari / 안드로이드 Chrome 공통입니다.</div><a class="button" href="'+html.escape(invite,quote=True)+'">실험방 입장</a><p>설문 링크는 일정 A·B·C가 준비된 뒤 결과 화면에서 열 수 있습니다.</p>')
             server=LanServer((str(ip),port),partial(Gateway,web_root=web,entry=entry,origin=origin,api_port=api));server.daemon_threads=True;servers.append(server);threading.Thread(target=server.serve_forever,daemon=True).start()
             url=origin+'/entry/';qr_image(url,out/(key+'-qr.png'));metadata.append({'group':key,'title':title,'url':url,'mode':a.mode,'travelDates':config['travelDates']})
             cards.append('<section class="card"><h2>'+title+'</h2><span class="pill">'+label+'</span><img src="'+key+'-qr.png" alt="'+title+' QR"><a class="url" href="'+url+'">'+url+'</a><p>각자 배정받은 참가자 번호로 입장</p></section>')

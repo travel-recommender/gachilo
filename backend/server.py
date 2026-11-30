@@ -14,6 +14,7 @@ from api_errors import ApiError, require
 from candidate_results import CandidateStore, STRATEGIES
 from candidate_engine import CandidateEngine
 from place_recommendations import RecommendationStore
+from place_photo import PhotoService
 def digest(token):return hashlib.sha256(token.encode()).hexdigest()
 def now():return datetime.now(timezone.utc).isoformat()
 PIN_TRIES=5
@@ -194,11 +195,10 @@ class Store(CandidateStore, RecommendationStore):
     def submit(self,rid,mid,token,b):
         require(isinstance(b,dict),'JSON 객체가 필요합니다.')
         for field in ('longlist','picks'):
-            v=b.get(field);require(isinstance(v,list) and len(v)<=30 and all(isinstance(x,str) and 1<=len(x)<=100 for x in v),field+' 형식을 확인하세요.')
+            v=b.get(field);require(isinstance(v,list) and len(v)<=(30 if field=='longlist' else max(len(self.real_ids), len(self.catalog_ids or []))) and all(isinstance(x,str) and 1<=len(x)<=100 for x in v),field+' 형식을 확인하세요.')
             require(len(set(v))==len(v),field+'에 중복 장소가 있습니다.')
         if os.environ.get('EXPERIMENT_SERVER')=='1':
             require(len(b['longlist'])>=6,'실험에서는 장소를 6곳 이상 담아 주세요.')
-            require(len(b['picks'])==5,'실험에서는 꼭 가기 5곳을 선택해 주세요.')
         for field in ('must','veto'):require(b.get(field) is None or isinstance(b[field],str) and 1<=len(b[field])<=100,field+' 형식을 확인하세요.')
         require(b.get('must') is None or b['must'] in b['picks'],'꼭 가는 곳은 picks에 포함되어야 합니다.')
         if 'vetoes' in b:
@@ -356,7 +356,7 @@ def make_server(path,host='127.0.0.1',port=8000,allowed_origin='http://localhost
     real_engine=RealEngine(engine.node)
     candidate_engine=CandidateEngine(engine.node)
     schedulable_cache={}
-    def available_ids(start,end):
+    def availability_details(start,end):
         # Shared by P3/P4 reads and new submissions; eligible on at least one trip date.
         if (start,end) not in schedulable_cache:
             d0,d1=date.fromisoformat(start),date.fromisoformat(end)
@@ -366,12 +366,16 @@ def make_server(path,host='127.0.0.1',port=8000,allowed_origin='http://localhost
                 value=json.loads(out.stdout)
                 ids=value.get('placeIds') if isinstance(value,dict) else None
                 if not isinstance(ids,list) or not all(isinstance(x,str) for x in ids):raise ValueError('invalid placeIds')
-                schedulable_cache[(start,end)]=ids
+                reasons=value.get('unavailableReasons',{})
+                if not isinstance(reasons,dict) or not all(isinstance(k,str) and isinstance(v,str) for k,v in reasons.items()):raise ValueError('invalid unavailableReasons')
+                schedulable_cache[(start,end)]={'placeIds':ids,'unavailableReasons':reasons}
             except (OSError,ValueError,subprocess.SubprocessError):raise EngineError('일정에 넣을 수 있는 장소를 확인하지 못했습니다. 다시 시도하세요.')
         return schedulable_cache[(start,end)]
+    def available_ids(start,end):
+        return availability_details(start,end)['placeIds']
     def schedulable(rid,token):
         dataset,start,end=store.room_dates(rid,token)
-        return {'roomId':rid,'placeIds':available_ids(start,end) if dataset==REAL_DATASET else None}
+        return {'roomId':rid,**(availability_details(start,end) if dataset==REAL_DATASET else {'placeIds':None,'unavailableReasons':{}})}
     def visit_conditions(rid,token,b):
         # 이슈 #6 RAG 방문 조건 안내: 검토 자료·실시간 영업 조회·출처를 장소·날짜별로 돌려준다. 방 참여자만, 실제 장소 방만.
         dataset,start,end=store.room_dates(rid,token)
@@ -393,6 +397,7 @@ def make_server(path,host='127.0.0.1',port=8000,allowed_origin='http://localhost
         except (OSError,ValueError,subprocess.SubprocessError):raise EngineError('방문 조건을 불러오지 못했습니다. 잠시 뒤 다시 시도하세요.')
         return {'roomId':rid,**value}
     store=Store(path,engine.catalog,date_availability=available_ids)
+    photo_service=PhotoService(engine.node, json.loads(DATA.read_text())["places"])
     class Handler(BaseHTTPRequestHandler):
         def trusted_origin(self):
             origin=self.headers.get('Origin')
@@ -476,6 +481,11 @@ def make_server(path,host='127.0.0.1',port=8000,allowed_origin='http://localhost
                 if self.command=='PUT' and m:return self.send_json(200,store.submit(*m.groups(),token,b))
                 m=re.fullmatch(r'/rooms/([\w-]+)/longlists/([\w-]+)',path)
                 if self.command=='PUT' and m:return self.send_json(200,store.save_longlist(*m.groups(),token,b))
+                m=re.fullmatch(r'/rooms/([\w-]+)/place-photo',path)
+                if m and self.command=='POST':
+                    dataset,_,_=store.room_dates(m[1],token)
+                    require(dataset==REAL_DATASET,'사진은 실제 장소 방에서 확인할 수 있습니다.')
+                    return self.send_json(200,photo_service.get(m[1],b))
                 m=re.fullmatch(r'/rooms/([\w-]+)/recommendations/([\w-]+)',path)
                 if self.command=='POST' and m:return self.send_json(200,store.recommend_places(*m.groups(),token,b))
                 m=re.fullmatch(r'/rooms/([\w-]+)/visit-conditions',path)

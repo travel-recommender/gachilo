@@ -6,7 +6,7 @@
 같은 범위의 하한을 쓴다. 범위 밖의 장소별 값(예: 50분, 120분 식당)과 범위가 없는 곳은 그대로 둔다.
 
 입력 카탈로그는 수정하지 않는다. 사용법:
-  python3 scripts/apply_stay_lower_bound.py data/final/osaka_catalog_20261112.json data/final/osaka_catalog_20261125.json
+  python3 scripts/apply_stay_lower_bound.py data/final/osaka_catalog_20261123.json data/final/osaka_catalog_20261125.json
 """
 import copy
 import hashlib
