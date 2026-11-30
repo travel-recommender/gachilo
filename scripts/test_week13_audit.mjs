@@ -11,6 +11,17 @@ const check=(id,date)=>availability(record(id),date,profiles,{allowShopping:true
 const dates=['2026-11-16','2026-11-17','2026-11-18','2026-11-19'];
 const ids=['osaka_006','osaka_draft_73505422b2e6','osaka_draft_316598fb77c9','branch_namba_walk',
  'branch_sushiro_namba_amza','branch_sushiro_umeda_chayamachi'];
+// 런타임 카탈로그는 11/25 체류시간 하한(scripts/apply_stay_lower_bound.py)을 거친다. 그 규칙으로 바뀐 장소만
+// 바뀐 값(stay_min·대표값·method)을 빼고 출처를 previous로 되돌려 비교한다. 다른 필드나 다른 이유의 변경은 그대로 잡힌다
+const LOWER_BOUND='team_planning_rules_20261125_lower_bound';
+const beforeLowerBound=(row,ref)=>{
+ const source=row.field_sources?.stay_min;
+ if(source?.revision!==LOWER_BOUND)return [row,ref];
+ const strip=r=>{const c=structuredClone(r);delete c.place.stay_min;
+  delete c.review.stay_policy.representative;delete c.review.stay_policy.method;return c;};
+ const a=strip(row);a.field_sources.stay_min=source.previous;
+ return [a,strip(ref)];
+};
 
 test('only individually reviewed places become selectable and past snapshots remain unchanged',()=>{
  const old=JSON.parse(fs.readFileSync(new URL('../data/final/osaka_catalog_20261116.json',import.meta.url)));
@@ -19,7 +30,7 @@ test('only individually reviewed places become selectable and past snapshots rem
  const current=schedulableDetails(dates,dataset,profiles).placeIds;
  assert.deepEqual(current.filter(id=>!prior.includes(id)).sort(),[...ids].sort());
  for(const row of dataset.places.filter(r=>!ids.includes(r.place.place_id)))
-  assert.deepEqual(row,old.places.find(r=>r.place.place_id===row.place.place_id));
+  assert.deepEqual(...beforeLowerBound(row,old.places.find(r=>r.place.place_id===row.place.place_id)));
  for(const id of ids)assert.equal(record(id).review.schedule_ready,false);
 });
 test('museum Mondays and shopping-centre November closure are respected individually',()=>{

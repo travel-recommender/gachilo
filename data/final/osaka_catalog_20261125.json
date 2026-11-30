@@ -426,17 +426,28 @@
             "https://heritage.jsce-kansai.net/heritage/detail.html?id=236"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": 120,
-            "source": {
-              "kind": "team_rule_estimate",
-              "urls": [
-                "https://github.com/travel-recommender/gachilo/issues/1"
-              ],
-              "checked_at": "2026-09-29",
-              "revision": "team_planning_rules_20260929",
-              "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://www.glico.com/jp/health/contents/glicosign/",
+              "https://www.ebisubashi.or.jp/sp/ja/tourist_spot3.html",
+              "https://osaka-info.jp/experience/ja/osaka/spot/551",
+              "https://heritage.jsce-kansai.net/heritage/detail.html?id=236"
+            ],
+            "checked_at": "2026-11-16",
+            "note": "간판 건물 내부가 아닌 에비스바시 공공 관람 지점에서 사진·외관 감상.; 관람 무료. 점등 관람을 원하면 일몰 후 방문; 점등 단축·통행 제한 가능.; 30분은 사진 촬영을 위한 계획 추정이며 공식 권장 체류시간이 아님.",
+            "previous": {
+              "value": 120,
+              "source": {
+                "kind": "team_rule_estimate",
+                "urls": [
+                  "https://github.com/travel-recommender/gachilo/issues/1"
+                ],
+                "checked_at": "2026-09-29",
+                "revision": "team_planning_rules_20260929",
+                "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+              }
             }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
@@ -812,7 +823,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 전망대. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -1097,7 +1117,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "opening_hours": {
           "kind": "google_maps_manual_review",
@@ -1334,7 +1363,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -2205,7 +2243,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 전망대. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -2433,7 +2480,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "category_review": {
           "kind": "category_reconciliation",
@@ -2704,7 +2760,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -2906,7 +2971,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~90분, 신사·사찰·종교시설. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "opening_hours": {
           "kind": "official_web_review",
@@ -3154,7 +3228,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~90분, 신사·사찰·종교시설. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -3392,7 +3475,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -3597,7 +3689,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -3826,7 +3927,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -4042,7 +4152,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -4264,7 +4383,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -4520,7 +4648,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -4703,7 +4840,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -4904,7 +5050,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -5074,7 +5229,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -5270,7 +5434,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -5484,7 +5657,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -5719,7 +5901,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -5912,7 +6103,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -6154,7 +6354,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_web_review",
@@ -6461,7 +6670,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -6727,7 +6945,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -6885,7 +7112,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -7133,7 +7369,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -7540,17 +7785,25 @@
             "https://www.city.osaka.lg.jp/kensetsu/page/0000493973.html"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": 120,
-            "source": {
-              "kind": "team_rule_estimate",
-              "urls": [
-                "https://github.com/travel-recommender/gachilo/issues/1"
-              ],
-              "checked_at": "2026-09-29",
-              "revision": "team_planning_rules_20260929",
-              "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://www.city.osaka.lg.jp/kensetsu/page/0000493973.html"
+            ],
+            "checked_at": "2026-11-23",
+            "note": "공공 교량 외관 산책. 계획 시간은 공식 개방시간이 아니며 통행 제한 가능.",
+            "previous": {
+              "value": 120,
+              "source": {
+                "kind": "team_rule_estimate",
+                "urls": [
+                  "https://github.com/travel-recommender/gachilo/issues/1"
+                ],
+                "checked_at": "2026-09-29",
+                "revision": "team_planning_rules_20260929",
+                "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+              }
             }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
@@ -7912,7 +8165,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "opening_hours": {
           "kind": "user_manual_review",
@@ -8232,7 +8494,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -8412,7 +8683,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "opening_hours": {
           "kind": "official_site",
@@ -8621,7 +8901,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -8817,7 +9106,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_site",
@@ -9069,7 +9367,17 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 15~30분의 하한. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 15~30분의 하한. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1",
+              "https://www.shoyeido.co.jp/shop-info/osaka.html"
+            ],
+            "checked_at": "2026-09-30",
+            "revision": "schedule_followup_20260930",
+            "note": "사용자 합의 단순 쇼핑 15~30분 상한 30분, get_luggage_score 쇼핑=2 적용. 실측 소요시간/무게 아님."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -9273,7 +9581,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -9470,7 +9787,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 전망대. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -9684,7 +10010,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -9971,7 +10306,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "opening_hours_source": {
           "kind": "user_manual_review",
@@ -10270,7 +10614,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -10689,7 +11042,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -10958,7 +11320,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -11170,7 +11541,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "opening_hours_source": {
           "kind": "official_site",
@@ -11757,7 +12137,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~90분, 신사·사찰·종교시설. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -11990,7 +12379,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~90분, 신사·사찰·종교시설. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_web_review",
@@ -12211,7 +12609,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -12398,7 +12805,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -12624,7 +13040,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -12897,7 +13322,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -13204,7 +13638,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~90분, 신사·사찰·종교시설. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -13410,7 +13853,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~90분, 신사·사찰·종교시설. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -13659,7 +14111,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~90분, 신사·사찰·종교시설. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_reported_third_party_review",
@@ -13879,7 +14340,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_reported_official_web_review",
@@ -14128,7 +14598,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -14322,7 +14801,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~90분, 신사·사찰·종교시설. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -14532,7 +15020,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -14719,7 +15216,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_web_review",
@@ -14961,7 +15467,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "opening_hours_source": {
           "kind": "official_site",
@@ -15209,7 +15724,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_reported_google_maps_review",
@@ -15429,7 +15953,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_reported_third_party_review",
@@ -15675,7 +16208,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_reported_third_party_review",
@@ -15929,7 +16471,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "opening_hours_source": {
           "kind": "official_web_review",
@@ -16180,7 +16731,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -16362,7 +16922,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_reported_google_maps_review",
@@ -16644,7 +17213,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_reported_third_party_review",
@@ -16917,7 +17495,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_web_review",
@@ -17154,7 +17741,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "opening_hours": {
           "kind": "google_maps_listing",
@@ -17456,7 +18052,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -17702,7 +18307,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -17866,7 +18480,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -18057,7 +18680,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -18283,7 +18915,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -18510,7 +19151,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -18745,7 +19395,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -18953,7 +19612,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -19168,7 +19836,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -19371,7 +20048,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -19572,7 +20258,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -19781,7 +20476,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -19984,7 +20688,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -20178,7 +20891,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -20362,7 +21084,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -20638,7 +21369,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -20920,7 +21660,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -21122,7 +21871,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -21301,7 +22059,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -21504,7 +22271,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -21737,7 +22513,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -21978,7 +22763,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -22214,7 +23008,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -22448,7 +23251,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -22703,7 +23515,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -22920,7 +23741,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -23139,7 +23969,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -23384,7 +24223,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -23688,7 +24536,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -23942,7 +24799,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_site",
@@ -24174,7 +25040,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -24508,7 +25383,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -24797,7 +25681,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -25030,7 +25923,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -25223,7 +26125,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -25457,7 +26368,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -25665,7 +26585,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -25899,7 +26828,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -26114,7 +27052,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -26308,7 +27255,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -26547,7 +27503,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -26748,8 +27713,16 @@
             "https://neu-catcafe.com/price"
           ],
           "checked_at": "2026-11-25",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
-          "revision": "team_planning_rules_20261125_lower_bound"
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "revision": "team_planning_rules_20261125_lower_bound",
+          "previous": {
+            "kind": "official_web_review",
+            "urls": [
+              "https://neu-catcafe.com/price"
+            ],
+            "checked_at": "2026-09-28",
+            "note": "비회원 1시간 이용권 기준 1800엔, 연장 15분 300엔. stay_min은 공식 요금제의 60분 시나리오이며 자유 방문 평균 시간 아님."
+          }
         },
         "area": {
           "kind": "derived_from_official_address",
@@ -27003,7 +27976,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -27266,7 +28248,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -27452,7 +28443,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -27685,7 +28685,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         }
       },
       "source": {
@@ -27861,7 +28870,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -28074,7 +29092,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -28280,7 +29307,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "opening_hours_source": {
           "kind": "official_site",
@@ -28498,7 +29534,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -28713,7 +29758,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_web_review",
@@ -29233,7 +30287,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_web_review",
@@ -29470,7 +30533,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -29700,7 +30772,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_web_review",
@@ -29934,7 +31015,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_web_review",
@@ -30241,7 +31331,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -30498,7 +31597,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -30761,7 +31869,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -30980,7 +32097,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_web_review",
@@ -31199,7 +32325,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -31443,7 +32578,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_site",
@@ -31662,7 +32806,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -31906,7 +33059,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -32132,7 +33294,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -32343,7 +33514,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -32557,7 +33737,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -32794,7 +33983,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -32994,7 +34192,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "covered": {
           "kind": "classification_from_official_description",
@@ -33263,7 +34470,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -33477,7 +34693,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_site",
@@ -33696,7 +34921,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "cost": {
           "kind": "official_web_review",
@@ -33888,7 +35122,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "opening_hours": {
           "kind": "user_manual_review",
@@ -34180,7 +35423,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -34412,7 +35664,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -34582,7 +35843,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~120분의 하한. 이전 대표값 120분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~120분, 관광 명소(문화·자연 포함). 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -34802,7 +36072,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 90~180분의 하한. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 90~180분, 쇼핑몰·백화점. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -35053,7 +36332,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 45~60분의 하한. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 45~60분, 카페. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -35393,7 +36681,16 @@
           ],
           "checked_at": "2026-11-25",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값."
+          "note": "사용자 제공 범위 60~90분의 하한. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
+          "previous": {
+            "kind": "team_rule_estimate",
+            "urls": [
+              "https://github.com/travel-recommender/gachilo/issues/1"
+            ],
+            "checked_at": "2026-09-29",
+            "revision": "team_planning_rules_20260929",
+            "note": "사용자 제공 체류시간 범위 60~90분, 식당. 일정 여유를 위해 상한 적용. 실제 관람 소요시간이 아닌 추정값."
+          }
         },
         "manual_review": {
           "kind": "user_manual_review",
@@ -35648,9 +36945,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -35889,9 +37190,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -36130,9 +37435,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -36371,9 +37680,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -36614,9 +37927,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -36857,9 +38174,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -37108,9 +38429,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -37359,9 +38684,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -37602,9 +38931,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -37843,9 +39176,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -38090,9 +39427,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -38376,9 +39717,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -38623,9 +39968,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -38906,9 +40255,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -39147,9 +40500,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -39394,9 +40751,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -39686,9 +41047,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -39984,9 +41349,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -40273,9 +41642,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -40499,9 +41872,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -40767,9 +42144,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -41050,9 +42431,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -41347,9 +42732,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -41640,9 +43029,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -41866,9 +43259,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -42092,9 +43489,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -42347,9 +43748,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -42645,9 +44050,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -42931,9 +44340,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -43207,9 +44620,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -43505,9 +44922,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -43795,9 +45216,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -44042,9 +45467,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -44304,9 +45733,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -44546,9 +45979,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -44796,9 +46233,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -45040,9 +46481,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -45272,9 +46717,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 180분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 180분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -45567,9 +47016,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 180분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 180분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 180분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -45830,9 +47283,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -46167,9 +47624,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -46458,9 +47919,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -46783,9 +48248,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -47032,9 +48501,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 30분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 30분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -47277,9 +48750,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -47598,9 +49075,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -47918,9 +49399,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -48175,9 +49660,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -48761,9 +50250,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -49016,9 +50509,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -49273,9 +50770,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -49527,9 +51028,13 @@
         },
         "stay_min": {
           "kind": "demo_model_estimate",
-          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 90분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 90분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "revision": "team_planning_rules_20261125_lower_bound",
-          "checked_at": "2026-11-25"
+          "checked_at": "2026-11-25",
+          "previous": {
+            "kind": "demo_model_estimate",
+            "note": "쇼핑30분/백화점180분/식당90분은 기존 사용자 체류 범위 상한 재사용. 포장·간식20분은 이번 시연용 추정. 대기열 제외, 실제 소요시간 보장 아님."
+          }
         },
         "bag_load": {
           "kind": "demo_model_estimate",
@@ -50951,10 +52456,19 @@
             "https://www.doutor.co.jp/dcs/menu/detail/20110907153810.html"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://shop.doutor.co.jp/doutor/spot/detail?code=2012424",
+              "https://www.doutor.co.jp/dcs/menu/detail/20110907153810.html"
+            ],
+            "checked_at": "2026-11-04",
+            "note": "카페 휴식/식사 시연용 체류시간 추정. 실제 대기시간 미포함; 짐 점수는 상대값.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },
@@ -51292,10 +52806,19 @@
             "https://www.doutor.co.jp/dcs/menu/detail/20110907153810.html"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://shop.doutor.co.jp/doutor/spot/detail?code=2010347",
+              "https://www.doutor.co.jp/dcs/menu/detail/20110907153810.html"
+            ],
+            "checked_at": "2026-11-04",
+            "note": "카페 휴식/식사 시연용 체류시간 추정. 실제 대기시간 미포함; 짐 점수는 상대값.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },
@@ -51640,10 +53163,19 @@
             "https://www.tullys.co.jp/menu/drink/coffee/todays.html"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://shop.tullys.co.jp/detail/1000897",
+              "https://www.tullys.co.jp/menu/drink/coffee/todays.html"
+            ],
+            "checked_at": "2026-11-04",
+            "note": "카페 휴식/식사 시연용 체류시간 추정. 실제 대기시간 미포함; 짐 점수는 상대값.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },
@@ -52006,10 +53538,19 @@
             "https://www.tullys.co.jp/menu/drink/coffee/todays.html"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://shop.tullys.co.jp/detail/1003053",
+              "https://www.tullys.co.jp/menu/drink/coffee/todays.html"
+            ],
+            "checked_at": "2026-11-04",
+            "note": "카페 휴식/식사 시연용 체류시간 추정. 실제 대기시간 미포함; 짐 점수는 상대값.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },
@@ -52390,10 +53931,20 @@
             "https://eu.komeda.co.jp/v1/hp/shop/620/menu"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://www.komeda.co.jp/shop/detail.html?id=620",
+              "https://eu.komeda.co.jp/v1/hp/shop/620",
+              "https://eu.komeda.co.jp/v1/hp/shop/620/menu"
+            ],
+            "checked_at": "2026-11-04",
+            "note": "카페 휴식/식사 시연용 체류시간 추정. 실제 대기시간 미포함; 짐 점수는 상대값.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },
@@ -52711,10 +54262,20 @@
             "https://eu.komeda.co.jp/v1/hp/shop/1190/menu"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://www.komeda.co.jp/shop/detail.html?id=1190",
+              "https://eu.komeda.co.jp/v1/hp/shop/1190",
+              "https://eu.komeda.co.jp/v1/hp/shop/1190/menu"
+            ],
+            "checked_at": "2026-11-04",
+            "note": "카페 휴식/식사 시연용 체류시간 추정. 실제 대기시간 미포함; 짐 점수는 상대값.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },
@@ -53051,10 +54612,19 @@
             "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=856"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2225",
+              "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=856"
+            ],
+            "checked_at": "2026-11-23",
+            "note": "매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.; 60분은 식사 계획 추정이며 대기시간 별도.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },
@@ -53436,10 +55006,19 @@
             "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=870"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2369",
+              "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=870"
+            ],
+            "checked_at": "2026-11-23",
+            "note": "매장 기본 메뉴 150엔 접시 10접시를 가정한 일정 예산 추정. 실제 주문·가격·품절에 따라 달라짐.; 60분은 식사 계획 추정이며 대기시간 별도.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },
@@ -53981,10 +55560,19 @@
             "https://www.matsuyafoods.co.jp/matsuya/whatsnew/menu/185629.html"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://pkg.navitime.co.jp/matsuyafoods/spot/detail?code=0000000260",
+              "https://www.matsuyafoods.co.jp/matsuya/whatsnew/menu/185629.html"
+            ],
+            "checked_at": "2026-11-04",
+            "note": "카페 휴식/식사 시연용 체류시간 추정. 실제 대기시간 미포함; 짐 점수는 상대값.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },
@@ -54265,10 +55853,19 @@
             "https://www.yayoiken.com/contents/news/260929_sabashouga.html"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://store.yayoiken.com/b/yayoiken/info/1083/",
+              "https://www.yayoiken.com/contents/news/260929_sabashouga.html"
+            ],
+            "checked_at": "2026-11-04",
+            "note": "카페 휴식/식사 시연용 체류시간 추정. 실제 대기시간 미포함; 짐 점수는 상대값.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },
@@ -54613,10 +56210,20 @@
             "https://marugame.com/menu/udon/kake/?filter=shop"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://stores.marugame.com/111094",
+              "https://www.marugame.com/menu/udon/",
+              "https://marugame.com/menu/udon/kake/?filter=shop"
+            ],
+            "checked_at": "2026-11-04",
+            "note": "카페 휴식/식사 시연용 체류시간 추정. 실제 대기시간 미포함; 짐 점수는 상대값.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },
@@ -57513,10 +59120,20 @@
             "https://www.openstreetmap.org/way/54039110"
           ],
           "checked_at": "2026-11-25",
-          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값.",
+          "note": "시연 추정 60분(기존 범위 상한)을 같은 범위의 하한으로. 이전 대표값 60분(상한). 실제 관람 소요시간이 아닌 추정값. 이전 메모는 previous.note에 있다.",
           "previous": {
-            "value": null,
-            "source": null
+            "kind": "demo_model_estimate",
+            "urls": [
+              "https://walk.osaka-chikagai.jp/service",
+              "https://walk.osaka-chikagai.jp/access",
+              "https://www.openstreetmap.org/way/54039110"
+            ],
+            "checked_at": "2026-11-23",
+            "note": "패션·잡화 점포 기준 10~21시. 식당·카페는 별도, 일부 매장 예외 있음.; 2026년 11월 정기 휴무일 18일. 좌표는 OpenStreetMap 보행로 대표 참조점이며 입구 아님.; 개인 쇼핑 금액 별도.",
+            "previous": {
+              "value": null,
+              "source": null
+            }
           },
           "revision": "team_planning_rules_20261125_lower_bound"
         },

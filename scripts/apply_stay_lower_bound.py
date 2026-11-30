@@ -51,8 +51,12 @@ def main(src, dst):
         policy['representative'] = new
         policy['method'] = why + '; 이동·대기시간 별도 (11/25 실험 피드백: 하루 장소 수가 너무 적음)'
         source = record['field_sources'].setdefault('stay_min', {})
+        # 장소별 메모(예: 글리코 '점등 단축·통행 제한 가능')가 일괄 문구에 덮이지 않게 이전 출처를 통째로 남긴다
+        previous = copy.deepcopy(source)
         source.update({'revision': REVISION, 'checked_at': CHECKED_AT,
-                       'note': f'{why}. 이전 대표값 {old}분(상한). 실제 관람 소요시간이 아닌 추정값.'})
+                       'note': f'{why}. 이전 대표값 {old}분(상한). 실제 관람 소요시간이 아닌 추정값.'
+                               + (' 이전 메모는 previous.note에 있다.' if previous.get('note') else ''),
+                       'previous': previous})
         changed.append((record['place']['place_id'], old, new))
     out.setdefault('input_provenance', {})
     if isinstance(out['input_provenance'], dict):
