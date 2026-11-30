@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-23-week13-v1",
-  "catalog": "final/osaka_catalog_20261123.json",
+  "version": "2026-11-25-stay-lower-bound-v2",
+  "catalog": "final/osaka_catalog_20261125.json",
   "profiles": "final/osaka_profiles_20261123.json",
   "searchable_count": 238,
   "new_branch_count": 82,
