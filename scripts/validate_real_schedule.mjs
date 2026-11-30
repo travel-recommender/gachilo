@@ -194,6 +194,10 @@ function validatePreparedDay(request, dataset, profiles, options) {
   const lodgingBackKm = stayEnd && plan.items.length ? travel(plan.items.at(-1).place, stayEnd).walkKm : 0;
   walkingKm += lodgingBackKm;
   const lodgingOutKm = stayStart && plan.items.length ? travel(stayStart, plan.items[0].place).walkKm : 0;
+  // 하루 총 이동(km)도 실제 구간으로 다시 센다. buildSchedule은 아침 숙소(stay_start)로 돌아간다고 보고 세기 때문에
+  // 저녁 숙소가 다르거나 한쪽만 있으면 틀린다 (#92 리뷰). 숙소가 없으면 예전 값(plan.totalKm) 그대로
+  const legs = [...(stayStart ? [stayStart] : []), ...plan.items.map(item => item.place), ...(stayEnd && plan.items.length ? [stayEnd] : [])];
+  const lodgingTotalKm = legs.slice(1).reduce((sum, p, i) => sum + travel(legs[i], p).km, 0);
   const included = new Set(items.map(item => item.place_id));
   for (const id of request.place_ids) {
     if (!included.has(id)) violations.push({code: 'requested_place_not_scheduled', place_id: id});
@@ -209,7 +213,7 @@ function validatePreparedDay(request, dataset, profiles, options) {
     totals: {selected_admission_and_menu_krw: plan.cost, estimated_walking_km: walkingKm,
       estimated_steps: steps, elapsed_from_0900_min: elapsed,
       ...(stayStart || stayEnd ? {lodging_walking_km: lodgingOutKm + lodgingBackKm} : {}),
-      ...(options.candidateMetrics ? {estimated_total_km: plan.totalKm} : {})},
+      ...(options.candidateMetrics ? {estimated_total_km: stayStart || stayEnd ? Math.round(lodgingTotalKm * 10) / 10 : plan.totalKm} : {})},
     limitations: [
       'This day-validator result is an experiment; the opt-in real catalogue server wraps it in a saved draft.',
       'Costs cover the stated adult admission/menu only; transport, lodging, extra meals and shopping are excluded.',

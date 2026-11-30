@@ -546,6 +546,8 @@ function calculatePrepared(request, dataset, profiles, dates, picked, listed = [
       live_check: {source: live.source, checked_on: live.checked_on, failed_place_count: live.failedPlaces,
         fetched_count: live.fetched, reused_count: live.reused},
       ai_fill: {source: ai ? ai.source : 'off', added_count: aiAdded},
+      // 숙소 왕복을 걸음 수·총 이동에 넣은 날 수 (docs/lodging_walk.md). 화면 안내가 실제 적용 여부를 따른다
+      lodging_days: lodgingDays,
       meal_fill: {windows: meals.map(m => m.name), added_count: days.reduce((n, day) => n + day.items.filter(item => item.filled).length, 0)},
     };
     const mean = key => days.reduce((total, day) => total + day.metrics[key], 0) / days.length;
@@ -718,8 +720,10 @@ export async function calculateRealCandidates(request, dataset, profiles, routin
   live.failedPlaces = [...failed].filter(id => ![...live.verdicts].some(([k, v]) => k.startsWith(id + '|') && !v.length)).length;
   // AI 후보 전체를 경로 표에 넣는다. 모델이 어느 곳을 고를지 경로 조회 전에는 모른다
   const routed = new Set([...picked, ...listed, ...siblings, ...pool.map(c => c.id), ...(mealPool ?? [])]);
-  const points = dataset.places.filter(r => routed.has(r.place.place_id))
-    .map(r => ({lat: r.place.latitude, lng: r.place.longitude}));
+  // 숙소 좌표도 경로 표에 넣어 숙소 구간도 OSRM 경로를 쓴다 (OSRM이 없으면 장소 사이와 같은 추정)
+  const lodgingPoints = dates.map((_, night) => groupLodging(request.submissions, night)).filter(Boolean);
+  const points = [...dataset.places.filter(r => routed.has(r.place.place_id))
+    .map(r => ({lat: r.place.latitude, lng: r.place.longitude})), ...lodgingPoints];
   // One routing snapshot is reused by every strategy so OSRM work is bounded, not tripled.
   return withTripConditions(request.weather, request.startDate, () =>
     withRouting(points, async () => {

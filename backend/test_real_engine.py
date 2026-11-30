@@ -67,6 +67,7 @@ class RealRoomTests(unittest.TestCase):
         self.assertEqual(code,200,data)
         result=self.req('GET',f"/rooms/{room['roomId']}/results",token=room['ownerToken'])[1]
         self.assertTrue(all('숙소 왕복(지도에서 고른 숙소' in c['summary'] for c in result['candidates']),result)
+        self.assertTrue(all(c['planning']['lodging_days']==len(c['days']) for c in result['candidates']),result)
         self.assertNotIn('lodgings',json.dumps(result))
 
     def test_legacy_nonexcluded_inputs_remain_readable_but_dated_blockers_are_not_scheduled(self):
