@@ -261,6 +261,22 @@ class RealCandidatesTests(unittest.TestCase):
         missing=copy.deepcopy(good)
         del missing['candidates'][0]['planning']['meal_fill']
         with self.assertRaises(EngineError):validate_candidates(missing,metadata,ids)
+        # 숙소 왕복을 넣은 날 수 (#92): 정수, 0 이상 일정 날 수 이하, 빠지면 거부
+        self.assertEqual(good['candidates'][0]['planning']['lodging_days'],0)
+        for days in (-1,99,'0',None,True):
+            with self.subTest(lodging_days=days):
+                output=copy.deepcopy(good)
+                output['candidates'][0]['planning']['lodging_days']=days
+                with self.assertRaises(EngineError):validate_candidates(output,metadata,ids)
+        # 장소가 있는 날보다 많이 셀 수 없다: 빈 날은 숙소 이동도 없다 (#92 재리뷰)
+        filled=sum(1 for d in good['candidates'][0]['days'] if d['items'])
+        ok=copy.deepcopy(good);ok['candidates'][0]['planning']['lodging_days']=filled
+        validate_candidates(ok,metadata,ids)
+        over=copy.deepcopy(good);over['candidates'][0]['planning']['lodging_days']=filled+1
+        with self.assertRaises(EngineError):validate_candidates(over,metadata,ids)
+        missing=copy.deepcopy(good)
+        del missing['candidates'][0]['planning']['lodging_days']
+        with self.assertRaises(EngineError):validate_candidates(missing,metadata,ids)
         validate_candidates(good,metadata,ids)
 
     def test_missing_fx_and_empty_candidates_fail_cleanly_then_retry(self):

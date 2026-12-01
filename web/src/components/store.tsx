@@ -14,7 +14,7 @@ import {
 } from "@/lib/places";
 import { DRAFT_KEY, SESSION_KEY, restore, save, submitBlocker } from "@/lib/persist";
 import { ApiError, nightsBetween, roomApi, toDateRange, type ApiPool, type ApiResult, type RoomMember } from "@/lib/room-api";
-import { dayStartField, editedState, joinedState, rejoinedState, restoredFromServer, vetoFields } from "@/lib/room-state";
+import { dayStartField, editedState, lodgingField, joinedState, rejoinedState, restoredFromServer, vetoFields } from "@/lib/room-state";
 import type { TripExtras } from "@/lib/extras";
 import { EXTRAS_DEFAULT } from "@/lib/room-state";
 import { REAL_DATASET, roomCatalog } from "@/lib/catalog";
@@ -251,6 +251,8 @@ export function TripProvider({ children }: { children: React.ReactNode }) {
       activeMin: mine.activeMin,
       // P6에서 고른 시작 시각. 엔진이 이 시각부터 일정을 짜고 끼니 시간대를 정한다
       ...dayStartField(stateRef.current.extra.dayStart, mine.activeMin),
+      // P6에서 지도로 고른 숙소. 엔진이 걸음 수에 숙소 왕복을 넣는다 (주소 글자는 보내지 않는다)
+      ...lodgingField(stateRef.current.extra.lodgings, stateRef.current.nights),
       tradeoffs: toServerTradeoffs(stateRef.current.extra.tradeoff),
     });
   };

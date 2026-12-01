@@ -134,6 +134,14 @@ export function availability(record, date, profiles, {allowShopping = false} = {
 export function validateDay(request, dataset, profiles, options = {}) {
   return withConditionStart(request.date, () => validatePreparedDay(request, dataset, profiles, options));
 }
+/** 숙소 좌표 {lat, lng} → 일정 계산용 지점. 없으면 null */
+function lodgingPoint(value, label) {
+  if (value === undefined || value === null) return null;
+  if (typeof value !== 'object' || !Number.isFinite(value.lat) || !Number.isFinite(value.lng)
+      || Math.abs(value.lat) > 90 || Math.abs(value.lng) > 180) throw Error(label + ' must be {lat, lng}');
+  return {id: 'lodging:' + label, name: '숙소', area: 'lodging', category: 'lodging', lat: value.lat, lng: value.lng,
+    cost: 0, stayMin: 0, openFrom: 0, openTo: 1440, bagLoad: 0};
+}
 function validatePreparedDay(request, dataset, profiles, options) {
   if (!validDate(request.date)) throw Error('date must be a real YYYY-MM-DD date in Japan');
   if (!Array.isArray(request.place_ids) || request.place_ids.length === 0
@@ -145,6 +153,8 @@ function validatePreparedDay(request, dataset, profiles, options) {
   if (request.day_start_min !== undefined && (!Number.isSafeInteger(request.day_start_min)
       || request.day_start_min < 0 || request.day_start_min + request.active_min > 1440)) throw Error('day_start_min must be a minute of the day');
   costKrw(0, request.krw_per_jpy); // Validate the rate even if all candidates are blocked.
+  // 숙소 (docs/lodging_walk.md): 그날 아침에 나서는 숙소(stay_start)와 저녁에 돌아가는 숙소(stay_end). 없으면 예전처럼 장소 사이만 센다
+  const stayStart = lodgingPoint(request.stay_start, 'stay_start'), stayEnd = lodgingPoint(request.stay_end, 'stay_end');
   const byId = new Map(dataset.places.map(r => [r.place.place_id, r]));
   const rejected = [], accepted = [], windows = new Map(), visitCosts = new Map();
   for (const id of request.place_ids) {
@@ -158,10 +168,12 @@ function validatePreparedDay(request, dataset, profiles, options) {
       votes: 1, mustOf: null, tier: 'core', participants: []});
   }
   const built = buildSchedule(accepted, 1, {fillMeals: false, breakfast: options.breakfast, mealAt: options.mealAt,
-    dayStart: request.day_start_min, dayEnd: request.day_start_min === undefined ? undefined : request.day_start_min + request.active_min, considerBags: options.considerBags ?? true, distanceWeight: options.distanceWeight});
+    dayStart: request.day_start_min, dayEnd: request.day_start_min === undefined ? undefined : request.day_start_min + request.active_min, considerBags: options.considerBags ?? true, distanceWeight: options.distanceWeight,
+    ...(stayStart ? {staysByDay: [stayStart]} : {})});
   const plan = built.plans[0];
   const violations = rejected.map(r => ({code: 'place_not_eligible', place_id: r.place_id, reasons: r.reasons}));
-  let walkingKm = 0, previous = null;
+  // 첫 장소까지는 아침 숙소에서 걷는다 (숙소가 없으면 0)
+  let walkingKm = 0, previous = stayStart;
   const items = plan.items.map(item => {
     const movement = previous ? travel(previous, item.place) : {km: 0, min: 0, walkKm: 0, mode: 'walk'};
     walkingKm += movement.walkKm;
@@ -178,6 +190,14 @@ function validatePreparedDay(request, dataset, profiles, options) {
       cost_status: shopping ? 'not_applicable_shopping' : ['official_budget_estimate','official_menu_reference'].includes(record.field_sources.cost?.kind) ? 'estimate' : 'known',
       cost_basis: profiles.places[item.place.id].cost_basis};
   });
+  // 마지막 장소에서 저녁 숙소로 돌아가는 길
+  const lodgingBackKm = stayEnd && plan.items.length ? travel(plan.items.at(-1).place, stayEnd).walkKm : 0;
+  walkingKm += lodgingBackKm;
+  const lodgingOutKm = stayStart && plan.items.length ? travel(stayStart, plan.items[0].place).walkKm : 0;
+  // 하루 총 이동(km)도 실제 구간으로 다시 센다. buildSchedule은 아침 숙소(stay_start)로 돌아간다고 보고 세기 때문에
+  // 저녁 숙소가 다르거나 한쪽만 있으면 틀린다 (#92 리뷰). 숙소가 없으면 예전 값(plan.totalKm) 그대로
+  const legs = [...(stayStart ? [stayStart] : []), ...plan.items.map(item => item.place), ...(stayEnd && plan.items.length ? [stayEnd] : [])];
+  const lodgingTotalKm = legs.slice(1).reduce((sum, p, i) => sum + travel(legs[i], p).km, 0);
   const included = new Set(items.map(item => item.place_id));
   for (const id of request.place_ids) {
     if (!included.has(id)) violations.push({code: 'requested_place_not_scheduled', place_id: id});
@@ -192,14 +212,17 @@ function validatePreparedDay(request, dataset, profiles, options) {
     input: request, items, rejected, dropped: built.dropped.map(r => r.place.id), violations,
     totals: {selected_admission_and_menu_krw: plan.cost, estimated_walking_km: walkingKm,
       estimated_steps: steps, elapsed_from_0900_min: elapsed,
-      ...(options.candidateMetrics ? {estimated_total_km: plan.totalKm} : {})},
+      ...(stayStart || stayEnd ? {lodging_walking_km: lodgingOutKm + lodgingBackKm} : {}),
+      ...(options.candidateMetrics ? {estimated_total_km: stayStart || stayEnd ? Math.round(lodgingTotalKm * 10) / 10 : plan.totalKm} : {})},
     limitations: [
       'This day-validator result is an experiment; the opt-in real catalogue server wraps it in a saved draft.',
       'Costs cover the stated adult admission/menu only; transport, lodging, extra meals and shopping are excluded.',
       'JPY→KRW rate is a caller-supplied simulation value, not a live quote.',
       hasRoutingContext() ? routingLimitations([plan.items.map(item => item.place)])
         : 'Travel uses straight-line distance × 1.35 and a transit heuristic, not routing or timetables.',
-      'Walk count excludes movement inside venues and to/from accommodation; elapsed time starts at 09:00.',
+      stayStart || stayEnd
+        ? 'Walk count includes legs to/from the given lodging but excludes movement inside venues; elapsed time starts at the day start.'
+        : 'Walk count excludes movement inside venues and to/from accommodation; elapsed time starts at the day start.',
       'Stay times are team estimates. Forecast rain probability is a preference, not a live safety or weather guarantee; entry queues and unannounced closures are not verified.',
     ]};
 }

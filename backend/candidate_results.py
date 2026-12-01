@@ -167,7 +167,7 @@ def validate_candidates(output, room, known_ids):
         if room['dataset'] == REAL_DATASET:
             check(bool(seen_ids))  # An empty real schedule is a retryable failure, not a candidate.
             p = candidate['planning']
-            keys(p, 'status schedule_ready exchange_rate catalog_count scheduled_count unplaced_count must_satisfied must_veto_conflict_count empty_day_count reason_aggregation exclusion_reason_counts live_check ai_fill meal_fill')
+            keys(p, 'status schedule_ready exchange_rate catalog_count scheduled_count unplaced_count must_satisfied must_veto_conflict_count empty_day_count reason_aggregation exclusion_reason_counts live_check ai_fill meal_fill lodging_days')
             keys(p['live_check'], 'source checked_on failed_place_count fetched_count reused_count')
             check(p['live_check']['source'] in ('google_places', 'mock'))
             check(all(type(p['live_check'][k]) is int and p['live_check'][k] >= 0 for k in ('failed_place_count', 'fetched_count', 'reused_count')))
@@ -176,6 +176,8 @@ def validate_candidates(output, room, known_ids):
             check(p['ai_fill']['source'] in ('ai_added', 'rule_added', 'off') and type(p['ai_fill']['added_count']) is int)
             check(p['ai_fill']['added_count'] == sum(i['aiAdded'] for d in days for i in d['items']))
             # 끼니 식당 자동 추가 (#88): 활동 시간에 걸친 끼니 창과, 그 창에 규칙으로 넣은 식당 수
+            # 숙소 왕복을 넣은 날 수 (docs/lodging_walk.md). 장소가 없는 날은 숙소 이동도 없어 셀 수 없다
+            check(type(p['lodging_days']) is int and 0 <= p['lodging_days'] <= sum(1 for d in days if d['items']))
             keys(p['meal_fill'], 'windows added_count')
             windows = p['meal_fill']['windows']
             check(isinstance(windows, list) and len(set(windows)) == len(windows))

@@ -186,7 +186,7 @@ export default function Result() {
                 {on && (
                   <div className="mt-[10px] grid grid-cols-3 gap-[6px] text-center">
                     {[
-                      { k: "장소 간 도보 · 하루 평균", v: `${c.steps.toLocaleString("ko-KR")} 보` },
+                      { k: "도보 · 하루 평균", v: `${c.steps.toLocaleString("ko-KR")} 보` },
                       { k: "하루 소비", v: `${c.spend.toLocaleString("ko-KR")} 원`, sub: `${Math.round(c.spend / rate).toLocaleString("ko-KR")} 엔` },
                       { k: "하루 총 이동", v: `${c.move.toFixed(1)}KM` },
                     ].map((m) => (
@@ -213,7 +213,12 @@ export default function Result() {
         {server && !EXPERIMENT_MODE && <WeatherRouteNotice summary={shownCard?.note} />}
         <p className="mt-3 text-[10.5px] text-mute-soft">
           엔화는 1엔 = {rate}원으로 계산했어요. 실제 환전 금액과 다를 수 있어요.
-          {server && " 걸음 수는 입력한 목표가 아니라 장소 사이 도보 이동의 추정치예요. 숙소 왕복·관광지 내부 걷기는 빠져 있어요. 소비에는 교통·숙박비가 포함되지 않아요."}
+          {/* 계산 범위 안내는 한 곳에만 둔다. 숙소 왕복은 펼친 일정에 실제로 넣었을 때만 포함이라고 쓴다 (docs/lodging_walk.md).
+              모든 참가자·모든 일정에 같은 문구라 설명 조건(H4)과 무관하다 */}
+          {server && ((snap?.candidates.find((c) => c.strategy === shown)?.planning?.lodging_days ?? 0) > 0
+            ? " 걸음 수는 입력한 목표가 아니라 장소 사이 이동과 지도에서 고른 숙소 왕복을 계산한 추정치예요. 관광지 안에서 걷는 거리는 빠져 있어요."
+            : " 걸음 수는 입력한 목표가 아니라 장소 사이 도보 이동의 추정치예요. 숙소 왕복·관광지 내부 걷기는 빠져 있어요.")}
+          {server && " 소비는 입장료·대표 메뉴 기준이며 교통비·숙박비·쇼핑·개인 경비는 포함하지 않아요."}
         </p>
       </div>
     </Page>
