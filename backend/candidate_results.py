@@ -176,8 +176,8 @@ def validate_candidates(output, room, known_ids):
             check(p['ai_fill']['source'] in ('ai_added', 'rule_added', 'off') and type(p['ai_fill']['added_count']) is int)
             check(p['ai_fill']['added_count'] == sum(i['aiAdded'] for d in days for i in d['items']))
             # 끼니 식당 자동 추가 (#88): 활동 시간에 걸친 끼니 창과, 그 창에 규칙으로 넣은 식당 수
-            # 숙소 왕복을 넣은 날 수 (docs/lodging_walk.md)
-            check(type(p['lodging_days']) is int and 0 <= p['lodging_days'] <= len(days))
+            # 숙소 왕복을 넣은 날 수 (docs/lodging_walk.md). 장소가 없는 날은 숙소 이동도 없어 셀 수 없다
+            check(type(p['lodging_days']) is int and 0 <= p['lodging_days'] <= sum(1 for d in days if d['items']))
             keys(p['meal_fill'], 'windows added_count')
             windows = p['meal_fill']['windows']
             check(isinstance(windows, list) and len(set(windows)) == len(windows))

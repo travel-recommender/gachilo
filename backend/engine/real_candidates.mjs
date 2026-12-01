@@ -202,7 +202,6 @@ function calculatePrepared(request, dataset, profiles, dates, picked, listed = [
   const dayChecks = new Map();
   const stayLegs = new Map(dates.map((date, d) => [date, lodgingLegs(request.submissions, d)]));
   const stayOf = date => stayLegs.get(date) ?? {};
-  const lodgingDays = [...stayLegs.values()].filter(legs => legs.stay_start || legs.stay_end).length;
   // over: 끼니 몫을 남겨 두고 검사할 때 줄인 active_min·budget_krw. 키에 넣어 줄이지 않은 검사와 섞이지 않게 한다
   const checkDay = (date, ids, over = {}) => {
     const key = JSON.stringify([date, ids, over.active_min ?? null, over.budget_krw ?? null]);
@@ -520,6 +519,8 @@ function calculatePrepared(request, dataset, profiles, dates, picked, listed = [
     const conflicts = [...musts].filter(id => vetoes.has(id)).length;
     const missingMust = [...musts].some(id => !vetoes.has(id) && !covered(id));
     const emptyDays = days.filter(day => !day.placeIds.length).length;
+    // 숙소 왕복을 실제로 넣은 날: 장소가 배치되고 그날 숙소 구간이 있는 날만 센다. 빈 날은 숙소 이동도 없다 (#92 재리뷰)
+    const lodgingDays = days.filter(day => day.placeIds.length && Object.keys(stayOf(day.date)).length).length;
     // Explain whether each omitted choice could extend the final schedule on any date.
     // Keep only reasons shared across all dates, never private IDs or member conditions.
     const exclusionReasons = {};

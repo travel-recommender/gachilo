@@ -268,6 +268,12 @@ class RealCandidatesTests(unittest.TestCase):
                 output=copy.deepcopy(good)
                 output['candidates'][0]['planning']['lodging_days']=days
                 with self.assertRaises(EngineError):validate_candidates(output,metadata,ids)
+        # 장소가 있는 날보다 많이 셀 수 없다: 빈 날은 숙소 이동도 없다 (#92 재리뷰)
+        filled=sum(1 for d in good['candidates'][0]['days'] if d['items'])
+        ok=copy.deepcopy(good);ok['candidates'][0]['planning']['lodging_days']=filled
+        validate_candidates(ok,metadata,ids)
+        over=copy.deepcopy(good);over['candidates'][0]['planning']['lodging_days']=filled+1
+        with self.assertRaises(EngineError):validate_candidates(over,metadata,ids)
         missing=copy.deepcopy(good)
         del missing['candidates'][0]['planning']['lodging_days']
         with self.assertRaises(EngineError):validate_candidates(missing,metadata,ids)

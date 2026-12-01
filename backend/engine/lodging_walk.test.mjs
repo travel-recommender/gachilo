@@ -92,3 +92,31 @@ test('숙소를 고른 그룹은 하루 걸음 수가 늘고 요약에 숙소 �
     assert.match(before.candidates[i].summary, /숙소 왕복과 장소 안 이동은 포함하지 않습니다/);
   }
 });
+
+test('lodging_days는 장소가 배치되고 숙소 구간이 있는 날만 센다: 빈 날·숙소 없는 첫날 제외 (#92 재리뷰)', async () => {
+  // 3일 여행, 둘째 밤 숙소만 입력. 첫날만 실시간 확인을 통과해 장소가 들어가고 둘째·셋째 날은 빈다
+  const firstDayOnly = async requests => ({source: 'mock', checked_on: null, fetched: 0, reused: 0,
+    verdicts: new Map(requests.map(r => [`${r.record.place.place_id}|${r.date}`, r.date === DATE ? [] : ['live_lookup_failed']]))});
+  const trip = {startDate: DATE, endDate: '2026-11-19', exchange_rate: {krw_per_jpy: '9.5', as_of: '2026-11-15'},
+    submissions: [0, 1, 2].map(k => {
+      const picks = sights.filter((_, i) => i % 5 === k).slice(0, 3);
+      return {memberId: 'm' + k, picks, longlist: picks, musts: [], vetoes: [], budgetPerDay: 150000, stepLimit: 40000,
+        activeMin: 540, tradeoffs: {pace: 0.5, distance: 0.5, spend: 0.5}, lodgings: [null, SHIN_OSAKA]};
+    })};
+  // 첫날은 숙소가 없고(전날 밤도 없음), 둘째·셋째 날은 숙소가 있지만 일정이 비었다
+  assert.deepEqual(lodgingLegs(trip.submissions, 0), {});
+  const result = await calculateRealCandidates(trip, dataset, profiles, {baseUrl: ''}, {liveCheck: firstDayOnly, choose: null});
+  for (const c of result.candidates) {
+    assert.ok(c.days[0].placeIds.length > 0 && c.days.slice(1).every(d => !d.placeIds.length), c.strategy);
+    assert.equal(c.planning.lodging_days, 0, c.strategy);
+    assert.match(c.summary, /숙소 왕복과 장소 안 이동은 포함하지 않습니다/);
+  }
+  // 둘째 날에도 장소가 들어가면 그날만 센다
+  const twoDays = async requests => ({source: 'mock', checked_on: null, fetched: 0, reused: 0,
+    verdicts: new Map(requests.map(r => [`${r.record.place.place_id}|${r.date}`, r.date === '2026-11-19' ? ['live_lookup_failed'] : []]))});
+  const partial = await calculateRealCandidates(trip, dataset, profiles, {baseUrl: ''}, {liveCheck: twoDays, choose: null});
+  for (const c of partial.candidates) {
+    assert.ok(c.days[1].placeIds.length > 0 && !c.days[2].placeIds.length, c.strategy);
+    assert.equal(c.planning.lodging_days, 1, c.strategy);
+  }
+});
