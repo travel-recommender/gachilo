@@ -116,9 +116,16 @@
       "checked_on": "2026-11-26",
       "schedule_ready": false,
       "remaining": [
-        "정확한 매장 좌표 및 출입구 대조",
-        "방문일 임시휴무·운영 조건 확인"
-      ]
+        "방문일 임시휴무·운영 조건 확인",
+        "현장 출입구 및 운영 예외 확인"
+      ],
+      "coordinate_review": {
+        "latitude": 34.667893,
+        "longitude": 135.5006,
+        "source_url": "https://www.navitime.co.jp/poi?spot=01151-36974",
+        "checked_on": "2026-12-01",
+        "note": "동일 상호·주소를 대조한 지도 기준점. 출입구 현장 실측은 아님."
+      }
     },
     {
       "id": "familymart_nambanaka1",
@@ -225,9 +232,16 @@
       "checked_on": "2026-11-26",
       "schedule_ready": false,
       "remaining": [
-        "정확한 매장 좌표 및 출입구 대조",
-        "방문일 임시휴무·운영 조건 확인"
-      ]
+        "방문일 임시휴무·운영 조건 확인",
+        "현장 출입구 및 운영 예외 확인"
+      ],
+      "coordinate_review": {
+        "latitude": 34.6993311,
+        "longitude": 135.4953656,
+        "source_url": "https://mapfan.com/spots/SCQY5%2C1S6%2CQ14",
+        "checked_on": "2026-12-01",
+        "note": "동일 상호·주소를 대조한 지도 기준점. 출입구 현장 실측은 아님."
+      }
     },
     {
       "id": "familymart_dojima_kitashinchi",
@@ -341,10 +355,17 @@
       "checked_on": "2026-11-26",
       "schedule_ready": false,
       "remaining": [
-        "정확한 매장 좌표 및 출입구 대조",
         "방문일 임시휴무·운영 조건 확인",
-        "지점별 영업시간 확인"
-      ]
+        "지점별 영업시간 확인",
+        "현장 출입구 및 운영 예외 확인"
+      ],
+      "coordinate_review": {
+        "latitude": 34.661363,
+        "longitude": 135.506057,
+        "source_url": "https://www.navitime.co.jp/poi?spot=07008-0000024049",
+        "checked_on": "2026-12-01",
+        "note": "동일 상호·주소를 대조한 지도 기준점. 출입구 현장 실측은 아님."
+      }
     },
     {
       "id": "seven_minamisenba3",
