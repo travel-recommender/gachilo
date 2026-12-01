@@ -137,9 +137,16 @@
       "checked_on": "2026-11-26",
       "schedule_ready": false,
       "remaining": [
-        "정확한 매장 좌표 및 출입구 대조",
-        "방문일 임시휴무·운영 조건 확인"
-      ]
+        "방문일 임시휴무·운영 조건 확인",
+        "현장 출입구 및 운영 예외 확인"
+      ],
+      "coordinate_review": {
+        "latitude": 34.6640748,
+        "longitude": 135.4996372,
+        "source_url": "https://mapfan.com/spots/SCQY5%2C1S6%2C2TW",
+        "checked_on": "2026-12-01",
+        "note": "매장명·공식 점포 정보와 대조한 지도 기준점. 출입구 현장 실측은 아님."
+      }
     },
     {
       "id": "lawson_dotonbori1",
@@ -267,9 +274,16 @@
       "checked_on": "2026-11-26",
       "schedule_ready": false,
       "remaining": [
-        "정확한 매장 좌표 및 출입구 대조",
-        "방문일 임시휴무·운영 조건 확인"
-      ]
+        "방문일 임시휴무·운영 조건 확인",
+        "현장 출입구 및 운영 예외 확인"
+      ],
+      "coordinate_review": {
+        "latitude": 34.7073271,
+        "longitude": 135.4964231,
+        "source_url": "https://mapfan.com/spots/SCQY5%2C1S6%2CY14",
+        "checked_on": "2026-12-01",
+        "note": "매장명·공식 점포 정보와 대조한 지도 기준점. 출입구 현장 실측은 아님."
+      }
     },
     {
       "id": "familymart_umeda_nakatsu",
@@ -377,10 +391,17 @@
       "checked_on": "2026-11-26",
       "schedule_ready": false,
       "remaining": [
-        "정확한 매장 좌표 및 출입구 대조",
         "방문일 임시휴무·운영 조건 확인",
-        "지점별 영업시간 확인"
-      ]
+        "지점별 영업시간 확인",
+        "현장 출입구 및 운영 예외 확인"
+      ],
+      "coordinate_review": {
+        "latitude": 34.6776355,
+        "longitude": 135.5020097,
+        "source_url": "https://mapfan.com/spots/SCQY5%2C1SF%2CDZD",
+        "checked_on": "2026-12-01",
+        "note": "매장명·공식 점포 정보와 대조한 지도 기준점. 출입구 현장 실측은 아님."
+      }
     },
     {
       "id": "seven_umeda2_west",
