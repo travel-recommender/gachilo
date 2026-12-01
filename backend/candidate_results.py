@@ -103,7 +103,13 @@ def validate_candidates(output, room, known_ids):
         if not ok:
             raise EngineError('후보 결과 형식 검증에 실패했습니다.')
     def keys(value, expected):
-        check(isinstance(value, dict) and set(value) == set(expected.split()))
+        expected_keys = set(expected.split())
+        # A shared planning flag was added after earlier saved results. It is
+        # optional for those results and is the only additional public fact.
+        if isinstance(value, dict) and 'must_satisfied' in expected_keys and 'has_must' in value:
+            check(type(value['has_must']) is bool)
+            expected_keys.add('has_must')
+        check(isinstance(value, dict) and set(value) == expected_keys)
     def metrics(value, daily=False):
         names = ('walkSteps', 'costKrw', 'totalKm') if daily else ('walkStepsPerDay', 'costKrwPerDay', 'totalKmPerDay')
         keys(value, ' '.join(names))
@@ -161,7 +167,7 @@ def validate_candidates(output, room, known_ids):
         if room['dataset'] == REAL_DATASET:
             check(bool(seen_ids))  # An empty real schedule is a retryable failure, not a candidate.
             p = candidate['planning']
-            keys(p, 'status schedule_ready exchange_rate catalog_count scheduled_count unplaced_count must_satisfied must_veto_conflict_count empty_day_count reason_aggregation exclusion_reason_counts live_check ai_fill' + (' ai_precheck' if 'ai_precheck' in p else ''))
+            keys(p, 'status schedule_ready exchange_rate catalog_count scheduled_count unplaced_count must_satisfied must_veto_conflict_count empty_day_count reason_aggregation exclusion_reason_counts live_check ai_fill meal_fill' + (' ai_precheck' if 'ai_precheck' in p else ''))
             if 'ai_precheck' in p:
                 audit = p['ai_precheck']
                 keys(audit, 'version source status reason_code checked_at place_date_count allowed_place_date_count rejected_place_date_count evidence_digest')
@@ -184,6 +190,14 @@ def validate_candidates(output, room, known_ids):
             keys(p['ai_fill'], 'source added_count')
             check(p['ai_fill']['source'] in ('ai_added', 'rule_added', 'off') and type(p['ai_fill']['added_count']) is int)
             check(p['ai_fill']['added_count'] == sum(i['aiAdded'] for d in days for i in d['items']))
+            # 끼니 식당 자동 추가 (#88): 활동 시간에 걸친 끼니 창과, 그 창에 규칙으로 넣은 식당 수
+            keys(p['meal_fill'], 'windows added_count')
+            windows = p['meal_fill']['windows']
+            check(isinstance(windows, list) and len(set(windows)) == len(windows))
+            check(all(w in ('breakfast', 'lunch', 'dinner') for w in windows))
+            check(type(p['meal_fill']['added_count']) is int)
+            check(p['meal_fill']['added_count'] == sum(i['filled'] for d in days for i in d['items']))
+            check(windows or not p['meal_fill']['added_count'])
             check(p['schedule_ready'] is False and type(p['must_satisfied']) is bool)
             for name in ('catalog_count', 'scheduled_count', 'unplaced_count', 'must_veto_conflict_count', 'empty_day_count'):
                 check(type(p[name]) is int and 0 <= p[name] <= 100000)
@@ -212,3 +226,7 @@ def validate_candidates(output, room, known_ids):
             except ValueError:
                 check(False)
             check(isinstance(fx['source'], str) and 0 < len(fx['source']) <= 10000)
+    if room['dataset'] == REAL_DATASET:
+        # The group fact is one shared snapshot; legacy snapshots omit it in all three.
+        flags = [c['planning'].get('has_must') for c in cs]
+        check(all(x is None for x in flags) or (all(type(x) is bool for x in flags) and len(set(flags)) == 1))

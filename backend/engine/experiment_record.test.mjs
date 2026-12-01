@@ -31,7 +31,9 @@ test('actual closure replacement agrees across engine, personal text and exporte
       {input:JSON.stringify(jobs),encoding:'utf8'}));
     for (let i=0;i<jobs.length;i++) {
       const {candidate,memberId} = jobs[i], sub = submissions.find(s=>s.memberId===memberId);
-      assert.deepEqual(candidate.days.flatMap(d=>d.placeIds),[actual]);
+      // 구성원이 고른 곳은 바뀐 지점 하나. 나머지는 끼니 식당(meal_fill)이고, 그래도 기록·설명이 같아야 한다
+      assert.deepEqual(candidate.days.flatMap(d=>d.items.filter(i=>i.source==='selected').map(i=>i.placeId)),[actual]);
+      assert.ok(candidate.days.flatMap(d=>d.items).every(i=>i.source==='selected'||i.source==='meal_fill'));
       assert.equal(candidate.planning.must_satisfied,true);
       assert.equal(records[i].automatic.pickRate,1);
       assert.equal(records[i].automatic.mustKept,true);
@@ -39,7 +41,7 @@ test('actual closure replacement agrees across engine, personal text and exporte
       const text = experimentExplanation(candidate,sub,id=>byId.get(id).name_ko,id=>byId.get(id)?.branch_group_id);
       assert.ok(text.includes('내 꼭 가기 1곳 중 1곳이 들어갔어요.'));
       assert.ok(text.some(s=>s.includes('같은 가게의 다른 지점인')));
-      assert.ok(text.includes('모두의 1순위 꼭 가기가 모두 들어갔어요.'));
+      assert.ok(text.includes('1순위를 고른 사람의 꼭 가기가 모두 들어갔어요.'));
     }
   } finally { fs.rmSync(temp,{recursive:true,force:true}); }
 });

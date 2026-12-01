@@ -122,3 +122,15 @@ test('precheck runs after live lookup and before AI fill, without changing A/B/C
  assert.equal(good.candidates.length,3);
  for(const c of good.candidates)assert.deepEqual(c.planning.ai_precheck,good.candidates[0].planning.ai_precheck);
 });
+
+test('precheck includes automatically selected meal candidates after main integration', async()=>{
+ const seen=new Set(), food=new Set(dataset.places.filter(r=>r.place.category==='식사').map(r=>r.place.place_id));
+ const request={startDate:dates[0],endDate:dates[0],exchange_rate:{krw_per_jpy:'9.5',as_of:'2026-09-30'},
+  submissions:['a','b'].map(memberId=>({memberId,longlist:ids,picks:ids,must:ids[0],veto:null,
+   budgetPerDay:100000,stepLimit:20000,activeMin:720,tradeoffs:{pace:1,distance:0.5,spend:1}}))};
+ const result=await calculateRealCandidates(request,dataset,profiles,{baseUrl:''},{
+  liveCheck:async reqs=>{reqs.forEach(r=>seen.add(r.record.place.place_id));return {source:'mock',checked_on:dates[0],fetched:0,reused:0,
+   verdicts:new Map(reqs.map(r=>[`${r.record.place.place_id}|${r.date}`,[]]))};},choose:null});
+ assert.ok([...seen].some(id=>food.has(id)&&!ids.includes(id)), 'meal candidates were queried');
+ assert.equal(result.candidates[0].planning.ai_precheck.place_date_count,seen.size);
+});

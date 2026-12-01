@@ -275,9 +275,9 @@ test('without the model, rules fill empty slots with unlisted places that pass e
       assert.match(c.summary, /규칙이 추가/);
       for (const d of c.days) {
         const v = validateDay({date: d.date, place_ids: d.placeIds, budget_krw: 100000, step_limit: 20000, active_min: 720, krw_per_jpy: '9.5'},
-          dataset, profiles, {allowShopping: true, candidateMetrics: true, distanceWeight: 1.2});
+          dataset, profiles, {allowShopping: true, candidateMetrics: true, distanceWeight: 1.2, breakfast: true});
         assert.equal(v.passed_model_checks, true);
-        assert.ok(d.placeIds.length <= 4); // pace 1 → 하루 4자리
+        // 자리 수(AI·규칙 채우기 상한)는 pace 1 → 4곳과 3시간에 2곳 하한 중 큰 쪽. 끼니 식당과 구성원 장소는 그 전에 들어간다
       }
     }
   });
@@ -328,4 +328,18 @@ test('AI fill never adds a vetoed place, and the model sees no member IDs or lim
   const r = request(['osaka_009'], {days: 3, veto});
   const {candidates} = await calculateRealCandidates(r, dataset, profiles, {baseUrl: ''}, {liveCheck: mockLiveCheck('pass')});
   for (const c of candidates) assert.ok(!c.days.flatMap(d => d.placeIds).includes(veto));
+});
+
+test('optional zero picks still produces three schedules from P3 lists and safe AI fill',async()=>{
+ const req=request(['osaka_009','osaka_012','osaka_015'],{days:2});
+ for(const s of req.submissions){s.picks=[];s.must=null;}
+ await withEnv({SOMSOM_API_KEY:'',AI_MOCK:'good',OSRM_FOOT_URL:''},async()=>{
+  const out=await calculateRealCandidates(req,dataset,profiles,{}, {liveCheck:mockLiveCheck('pass')});
+  assert.equal(out.candidates.length,3);
+  for(const c of out.candidates){
+   assert.ok(c.days.some(d=>d.items.length));
+   assert.ok(Number.isFinite(c.metrics.walkStepsPerDay));
+   assert.equal(c.metrics.walkStepsPerDay,Math.round(c.days.reduce((n,d)=>n+d.metrics.walkSteps,0)/c.days.length));
+  }
+ });
 });
