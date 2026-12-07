@@ -166,7 +166,8 @@ export function vetoFields(vetoes: string[]): Pick<Submission, "veto" | "vetoes"
  * 좌표는 소수 다섯째 자리(약 1m)까지만 보낸다.
  */
 export function lodgingField(lodgings: (Lodging | undefined)[], nights: number): Pick<ApiSubmission, "lodgings"> {
-  const round = (v: number) => Math.round(v * 1e5) / 1e5;
+  // 숙소는 개인 위치라 도보 추정에 필요한 만큼만(소수 넷째 자리, 약 11m) 보낸다 (#92 혜인 리뷰)
+  const round = (v: number) => Math.round(v * 1e4) / 1e4;
   const out = Array.from({ length: nights }, (_, i) => {
     const l = lodgings[i];
     return l && Number.isFinite(l.lat) && Number.isFinite(l.lng) ? { lat: round(l.lat as number), lng: round(l.lng as number) } : null;

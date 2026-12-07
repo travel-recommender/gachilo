@@ -55,7 +55,7 @@ class RealRoomTests(unittest.TestCase):
             self.assertEqual(code,400,bad);self.assertIn('lodgings',data['error'])
         self.assertEqual(self.save(room,m,picked,lodgings=[{'lat':34.7334812,'lng':135.5002449},None])[0],200)
         own=self.req('GET',f"/rooms/{room['roomId']}/submissions/{m['id']}",token=m['submissionToken'])[1]['submission']
-        self.assertEqual(own['lodgings'],[{'lat':34.73348,'lng':135.50024},None])
+        self.assertEqual(own['lodgings'],[{'lat':34.7335,'lng':135.5002},None])
         # 좌표가 하나도 없으면 저장하지 않는다
         self.assertEqual(self.save(room,m,picked,lodgings=[None])[0],200)
         own=self.req('GET',f"/rooms/{room['roomId']}/submissions/{m['id']}",token=m['submissionToken'])[1]['submission']
@@ -66,7 +66,7 @@ class RealRoomTests(unittest.TestCase):
         code,data,_=self.calculate(room)
         self.assertEqual(code,200,data)
         result=self.req('GET',f"/rooms/{room['roomId']}/results",token=room['ownerToken'])[1]
-        self.assertTrue(all('숙소 왕복(지도에서 고른 숙소' in c['summary'] for c in result['candidates']),result)
+        self.assertTrue(all('숙소를 오가는 길(지도에서 고른 숙소' in c['summary'] for c in result['candidates']),result)
         self.assertTrue(all(c['planning']['lodging_days']==len(c['days']) for c in result['candidates']),result)
         self.assertNotIn('lodgings',json.dumps(result))
 

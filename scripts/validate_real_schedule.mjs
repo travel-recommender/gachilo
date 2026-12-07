@@ -169,7 +169,9 @@ function validatePreparedDay(request, dataset, profiles, options) {
   }
   const built = buildSchedule(accepted, 1, {fillMeals: false, breakfast: options.breakfast, mealAt: options.mealAt,
     dayStart: request.day_start_min, dayEnd: request.day_start_min === undefined ? undefined : request.day_start_min + request.active_min, considerBags: options.considerBags ?? true, distanceWeight: options.distanceWeight,
-    ...(stayStart ? {staysByDay: [stayStart]} : {})});
+    // 아침 숙소에서 나서 저녁 숙소로 돌아간다고 보고 순서를 정한다. 숙소를 옮기는 날 아침 숙소로 돌아간다고 보면
+    // 마지막 장소가 아침 숙소 쪽으로 정해진다 (#92 혜인 리뷰)
+    ...(stayStart || stayEnd ? {staysByDay: [stayStart], endStaysByDay: [stayEnd]} : {})});
   const plan = built.plans[0];
   const violations = rejected.map(r => ({code: 'place_not_eligible', place_id: r.place_id, reasons: r.reasons}));
   // 첫 장소까지는 아침 숙소에서 걷는다 (숙소가 없으면 0)
@@ -194,8 +196,7 @@ function validatePreparedDay(request, dataset, profiles, options) {
   const lodgingBackKm = stayEnd && plan.items.length ? travel(plan.items.at(-1).place, stayEnd).walkKm : 0;
   walkingKm += lodgingBackKm;
   const lodgingOutKm = stayStart && plan.items.length ? travel(stayStart, plan.items[0].place).walkKm : 0;
-  // 하루 총 이동(km)도 실제 구간으로 다시 센다. buildSchedule은 아침 숙소(stay_start)로 돌아간다고 보고 세기 때문에
-  // 저녁 숙소가 다르거나 한쪽만 있으면 틀린다 (#92 리뷰). 숙소가 없으면 예전 값(plan.totalKm) 그대로
+  // 하루 총 이동(km)을 아침 숙소 → 장소들 → 저녁 숙소 구간으로 센다 (#92 리뷰). 숙소가 없으면 예전 값(plan.totalKm) 그대로
   const legs = [...(stayStart ? [stayStart] : []), ...plan.items.map(item => item.place), ...(stayEnd && plan.items.length ? [stayEnd] : [])];
   const lodgingTotalKm = legs.slice(1).reduce((sum, p, i) => sum + travel(legs[i], p).km, 0);
   const included = new Set(items.map(item => item.place_id));
@@ -218,7 +219,7 @@ function validatePreparedDay(request, dataset, profiles, options) {
       'This day-validator result is an experiment; the opt-in real catalogue server wraps it in a saved draft.',
       'Costs cover the stated adult admission/menu only; transport, lodging, extra meals and shopping are excluded.',
       'JPY→KRW rate is a caller-supplied simulation value, not a live quote.',
-      hasRoutingContext() ? routingLimitations([plan.items.map(item => item.place)])
+      hasRoutingContext() ? routingLimitations([plan.items.length ? legs : []], {lodging: !!(stayStart || stayEnd)})
         : 'Travel uses straight-line distance × 1.35 and a transit heuristic, not routing or timetables.',
       stayStart || stayEnd
         ? 'Walk count includes legs to/from the given lodging but excludes movement inside venues; elapsed time starts at the day start.'

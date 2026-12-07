@@ -217,7 +217,7 @@ test("제출에는 지도로 고른 숙소 좌표만 박마다 넣고, 하나도
   assert.deepEqual(lodgingField([], 2), {});
   assert.deepEqual(lodgingField([{ address: "직접 쓴 주소" }], 2), {});
   assert.deepEqual(lodgingField([{ address: "호텔", lat: 34.7334812, lng: 135.5002449 }, { address: "" }], 2),
-    { lodgings: [{ lat: 34.73348, lng: 135.50024 }, null] });
+    { lodgings: [{ lat: 34.7335, lng: 135.5002 }, null] });
   // 박 수보다 많은 옛 값은 자른다
   assert.deepEqual(lodgingField([undefined, { address: "b", lat: 34.6, lng: 135.5 }, { address: "c", lat: 34.7, lng: 135.5 }], 2),
     { lodgings: [null, { lat: 34.6, lng: 135.5 }] });

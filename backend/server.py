@@ -225,7 +225,7 @@ class Store(CandidateStore, RecommendationStore):
             p is None or isinstance(p,dict) and set(p)=={'lat','lng'} and all(type(p[k]) in (int,float) and math.isfinite(p[k]) for k in ('lat','lng'))
             and 20<=p['lat']<=46 and 122<=p['lng']<=154 for p in lodgings),'lodgings 형식을 확인하세요.')
         if lodgings is not None and any(p is not None for p in lodgings):
-            payload['lodgings']=[None if p is None else {'lat':round(float(p['lat']),5),'lng':round(float(p['lng']),5)} for p in lodgings]
+            payload['lodgings']=[None if p is None else {'lat':round(float(p['lat']),4),'lng':round(float(p['lng']),4)} for p in lodgings]  # 개인 위치: 약 11m 정밀도만 저장
         # Validate new real-place choices before taking a write lock. Existing saved inputs stay readable.
         usable=None
         if self.date_availability is not None:

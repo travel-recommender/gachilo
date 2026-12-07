@@ -7,7 +7,7 @@ import {buildConsensus} from './consensus.ts';
 import {distanceWeightFor, groupTradeoffs, spendCapFor} from './inputs.ts';
 import {withPlaceCatalog} from './places.ts';
 import {MEAL_WINDOWS, isMeal} from './schedule.ts';
-import {withRouting, conditionSummary, routingSummary} from './routing.ts';
+import {withRouting, conditionSummary, routingSummary, distKm} from './routing.ts';
 import {defaultLiveCheck} from './live_check.mjs';
 import {buildPool, choose, memberFits, REASON_TEXT} from './real_ai.mjs';
 
@@ -55,17 +55,22 @@ const limitsFor = request => {
  * 그날 밤 그룹의 숙소 좌표 (docs/lodging_walk.md). 구성원이 P6에서 지도 검색으로 고른 숙소(lodgings[night])만 쓴다.
  * 여러 명이 다른 곳을 골랐으면 그 좌표들의 가운데로 본다. 아무도 고르지 않았으면 null.
  */
+// 구성원 숙소가 가운데에서 이 거리보다 멀리 떨어진 밤은 숙소 구간을 넣지 않는다.
+// 오사카·교토처럼 따로 묵으면 가운데(이바라키 근처)는 아무도 묵지 않는 곳이라 걸음이 틀린다 (#92 혜인 리뷰)
+export const LODGING_SPREAD_KM = 3;
 export function groupLodging(submissions, night) {
   const points = submissions.map(s => s.lodgings?.[night])
     .filter(p => p && Number.isFinite(p.lat) && Number.isFinite(p.lng));
   if (!points.length) return null;
   const mean = key => points.reduce((sum, p) => sum + p[key], 0) / points.length;
-  return {lat: mean('lat'), lng: mean('lng')};
+  const center = {lat: mean('lat'), lng: mean('lng')};
+  return points.every(p => distKm(p, center) <= LODGING_SPREAD_KM) ? center : null;
 }
-/** dates[d]의 숙소 구간: 아침에는 전날 밤 숙소(첫날은 그날 밤 숙소)에서 나서고, 저녁에는 그날 밤 숙소(마지막 날은 전날 밤 숙소)로 돌아간다 */
+/** dates[d]의 숙소 구간: 아침에는 전날 밤 숙소에서 나서고, 저녁에는 그날 밤 숙소로 돌아간다.
+ * 첫날 아침은 공항·역에서 오고 마지막 날 저녁은 체크아웃 뒤 공항·역으로 가는 경우가 많아 숙소 구간을 넣지 않는다
+ * (첫날은 저녁 귀가만, 마지막 날은 아침 출발만. #92 혜인 리뷰) */
 export function lodgingLegs(submissions, dayIndex) {
-  const tonight = groupLodging(submissions, dayIndex), lastNight = dayIndex > 0 ? groupLodging(submissions, dayIndex - 1) : null;
-  const start = lastNight ?? tonight, end = tonight ?? lastNight;
+  const start = dayIndex > 0 ? groupLodging(submissions, dayIndex - 1) : null, end = groupLodging(submissions, dayIndex);
   return {...(start ? {stay_start: start} : {}), ...(end ? {stay_end: end} : {})};
 }
 const passed = (live, id, date) => live.verdicts.get(`${id}|${date}`)?.length === 0;
@@ -519,7 +524,7 @@ function calculatePrepared(request, dataset, profiles, dates, picked, listed = [
     const conflicts = [...musts].filter(id => vetoes.has(id)).length;
     const missingMust = [...musts].some(id => !vetoes.has(id) && !covered(id));
     const emptyDays = days.filter(day => !day.placeIds.length).length;
-    // 숙소 왕복을 실제로 넣은 날: 장소가 배치되고 그날 숙소 구간이 있는 날만 센다. 빈 날은 숙소 이동도 없다 (#92 재리뷰)
+    // 숙소 구간을 실제로 넣은 날: 장소가 배치되고 그날 숙소 구간이 있는 날만 센다. 빈 날은 숙소 이동도 없다 (#92 재리뷰)
     const lodgingDays = days.filter(day => day.placeIds.length && Object.keys(stayOf(day.date)).length).length;
     // Explain whether each omitted choice could extend the final schedule on any date.
     // Keep only reasons shared across all dates, never private IDs or member conditions.
@@ -547,16 +552,22 @@ function calculatePrepared(request, dataset, profiles, dates, picked, listed = [
       live_check: {source: live.source, checked_on: live.checked_on, failed_place_count: live.failedPlaces,
         fetched_count: live.fetched, reused_count: live.reused},
       ai_fill: {source: ai ? ai.source : 'off', added_count: aiAdded},
-      // 숙소 왕복을 걸음 수·총 이동에 넣은 날 수 (docs/lodging_walk.md). 화면 안내가 실제 적용 여부를 따른다
+      // 숙소 구간을 걸음 수·총 이동에 넣은 날 수 (docs/lodging_walk.md). 화면 안내가 실제 적용 여부를 따른다
       lodging_days: lodgingDays,
       meal_fill: {windows: meals.map(m => m.name), added_count: days.reduce((n, day) => n + day.items.filter(item => item.filled).length, 0)},
     };
     const mean = key => days.reduce((total, day) => total + day.metrics[key], 0) / days.length;
-    const routes = days.map(day => day.placeIds.map(id => {
-      const r = byId.get(id), p = r.place;
-      return {id, lat: p.latitude, lng: p.longitude, bagLoad: p.bag_load/2, buildingId: r.review.building_id ?? r.review.within?.building_id};
-
-    }));
+    // 요약의 구간 수(OSRM/추정)와 날씨 안내에 숙소 구간도 넣는다. 걸음 수에 넣은 구간과 같은 범위다 (#92 혜인 리뷰)
+    const lodgingStop = (point, label) => point ? [{id: 'lodging:' + label, name: '숙소', lat: point.lat, lng: point.lng, bagLoad: 0}] : [];
+    const routes = days.map(day => {
+      const places = day.placeIds.map(id => {
+        const r = byId.get(id), p = r.place;
+        return {id, lat: p.latitude, lng: p.longitude, bagLoad: p.bag_load/2, buildingId: r.review.building_id ?? r.review.within?.building_id};
+      });
+      if (!places.length) return places;
+      const {stay_start, stay_end} = stayOf(day.date);
+      return [...lodgingStop(stay_start, 'stay_start'), ...places, ...lodgingStop(stay_end, 'stay_end')];
+    });
     return {strategy, days, planning, metrics: {
       walkStepsPerDay: Math.round(mean('walkSteps')), costKrwPerDay: Math.round(mean('costKrw')), totalKmPerDay: roundKm(mean('totalKm')),
     }, explanationSource: 'rules', summary: `${LABELS[strategy]} 전략으로 실제 장소 ${scheduled.size}곳을 배치한 초안입니다.`
@@ -568,8 +579,8 @@ function calculatePrepared(request, dataset, profiles, dates, picked, listed = [
       + (estimatedCost ? ' 비용에는 공식 자료 기준 추정이 포함됩니다. 쇼핑·교통·숙박은 제외합니다.'
         : ' 비용은 확인된 입장권·대표 메뉴만 포함하며 쇼핑·교통·숙박은 제외합니다.')
       + (lodgingDays
-        ? ` 걸음 수는 장소 사이 이동과 숙소 왕복(지도에서 고른 숙소, ${lodgingDays}일)을 계산한 추정이며 장소 안 이동은 포함하지 않습니다.`
-        : ' 걸음 수는 장소 사이 이동만 계산한 추정이며 숙소 왕복과 장소 안 이동은 포함하지 않습니다.')
+        ? ` 걸음 수는 장소 사이 이동과 숙소를 오가는 길(지도에서 고른 숙소, ${lodgingDays}일. 첫날은 숙소로 돌아가는 길만, 마지막 날은 숙소에서 나서는 길만)을 계산한 추정이며 장소 안 이동은 포함하지 않습니다.`
+        : ' 걸음 수는 장소 사이 이동만 계산한 추정이며 숙소를 오가는 길과 장소 안 이동은 포함하지 않습니다.')
       + ` 환율: 1엔=${request.exchange_rate.krw_per_jpy}원 (${request.exchange_rate.as_of ?? '기준일 미지정'}).`
       + ` 모든 장소는 ${live.source === 'google_places' ? `Google 지도 영업 정보(${live.checked_on} 조회)` : '실시간 영업 확인'}로 폐업·휴무·영업시간 변경이 없는지 확인한 뒤 넣었습니다.`
       + (live.failedPlaces ? ` 실시간 확인을 통과하지 못한 ${live.failedPlaces}곳은 넣지 않았습니다.` : '')
