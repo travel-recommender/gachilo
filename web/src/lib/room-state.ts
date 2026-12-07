@@ -4,7 +4,7 @@
 import type { AppState } from "../components/store";
 import type { ApiRoomInfo, ApiSubmission } from "./room-api";
 import type { Member, Submission } from "./types";
-import type { TripExtras } from "./extras";
+import type { Lodging, TripExtras } from "./extras";
 
 /** 서버에 저장된 본인 입력을 화면 입력으로 */
 export function fromServer(saved: ApiSubmission, memberId: string): Submission {
@@ -138,14 +138,17 @@ export const EXTRAS_DEFAULT: TripExtras = {
 };
 
 /** 서버에 저장된 입력으로 새 자리의 extra를 만든다. 제외 목록이 없는 옛 입력은 veto에서 되살린다 */
-export function extrasFrom(saved: Pick<ApiSubmission, "picks" | "veto" | "vetoes" | "tradeoffs"> & Partial<Pick<ApiSubmission, "activeMin" | "dayStartMin">> | null): TripExtras {
+export function extrasFrom(saved: Pick<ApiSubmission, "picks" | "veto" | "vetoes" | "tradeoffs"> & Partial<Pick<ApiSubmission, "activeMin" | "dayStartMin" | "lodgings">> | null): TripExtras {
   if (!saved) return EXTRAS_DEFAULT;
   // 저장된 시작 시각이 있으면 시작·종료를 되살린다 (없으면 기본 09:00, 종료는 P6 화면이 activeMin에 맞춘다)
   const hhmm = (min: number) => `${String(Math.floor(min / 60)).padStart(2, "0")}:${String(min % 60).padStart(2, "0")}`;
   const day = typeof saved.dayStartMin === "number" && typeof saved.activeMin === "number"
     ? { dayStart: hhmm(saved.dayStartMin), dayEnd: hhmm(saved.dayStartMin + saved.activeMin) } : {};
   return {
-    ...EXTRAS_DEFAULT, ...day, mustList: [...saved.picks], vetoList: [...(saved.vetoes ?? (saved.veto ? [saved.veto] : []))],
+    ...EXTRAS_DEFAULT, ...day,
+    // 서버에는 좌표만 있다. 다른 기기에서 다시 들어오면 위치만 되살리고 이름은 '저장된 숙소 위치'로 보인다
+    ...(saved.lodgings ? { lodgings: saved.lodgings.map((p) => (p ? { address: "저장된 숙소 위치", lat: p.lat, lng: p.lng } : { address: "" })) } : {}),
+    mustList: [...saved.picks], vetoList: [...(saved.vetoes ?? (saved.veto ? [saved.veto] : []))],
     // 서버는 엔진 방향이라 pace만 뒤집는다 (tradeoff.ts의 toServerTradeoffs의 역. 값 import 없이 node 검사가 돌게 여기 둔다)
     tradeoff: saved.tradeoffs
       ? { pace: Math.round((1 - saved.tradeoffs.pace) * 100) / 100, distance: saved.tradeoffs.distance, spend: saved.tradeoffs.spend }
@@ -156,6 +159,20 @@ export function extrasFrom(saved: Pick<ApiSubmission, "picks" | "veto" | "vetoes
 /** P4와 최종 제출이 공유하는 계약. 빈 목록도 명시해 이전 제외를 해제한다. */
 export function vetoFields(vetoes: string[]): Pick<Submission, "veto" | "vetoes"> {
   return { veto: vetoes[0] ?? null, vetoes: [...vetoes] };
+}
+
+/**
+ * 제출에 넣을 숙소 좌표 (박마다). 지도 검색으로 골라 좌표가 있는 숙소만 보내고, 하나도 없으면 아예 보내지 않는다.
+ * 좌표는 소수 다섯째 자리(약 1m)까지만 보낸다.
+ */
+export function lodgingField(lodgings: (Lodging | undefined)[], nights: number): Pick<ApiSubmission, "lodgings"> {
+  // 숙소는 개인 위치라 도보 추정에 필요한 만큼만(소수 넷째 자리, 약 11m) 보낸다 (#92 혜인 리뷰)
+  const round = (v: number) => Math.round(v * 1e4) / 1e4;
+  const out = Array.from({ length: nights }, (_, i) => {
+    const l = lodgings[i];
+    return l && Number.isFinite(l.lat) && Number.isFinite(l.lng) ? { lat: round(l.lat as number), lng: round(l.lng as number) } : null;
+  });
+  return out.some((p) => p) ? { lodgings: out } : {};
 }
 
 /** 제출에 넣을 시작 시각. "HH:MM"이 아니거나 시작 + 활동 시간이 자정을 넘으면 보내지 않는다(서버가 09:00으로 본다) */

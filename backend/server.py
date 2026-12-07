@@ -1,5 +1,5 @@
 """Local week-5 API prototype. SQLite persistence; run: python3 server.py."""
-import os, argparse, hashlib, hmac, json, re, secrets, sqlite3, subprocess
+import os, argparse, hashlib, hmac, json, math, re, secrets, sqlite3, subprocess
 from collections import Counter
 from contextlib import contextmanager
 from datetime import date, datetime, timedelta, timezone
@@ -219,6 +219,13 @@ class Store(CandidateStore, RecommendationStore):
         if 'vetoes' in b:payload['vetoes']=list(vetoes)
         if t is not None:payload['tradeoffs']={k:float(t[k]) for k in ('pace','distance','spend')}
         if ds is not None:payload['dayStartMin']=ds
+        # 숙소 좌표(박마다, 지도 검색으로 고른 곳만). 주소 글자는 받지 않는다. 일본 주변(위도 20~46, 경도 122~154) 밖이면 거부한다 (docs/lodging_walk.md)
+        lodgings=b.get('lodgings')
+        require(lodgings is None or isinstance(lodgings,list) and len(lodgings)<=60 and all(
+            p is None or isinstance(p,dict) and set(p)=={'lat','lng'} and all(type(p[k]) in (int,float) and math.isfinite(p[k]) for k in ('lat','lng'))
+            and 20<=p['lat']<=46 and 122<=p['lng']<=154 for p in lodgings),'lodgings 형식을 확인하세요.')
+        if lodgings is not None and any(p is not None for p in lodgings):
+            payload['lodgings']=[None if p is None else {'lat':round(float(p['lat']),4),'lng':round(float(p['lng']),4)} for p in lodgings]  # 개인 위치: 약 11m 정밀도만 저장
         # Validate new real-place choices before taking a write lock. Existing saved inputs stay readable.
         usable=None
         if self.date_availability is not None:

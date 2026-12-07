@@ -122,6 +122,11 @@ export interface ScheduleOptions {
    * 숙소 자체는 일정 항목으로 넣지 않고, 이동 거리·시간에만 반영한다.
    */
   staysByDay?: (Place | null)[];
+  /**
+   * 일차별 저녁 숙소. 숙소를 옮기는 날·첫날·마지막 날처럼 아침과 저녁 숙소가 다를 때 쓴다.
+   * 없으면 staysByDay(아침 숙소)로 돌아간다고 본다. 배열이 있으면 null은 '돌아가는 숙소 없음'이다.
+   */
+  endStaysByDay?: (Place | null)[];
   /** 이동 거리에 매기는 벌점 배수 (inputs.ts의 distanceWeightFor) */
   distanceWeight?: number;
 }
@@ -137,7 +142,8 @@ function buildDay(
   opts: ScheduleOptions,
   globalUsed: Set<string>,
   stay: Place | null = null,
-  mealBudget = Infinity
+  mealBudget = Infinity,
+  endStay: Place | null = stay
 ): { items: ScheduleItem[]; dropped: Selection[]; mealSpent: number } {
   const remaining = [...sels];
   const items: ScheduleItem[] = [];
@@ -263,7 +269,7 @@ function buildDay(
       let bagPenalty=0;
       if(opts.considerBags) {
         const nextWalk=remaining.length>1 ? (onwardSums.get(s)??0)/(remaining.length-1)
-          : stay ? travel(s.place,stay).walkKm : 0;
+          : endStay ? travel(s.place,endStay).walkKm : 0;
         const incomingWalk=prev ? travel(prev,s.place).walkKm : 0;
         bagPenalty=bagExtraCost(incomingWalk,load)+bagExtraCost(nextWalk,bagIncrement(s.place.bagLoad));
       }
@@ -344,8 +350,9 @@ function buildSchedulePrepared(
   let mealWallet = (opts.budget ?? Infinity) - selections.reduce((sum, s) => sum + s.place.cost, 0);
   buckets.forEach((bucket, i) => withConditionDay(i, () => {
     const stay = opts.staysByDay?.[i] ?? null;
+    const endStay = endStayOf(opts, i);
     const { items, dropped: d, mealSpent } = buildDay(bucket, opts, globalUsed, stay,
-      Math.max(0, mealWallet / (days - i)));
+      Math.max(0, mealWallet / (days - i)), endStay);
     mealWallet -= mealSpent;
     dropped.push(...d);
 
@@ -369,9 +376,9 @@ function buildSchedulePrepared(
       prev = it.place;
     });
 
-    // 마지막 장소에서 숙소로 돌아가는 길
-    if (stay && items.length) {
-      const back = travel(items[items.length - 1].place, stay);
+    // 마지막 장소에서 저녁 숙소로 돌아가는 길
+    if (endStay && items.length) {
+      const back = travel(items[items.length - 1].place, endStay);
       walkKm += back.walkKm;
       totalKm += back.km;
       move += back.min;
@@ -386,11 +393,16 @@ function buildSchedulePrepared(
       totalKm: Math.round(totalKm * 10) / 10,
       totalMoveMin: move,
       cost,
-      ...(stay ? { stayName: stay.name, stayOutKm, stayBackKm } : {}),
+      ...(stay || endStay ? { stayName: (stay ?? endStay)!.name, stayOutKm, stayBackKm } : {}),
     });
   }));
 
   return { plans, dropped };
+}
+
+/** 그날 저녁에 돌아가는 숙소. endStaysByDay가 없으면 아침 숙소와 같다 */
+function endStayOf(opts: ScheduleOptions, i: number): Place | null {
+  return opts.endStaysByDay ? opts.endStaysByDay[i] ?? null : opts.staysByDay?.[i] ?? null;
 }
 
 /** Compare the two feasible visit orders when they keep exactly the same daily
@@ -404,8 +416,8 @@ export function buildSchedule(selections:Selection[], days:number, opts:Schedule
   const sameVisits=weighted.plans.every((p,i)=>
     p.items.map(x=>x.place.id).sort().join('\0')===baseline.plans[i].items.map(x=>x.place.id).sort().join('\0'));
   const score=(result:typeof weighted)=>result.plans.reduce((sum,p,i)=>sum+withConditionDay(i,()=>{
-    const stay=opts.staysByDay?.[i];
-    return travelBurdenTotals([...(stay?[stay]:[]),...p.items.map(x=>x.place),...(stay?[stay]:[])]).carryingCost;
+    const stay=opts.staysByDay?.[i], end=endStayOf(opts,i);
+    return travelBurdenTotals([...(stay?[stay]:[]),...p.items.map(x=>x.place),...(end?[end]:[])]).carryingCost;
   }),0);
   return sameVisits && score(baseline)<score(weighted) ? baseline : weighted;
 }

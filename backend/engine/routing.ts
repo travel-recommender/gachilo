@@ -201,13 +201,15 @@ function routingCounts(days: Coordinate[][]) {
 }
 
 /** Describe final legs, not merely the presence of a request-scoped context. */
-export function routingLimitations(days: Coordinate[][]): string {
+export function routingLimitations(days: Coordinate[][], options: {lodging?: boolean} = {}): string {
   const {osrm, estimated, transit, indoor} = routingCounts(days);
   const reason = context.getStore()?.failure;
   return `Final legs: foot OSRM ${osrm}, distance × 1.35 walking estimate ${estimated}, transit estimate ${transit}.`
     + (osrm === 0 ? ` No walking legs use OSRM${reason ? ` (${reason})` : ''}.` : '')
     + (indoor ? ` Same-building transfer estimate: ${indoor} legs × 5 min; indoor distance excluded.` : '')
-    + ' Transit timetables, lodging access, venue walking, queues and actual weather effects on speed are not included.';
+    // 숙소 구간을 넣은 날은 숙소 구간도 위 구간 수에 들어 있다 (#92 혜인 리뷰)
+    + (options.lodging ? ' Legs to/from the given lodging are counted above.' : '')
+    + ` Transit timetables, ${options.lodging ? '' : 'lodging access, '}venue walking, queues and actual weather effects on speed are not included.`;
 
 }
 
